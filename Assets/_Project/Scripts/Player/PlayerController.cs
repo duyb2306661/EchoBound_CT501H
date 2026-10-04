@@ -23,8 +23,24 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float groundCheckRadius = 0.12f;
     [SerializeField] private LayerMask groundLayer;
 
+    [Header("Wall Check")]
+    [SerializeField] private Transform wallCheckLeft;
+    [SerializeField] private Transform wallCheckRight;
+    [SerializeField] private float wallCheckRadius = 0.12f;
+
+    [Header("Wall Slide")]
+    [SerializeField] private float wallSlideSpeed = 2.5f;
+
+    [Header("Wall Jump")]
+    [SerializeField] private float wallJumpHorizontalVelocity = 8f;
+    [SerializeField] private float wallJumpVerticalVelocity = 12f;
+    [SerializeField] private float wallJumpControlLockTime = 0.12f;
+
     [Header("Runtime Debug")]
     [SerializeField] private bool isGrounded;
+    [SerializeField] private bool isTouchingWallLeft;
+    [SerializeField] private bool isTouchingWallRight;
+    [SerializeField] private bool isWallSliding;
     [SerializeField] private bool isFacingRight = true;
 
     private Rigidbody2D rb;
@@ -35,9 +51,13 @@ public class PlayerController : MonoBehaviour
 
     private float coyoteCounter;
     private float jumpBufferCounter;
+    private float wallJumpControlLockCounter;
 
-    private bool jumpRequested;
+    private bool groundJumpRequested;
+    private bool wallJumpRequested;
     private bool jumpCutRequested;
+
+    private int wallJumpDirection;
 
     private void Awake()
     {
@@ -62,9 +82,9 @@ public class PlayerController : MonoBehaviour
         ReadMovementInput();
 
         UpdateGroundedState();
+        UpdateWallState();
 
         UpdateJumpBuffer();
-
         TryQueueJump();
 
         CheckJumpRelease();
@@ -74,10 +94,12 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        ApplyQueuedJump();
+
+        UpdateWallJumpControlLock();
+
         ApplyHorizontalMovement();
-
-        ApplyJump();
-
+        ApplyWallSlide();
         ApplyJumpCut();
     }
 
@@ -107,6 +129,38 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    private void UpdateWallState()
+    {
+        isTouchingWallLeft = Physics2D.OverlapCircle(
+            wallCheckLeft.position,
+            wallCheckRadius,
+            groundLayer
+        ) != null;
+
+        isTouchingWallRight = Physics2D.OverlapCircle(
+            wallCheckRight.position,
+            wallCheckRadius,
+            groundLayer
+        ) != null;
+
+        bool pressingIntoLeftWall =
+            isTouchingWallLeft &&
+            moveInput.x < -0.01f;
+
+        bool pressingIntoRightWall =
+            isTouchingWallRight &&
+            moveInput.x > 0.01f;
+
+        bool pressingIntoWall =
+            pressingIntoLeftWall ||
+            pressingIntoRightWall;
+
+        isWallSliding =
+            !isGrounded &&
+            pressingIntoWall &&
+            rb.linearVelocityY < 0f;
+    }
+
     private void UpdateJumpBuffer()
     {
         if (controls.Gameplay.Jump.WasPressedThisFrame())
@@ -124,13 +178,60 @@ public class PlayerController : MonoBehaviour
 
     private void TryQueueJump()
     {
-        if (jumpBufferCounter > 0f && coyoteCounter > 0f)
+        if (jumpBufferCounter <= 0f)
         {
-            jumpRequested = true;
+            return;
+        }
+
+        int touchingWallSide = GetTouchingWallSide();
+
+        if (!isGrounded && touchingWallSide != 0)
+        {
+            wallJumpRequested = true;
+
+            wallJumpDirection = -touchingWallSide;
+
+            jumpBufferCounter = 0f;
+            coyoteCounter = 0f;
+
+            return;
+        }
+
+        if (coyoteCounter > 0f)
+        {
+            groundJumpRequested = true;
 
             jumpBufferCounter = 0f;
             coyoteCounter = 0f;
         }
+    }
+
+    private int GetTouchingWallSide()
+    {
+        if (isTouchingWallLeft && !isTouchingWallRight)
+        {
+            return -1;
+        }
+
+        if (isTouchingWallRight && !isTouchingWallLeft)
+        {
+            return 1;
+        }
+
+        if (isTouchingWallLeft && isTouchingWallRight)
+        {
+            if (moveInput.x < -0.01f)
+            {
+                return -1;
+            }
+
+            if (moveInput.x > 0.01f)
+            {
+                return 1;
+            }
+        }
+
+        return 0;
     }
 
     private void CheckJumpRelease()
@@ -141,9 +242,65 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    private void ApplyQueuedJump()
+    {
+        if (wallJumpRequested)
+        {
+            ApplyWallJump();
+
+            wallJumpRequested = false;
+            groundJumpRequested = false;
+
+            return;
+        }
+
+        if (groundJumpRequested)
+        {
+            rb.linearVelocityY = jumpVelocity;
+
+            groundJumpRequested = false;
+        }
+    }
+
+    private void ApplyWallJump()
+    {
+        rb.linearVelocity = new Vector2(
+            wallJumpDirection * wallJumpHorizontalVelocity,
+            wallJumpVerticalVelocity
+        );
+
+        wallJumpControlLockCounter =
+            wallJumpControlLockTime;
+
+        isFacingRight =
+            wallJumpDirection > 0;
+
+        ApplySpriteFacing();
+    }
+
+    private void UpdateWallJumpControlLock()
+    {
+        if (wallJumpControlLockCounter <= 0f)
+        {
+            return;
+        }
+
+        wallJumpControlLockCounter = Mathf.Max(
+            wallJumpControlLockCounter -
+            Time.fixedDeltaTime,
+            0f
+        );
+    }
+
     private void ApplyHorizontalMovement()
     {
-        float targetSpeed = moveInput.x * moveSpeed;
+        if (wallJumpControlLockCounter > 0f)
+        {
+            return;
+        }
+
+        float targetSpeed =
+            moveInput.x * moveSpeed;
 
         float accelerationRate;
 
@@ -159,20 +316,23 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocityX = Mathf.MoveTowards(
             rb.linearVelocityX,
             targetSpeed,
-            accelerationRate * Time.fixedDeltaTime
+            accelerationRate *
+            Time.fixedDeltaTime
         );
     }
 
-    private void ApplyJump()
+    private void ApplyWallSlide()
     {
-        if (!jumpRequested)
+        if (!isWallSliding)
         {
             return;
         }
 
-        rb.linearVelocityY = jumpVelocity;
-
-        jumpRequested = false;
+        if (rb.linearVelocityY < -wallSlideSpeed)
+        {
+            rb.linearVelocityY =
+                -wallSlideSpeed;
+        }
     }
 
     private void ApplyJumpCut()
@@ -184,7 +344,8 @@ public class PlayerController : MonoBehaviour
 
         if (rb.linearVelocityY > 0f)
         {
-            rb.linearVelocityY *= jumpCutMultiplier;
+            rb.linearVelocityY *=
+                jumpCutMultiplier;
         }
 
         jumpCutRequested = false;
@@ -192,6 +353,11 @@ public class PlayerController : MonoBehaviour
 
     private void UpdateFacingDirection()
     {
+        if (wallJumpControlLockCounter > 0f)
+        {
+            return;
+        }
+
         if (moveInput.x > 0.01f)
         {
             isFacingRight = true;
@@ -201,19 +367,39 @@ public class PlayerController : MonoBehaviour
             isFacingRight = false;
         }
 
-        spriteRenderer.flipX = !isFacingRight;
+        ApplySpriteFacing();
+    }
+
+    private void ApplySpriteFacing()
+    {
+        spriteRenderer.flipX =
+            !isFacingRight;
     }
 
     private void OnDrawGizmosSelected()
     {
-        if (groundCheck == null)
+        if (groundCheck != null)
         {
-            return;
+            Gizmos.DrawWireSphere(
+                groundCheck.position,
+                groundCheckRadius
+            );
         }
 
-        Gizmos.DrawWireSphere(
-            groundCheck.position,
-            groundCheckRadius
-        );
+        if (wallCheckLeft != null)
+        {
+            Gizmos.DrawWireSphere(
+                wallCheckLeft.position,
+                wallCheckRadius
+            );
+        }
+
+        if (wallCheckRight != null)
+        {
+            Gizmos.DrawWireSphere(
+                wallCheckRight.position,
+                wallCheckRadius
+            );
+        }
     }
 }
