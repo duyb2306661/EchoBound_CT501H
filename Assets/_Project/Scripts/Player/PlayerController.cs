@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -36,12 +37,23 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float wallJumpVerticalVelocity = 12f;
     [SerializeField] private float wallJumpControlLockTime = 0.12f;
 
+    [Header("Echo Dash Ability")]
+    [SerializeField] private bool dashUnlocked = false;
+    [SerializeField] private float dashSpeed = 16f;
+    [SerializeField] private float dashDuration = 0.15f;
+    [SerializeField] private float dashCooldown = 0.30f;
+    [SerializeField] private TrailRenderer dashTrail;
+
     [Header("Runtime Debug")]
     [SerializeField] private bool isGrounded;
     [SerializeField] private bool isTouchingWallLeft;
     [SerializeField] private bool isTouchingWallRight;
     [SerializeField] private bool isWallSliding;
     [SerializeField] private bool isFacingRight = true;
+
+    [SerializeField] private bool isDashing;
+    [SerializeField] private bool airDashAvailable = true;
+    [SerializeField] private float dashCooldownCounter;
 
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
@@ -53,11 +65,19 @@ public class PlayerController : MonoBehaviour
     private float jumpBufferCounter;
     private float wallJumpControlLockCounter;
 
+    private float defaultGravityScale;
+
     private bool groundJumpRequested;
     private bool wallJumpRequested;
     private bool jumpCutRequested;
 
     private int wallJumpDirection;
+    private int dashDirection = 1;
+
+    private Coroutine dashCoroutine;
+
+    public bool DashUnlocked => dashUnlocked;
+    public bool IsDashing => isDashing;
 
     private void Awake()
     {
@@ -65,6 +85,14 @@ public class PlayerController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         controls = new PlayerControls();
+
+        defaultGravityScale = rb.gravityScale;
+
+        if (dashTrail != null)
+        {
+            dashTrail.emitting = false;
+            dashTrail.Clear();
+        }
     }
 
     private void OnEnable()
@@ -74,7 +102,22 @@ public class PlayerController : MonoBehaviour
 
     private void OnDisable()
     {
-        controls.Gameplay.Disable();
+        if (controls != null)
+        {
+            controls.Gameplay.Disable();
+        }
+
+        if (rb != null)
+        {
+            rb.gravityScale = defaultGravityScale;
+        }
+
+        if (dashTrail != null)
+        {
+            dashTrail.emitting = false;
+        }
+
+        isDashing = false;
     }
 
     private void Update()
@@ -84,7 +127,21 @@ public class PlayerController : MonoBehaviour
         UpdateGroundedState();
         UpdateWallState();
 
+        UpdateDashCooldown();
+        UpdateAirDashAvailability();
+
+        if (TryStartDash())
+        {
+            return;
+        }
+
+        if (isDashing)
+        {
+            return;
+        }
+
         UpdateJumpBuffer();
+
         TryQueueJump();
 
         CheckJumpRelease();
@@ -94,18 +151,26 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (isDashing)
+        {
+            return;
+        }
+
         ApplyQueuedJump();
 
         UpdateWallJumpControlLock();
 
         ApplyHorizontalMovement();
+
         ApplyWallSlide();
+
         ApplyJumpCut();
     }
 
     private void ReadMovementInput()
     {
-        moveInput = controls.Gameplay.Move.ReadValue<Vector2>();
+        moveInput =
+            controls.Gameplay.Move.ReadValue<Vector2>();
     }
 
     private void UpdateGroundedState()
@@ -156,6 +221,7 @@ public class PlayerController : MonoBehaviour
             pressingIntoRightWall;
 
         isWallSliding =
+            !isDashing &&
             !isGrounded &&
             pressingIntoWall &&
             rb.linearVelocityY < 0f;
@@ -183,13 +249,15 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        int touchingWallSide = GetTouchingWallSide();
+        int touchingWallSide =
+            GetTouchingWallSide();
 
         if (!isGrounded && touchingWallSide != 0)
         {
             wallJumpRequested = true;
 
-            wallJumpDirection = -touchingWallSide;
+            wallJumpDirection =
+                -touchingWallSide;
 
             jumpBufferCounter = 0f;
             coyoteCounter = 0f;
@@ -208,17 +276,20 @@ public class PlayerController : MonoBehaviour
 
     private int GetTouchingWallSide()
     {
-        if (isTouchingWallLeft && !isTouchingWallRight)
+        if (isTouchingWallLeft &&
+            !isTouchingWallRight)
         {
             return -1;
         }
 
-        if (isTouchingWallRight && !isTouchingWallLeft)
+        if (isTouchingWallRight &&
+            !isTouchingWallLeft)
         {
             return 1;
         }
 
-        if (isTouchingWallLeft && isTouchingWallRight)
+        if (isTouchingWallLeft &&
+            isTouchingWallRight)
         {
             if (moveInput.x < -0.01f)
             {
@@ -256,7 +327,8 @@ public class PlayerController : MonoBehaviour
 
         if (groundJumpRequested)
         {
-            rb.linearVelocityY = jumpVelocity;
+            rb.linearVelocityY =
+                jumpVelocity;
 
             groundJumpRequested = false;
         }
@@ -265,7 +337,9 @@ public class PlayerController : MonoBehaviour
     private void ApplyWallJump()
     {
         rb.linearVelocity = new Vector2(
-            wallJumpDirection * wallJumpHorizontalVelocity,
+            wallJumpDirection *
+            wallJumpHorizontalVelocity,
+
             wallJumpVerticalVelocity
         );
 
@@ -306,19 +380,22 @@ public class PlayerController : MonoBehaviour
 
         if (Mathf.Abs(targetSpeed) > 0.01f)
         {
-            accelerationRate = acceleration;
+            accelerationRate =
+                acceleration;
         }
         else
         {
-            accelerationRate = deceleration;
+            accelerationRate =
+                deceleration;
         }
 
-        rb.linearVelocityX = Mathf.MoveTowards(
-            rb.linearVelocityX,
-            targetSpeed,
-            accelerationRate *
-            Time.fixedDeltaTime
-        );
+        rb.linearVelocityX =
+            Mathf.MoveTowards(
+                rb.linearVelocityX,
+                targetSpeed,
+                accelerationRate *
+                Time.fixedDeltaTime
+            );
     }
 
     private void ApplyWallSlide()
@@ -328,7 +405,8 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        if (rb.linearVelocityY < -wallSlideSpeed)
+        if (rb.linearVelocityY <
+            -wallSlideSpeed)
         {
             rb.linearVelocityY =
                 -wallSlideSpeed;
@@ -374,6 +452,230 @@ public class PlayerController : MonoBehaviour
     {
         spriteRenderer.flipX =
             !isFacingRight;
+    }
+
+    private void UpdateDashCooldown()
+    {
+        if (dashCooldownCounter <= 0f)
+        {
+            return;
+        }
+
+        dashCooldownCounter = Mathf.Max(
+            dashCooldownCounter -
+            Time.deltaTime,
+            0f
+        );
+    }
+
+    private void UpdateAirDashAvailability()
+    {
+        if (isGrounded && !isDashing)
+        {
+            airDashAvailable = true;
+        }
+    }
+
+    private bool TryStartDash()
+    {
+        if (!controls.Gameplay.Dash.WasPressedThisFrame())
+        {
+            return false;
+        }
+
+        if (!CanStartDash())
+        {
+            return false;
+        }
+
+        StartDash();
+
+        return true;
+    }
+
+    private bool CanStartDash()
+    {
+        if (!dashUnlocked)
+        {
+            return false;
+        }
+
+        if (isDashing)
+        {
+            return false;
+        }
+
+        if (dashCooldownCounter > 0f)
+        {
+            return false;
+        }
+
+        if (!isGrounded &&
+            !airDashAvailable)
+        {
+            return false;
+        }
+
+        return true;
+    }
+
+    private void StartDash()
+    {
+        dashDirection =
+            GetDashDirection();
+
+        if (!isGrounded)
+        {
+            airDashAvailable = false;
+        }
+
+        isDashing = true;
+        isWallSliding = false;
+
+        groundJumpRequested = false;
+        wallJumpRequested = false;
+        jumpCutRequested = false;
+
+        jumpBufferCounter = 0f;
+        coyoteCounter = 0f;
+        wallJumpControlLockCounter = 0f;
+
+        isFacingRight =
+            dashDirection > 0;
+
+        ApplySpriteFacing();
+
+        if (dashCoroutine != null)
+        {
+            StopCoroutine(dashCoroutine);
+        }
+
+        dashCoroutine =
+            StartCoroutine(DashRoutine());
+    }
+
+    private int GetDashDirection()
+    {
+        if (moveInput.x > 0.01f)
+        {
+            return 1;
+        }
+
+        if (moveInput.x < -0.01f)
+        {
+            return -1;
+        }
+
+        return isFacingRight ? 1 : -1;
+    }
+
+    private IEnumerator DashRoutine()
+    {
+        rb.gravityScale = 0f;
+
+        rb.linearVelocity = new Vector2(
+            dashDirection * dashSpeed,
+            0f
+        );
+
+        if (dashTrail != null)
+        {
+            dashTrail.Clear();
+            dashTrail.emitting = true;
+        }
+
+        yield return new WaitForSeconds(
+            dashDuration
+        );
+
+        FinishDash();
+    }
+
+    private void FinishDash()
+    {
+        isDashing = false;
+
+        rb.gravityScale =
+            defaultGravityScale;
+
+        if (dashTrail != null)
+        {
+            dashTrail.emitting = false;
+        }
+
+        rb.linearVelocity = new Vector2(
+            moveInput.x * moveSpeed,
+            0f
+        );
+
+        dashCooldownCounter =
+            dashCooldown;
+
+        dashCoroutine = null;
+    }
+
+    public void UnlockDash()
+    {
+        if (dashUnlocked)
+        {
+            return;
+        }
+
+        dashUnlocked = true;
+        airDashAvailable = true;
+
+        Debug.Log(
+            "ECHO DASH UNLOCKED"
+        );
+    }
+
+    public void LockDashForTesting()
+    {
+        dashUnlocked = false;
+
+        dashCooldownCounter = 0f;
+        airDashAvailable = true;
+
+        ForceStopDash();
+
+        Debug.Log(
+            "DEBUG: Echo Dash locked."
+        );
+    }
+
+    private void ForceStopDash()
+    {
+        if (dashCoroutine != null)
+        {
+            StopCoroutine(dashCoroutine);
+            dashCoroutine = null;
+        }
+
+        isDashing = false;
+
+        if (rb != null)
+        {
+            rb.gravityScale =
+                defaultGravityScale;
+        }
+
+        if (dashTrail != null)
+        {
+            dashTrail.emitting = false;
+            dashTrail.Clear();
+        }
+    }
+
+    [ContextMenu("DEBUG - Unlock Echo Dash")]
+    private void DebugUnlockDash()
+    {
+        UnlockDash();
+    }
+
+    [ContextMenu("DEBUG - Lock Echo Dash")]
+    private void DebugLockDash()
+    {
+        LockDashForTesting();
     }
 
     private void OnDrawGizmosSelected()
