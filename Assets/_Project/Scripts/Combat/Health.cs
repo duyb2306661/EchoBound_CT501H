@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class Health : MonoBehaviour
@@ -23,6 +24,9 @@ public class Health : MonoBehaviour
     public int MaxHealth => maxHealth;
     public bool IsDead => isDead;
 
+    public event Action<int, int> HealthChanged;
+    public event Action Died;
+
     private void Awake()
     {
         ResetHealth();
@@ -43,6 +47,11 @@ public class Health : MonoBehaviour
         currentHealth = Mathf.Max(
             currentHealth - amount,
             0
+        );
+
+        HealthChanged?.Invoke(
+            currentHealth,
+            maxHealth
         );
 
         if (logDamage)
@@ -79,6 +88,11 @@ public class Health : MonoBehaviour
             maxHealth
         );
 
+        HealthChanged?.Invoke(
+            currentHealth,
+            maxHealth
+        );
+
         if (logDamage)
         {
             Debug.Log(
@@ -89,10 +103,69 @@ public class Health : MonoBehaviour
         }
     }
 
+    public void HealFull()
+    {
+        if (isDead)
+        {
+            return;
+        }
+
+        currentHealth = maxHealth;
+
+        HealthChanged?.Invoke(
+            currentHealth,
+            maxHealth
+        );
+
+        if (logDamage)
+        {
+            Debug.Log(
+                $"{gameObject.name} restored to full health. " +
+                $"HP: {currentHealth}/{maxHealth}",
+                this
+            );
+        }
+    }
+
+    public void IncreaseMaxHealth(
+        int amount,
+        bool healToFull = true
+    )
+    {
+        if (amount <= 0)
+        {
+            return;
+        }
+
+        maxHealth += amount;
+
+        if (healToFull)
+        {
+            currentHealth = maxHealth;
+        }
+        else
+        {
+            currentHealth = Mathf.Min(
+                currentHealth + amount,
+                maxHealth
+            );
+        }
+
+        HealthChanged?.Invoke(
+            currentHealth,
+            maxHealth
+        );
+    }
+
     public void ResetHealth()
     {
         currentHealth = maxHealth;
         isDead = false;
+
+        HealthChanged?.Invoke(
+            currentHealth,
+            maxHealth
+        );
     }
 
     private void Die()
@@ -108,6 +181,8 @@ public class Health : MonoBehaviour
             $"{gameObject.name} died.",
             this
         );
+
+        Died?.Invoke();
 
         if (destroyOnDeath)
         {
