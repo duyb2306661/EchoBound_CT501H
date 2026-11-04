@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Glossary_vi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: vi
+  m_SharedData: {fileID: 11400000, guid: 846e89ead77905d48b03fa3c635fa96f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1949957410816
+    m_Localized: "ECHOBOUND: D\u01B0 \xC2m D\u01B0\u1EDBi R\u1EC5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188032
+    m_Localized: Veyra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188033
+    m_Localized: "R\u1EC5 V\u1ECDng \xC2m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188034
+    m_Localized: "Chu\xF4ng V\u1ECDng T\xE2m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188035
+    m_Localized: "M\u1EA3nh L\xF5i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188036
+    m_Localized: "V\u1ECF C\xE2m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188037
+    m_Localized: "D\u01B0 \xC2m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188038
+    m_Localized: "M\u1EA3nh T\xEAn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188039
+    m_Localized: "Ng\u01B0\u1EDDi Gi\u1EEF N\u1EBFn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188040
+    m_Localized: "K\u1EBB Ch\xE9p T\xEAn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188041
+    m_Localized: "K\u1EBB Gi\u1EEF Chu\xF4ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188042
+    m_Localized: "\u0110\u1EE9a Tr\u1EBB Kh\xF4ng B\xF3ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188043
+    m_Localized: ECHO DASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188044
+    m_Localized: "T\xCCM CHU\xD4NG"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188045
+    m_Localized: "THU H\u1ED2I NH\u1EEENG C\xC1I T\xCAN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188046
+    m_Localized: Aren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188047
+    m_Localized: Mara
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

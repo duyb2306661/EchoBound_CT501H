@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_ko
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 07c37ee9a5f11f8419377819c1c6191b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2323711840256
+    m_Localized: "\uC5B8\uC5B4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3042875592704
+    m_Localized: "\uACC4\uC18D\uD558\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3045962600448
+    m_Localized: "\uC0C8 \uAC8C\uC784"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3049422901248
+    m_Localized: "\uC77C\uC2DC \uC815\uC9C0"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3053344575488
+    m_Localized: "\uAC8C\uC784 \uACC4\uC18D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3059153686528
+    m_Localized: "\uC124\uC815"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3061666074624
+    m_Localized: "\uC885\uB8CC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3063012446208
+    m_Localized: "\uBD88\uB7EC\uC624\uB294 \uC911..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3063918415872
+    m_Localized: "\uCCB4\uD06C\uD3EC\uC778\uD2B8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3064891494400
+    m_Localized: "ECHO DASH \uC7A0\uAE40"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3065860378624
+    m_Localized: "ECHO DASH \uAC01\uC131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3066699239424
+    m_Localized: "\uB4A4\uB85C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3067772981248
+    m_Localized: "\uD655\uC778"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3068880277504
+    m_Localized: "\uCDE8\uC18C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3070394421248
+    m_Localized: "\uAD6C\uC5ED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3071837261824
+    m_Localized: "\uCCB4\uB825"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3073410125824
+    m_Localized: "\uC885\uC744 \uCC3E\uC544\uB77C"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

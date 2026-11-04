@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Glossary_zh-Hant
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: zh-Hant
+  m_SharedData: {fileID: 11400000, guid: 846e89ead77905d48b03fa3c635fa96f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1949957410816
+    m_Localized: "ECHOBOUND\uFF1A\u6839\u4E0B\u9918\u97FF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188032
+    m_Localized: "\u7DAD\u62C9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188033
+    m_Localized: "\u5171\u9CF4\u4E4B\u6839"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188034
+    m_Localized: "\u5171\u9CF4\u4E4B\u9418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188035
+    m_Localized: "\u6838\u5FC3\u788E\u7247"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188036
+    m_Localized: "\u7121\u8072\u7A7A\u6BBC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188037
+    m_Localized: "\u9918\u97FF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188038
+    m_Localized: "\u540D\u5B57\u788E\u7247"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188039
+    m_Localized: "\u5B88\u71ED\u4EBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188040
+    m_Localized: "\u8A18\u540D\u4EBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188041
+    m_Localized: "\u5B88\u9418\u4EBA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188042
+    m_Localized: "\u7121\u5F71\u4E4B\u5B50"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188043
+    m_Localized: ECHO DASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188044
+    m_Localized: "\u627E\u5230\u90A3\u5EA7\u9418"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188045
+    m_Localized: "\u627E\u56DE\u90A3\u4E9B\u540D\u5B57"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188046
+    m_Localized: "\u963F\u502B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188047
+    m_Localized: "\u746A\u62C9"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

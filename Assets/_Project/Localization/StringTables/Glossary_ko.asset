@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Glossary_ko
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 846e89ead77905d48b03fa3c635fa96f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1949957410816
+    m_Localized: "ECHOBOUND: \uBFCC\uB9AC \uC544\uB798\uC758 \uC794\uD5A5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188032
+    m_Localized: "\uBCA0\uC774\uB77C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188033
+    m_Localized: "\uACF5\uBA85\uD558\uB294 \uBFCC\uB9AC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188034
+    m_Localized: "\uACF5\uBA85\uC758 \uC885"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188035
+    m_Localized: "\uD575\uC2EC \uD30C\uD3B8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188036
+    m_Localized: "\uCE68\uBB35\uC758 \uD5C8\uBB3C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188037
+    m_Localized: "\uC794\uD5A5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188038
+    m_Localized: "\uC774\uB984 \uC870\uAC01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188039
+    m_Localized: "\uCD1B\uBD88\uC9C0\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188040
+    m_Localized: "\uC774\uB984 \uAE30\uB85D\uC790"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188041
+    m_Localized: "\uC885\uC9C0\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188042
+    m_Localized: "\uADF8\uB9BC\uC790 \uC5C6\uB294 \uC544\uC774"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188043
+    m_Localized: ECHO DASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188044
+    m_Localized: "\uC885\uC744 \uCC3E\uC544\uB77C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188045
+    m_Localized: "\uC774\uB984\uC744 \uB418\uCC3E\uC544\uB77C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188046
+    m_Localized: "\uC544\uB80C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1949974188047
+    m_Localized: "\uB9C8\uB77C"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
