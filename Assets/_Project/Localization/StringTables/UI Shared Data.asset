@@ -15,6 +15,26 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 998618928828416
+    m_Key: ui.route.follow_ash_chapel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 998618928828417
+    m_Key: ui.route.enter_shortcut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 998618928828418
+    m_Key: ui.route.return_to_great_gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 998618928828419
+    m_Key: ui.route.cross_great_gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 998618928828420
+    m_Key: ui.route.enter_archive
+    m_Metadata:
+      m_Items: []
   - m_Id: 2323711840256
     m_Key: ui.language
     m_Metadata:
