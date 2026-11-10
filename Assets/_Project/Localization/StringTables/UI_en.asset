@@ -118,6 +118,22 @@ MonoBehaviour:
     m_Localized: Incapacitated
     m_Metadata:
       m_Items: []
+  - m_Id: 2052453709434880
+    m_Localized: Diving Silent Husk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2052453730406400
+    m_Localized: Root-Throwing Silent Husk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2052453730406401
+    m_Localized: Root Splinter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2052453730406402
+    m_Localized: Aiming
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
