@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Dialogue_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 68c4685925fafb345a435960c917fb80, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2279742951424
+    m_Localized: Wanderer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050176
+    m_Localized: Candle Keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050177
+    m_Localized: Name Scribe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050178
+    m_Localized: Shadowless Child
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280120438784
+    m_Localized: What was that?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827392
+    m_Localized: The bell.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827393
+    m_Localized: What did this thing do to me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827394
+    m_Localized: I do not know.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827395
+    m_Localized: Each time the bell tolls, someone forgets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827396
+    m_Localized: Do you know where it is?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827397
+    m_Localized: Follow the sound.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827398
+    m_Localized: You are not going to stop me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827399
+    m_Localized: I do not even know who you are.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827400
+    m_Localized: If you want to know what it is, go down there.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827401
+    m_Localized: Follow the sound.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798912
+    m_Localized: What are you writing?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798913
+    m_Localized: Names.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798914
+    m_Localized: Do you remember all of them?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993216
+    m_Localized: I write down whatever can still be read.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993217
+    m_Localized: Some pages have only one line left.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993218
+    m_Localized: That thing is shaking again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993219
+    m_Localized: The bell?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993220
+    m_Localized: No. The thing on your chest.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187520
+    m_Localized: Do you know what it is?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187521
+    m_Localized: No.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187522
+    m_Localized: Then how did you recognize it?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187523
+    m_Localized: I have seen it glow before.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187524
+    m_Localized: When?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381824
+    m_Localized: The night everyone forgot their names.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381825
+    m_Localized: I have seen it glow before.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

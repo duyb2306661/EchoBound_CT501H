@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Dialogue_vi
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: vi
+  m_SharedData: {fileID: 11400000, guid: 68c4685925fafb345a435960c917fb80, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2279742951424
+    m_Localized: "Ng\u01B0\u1EDDi l\u1EEF kh\xE1ch"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050176
+    m_Localized: "Ng\u01B0\u1EDDi Gi\u1EEF N\u1EBFn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050177
+    m_Localized: "K\u1EBB Ch\xE9p T\xEAn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050178
+    m_Localized: "\u0110\u1EE9a Tr\u1EBB Kh\xF4ng B\xF3ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280120438784
+    m_Localized: "C\xE1i g\xEC v\u1EEBa r\u1ED3i?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827392
+    m_Localized: "Chu\xF4ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827393
+    m_Localized: "Th\u1EE9 n\xE0y \u0111\xE3 l\xE0m g\xEC t\xF4i?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827394
+    m_Localized: "Ta kh\xF4ng bi\u1EBFt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827395
+    m_Localized: "M\u1ED7i l\u1EA7n Chu\xF4ng ng\xE2n, l\u1EA1i c\xF3 ng\u01B0\u1EDDi
+      qu\xEAn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827396
+    m_Localized: "\xD4ng bi\u1EBFt n\xF3 \u1EDF \u0111\xE2u?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827397
+    m_Localized: "C\u1EE9 \u0111i v\u1EC1 ph\xEDa \xE2m thanh."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827398
+    m_Localized: "\xD4ng kh\xF4ng ng\u0103n t\xF4i?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827399
+    m_Localized: "Ta c\xF2n kh\xF4ng bi\u1EBFt ng\u01B0\u01A1i l\xE0 ai."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827400
+    m_Localized: "Mu\u1ED1n bi\u1EBFt n\xF3 l\xE0 g\xEC th\xEC xu\u1ED1ng \u0111\xF3."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827401
+    m_Localized: "C\u1EE9 \u0111i v\u1EC1 ph\xEDa \xE2m thanh."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798912
+    m_Localized: "\xD4ng \u0111ang vi\u1EBFt g\xEC?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798913
+    m_Localized: "T\xEAn ng\u01B0\u1EDDi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798914
+    m_Localized: "\xD4ng nh\u1EDB h\u1EBFt h\u1ECD sao?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993216
+    m_Localized: "Ta ghi l\u1EA1i nh\u1EEFng g\xEC c\xF2n \u0111\u1ECDc \u0111\u01B0\u1EE3c."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993217
+    m_Localized: "C\xF3 nh\u1EEFng trang ch\u1EC9 c\xF2n m\u1ED9t d\xF2ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993218
+    m_Localized: "Th\u1EE9 \u0111\xF3 l\u1EA1i rung."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993219
+    m_Localized: "Chu\xF4ng?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993220
+    m_Localized: "Kh\xF4ng. C\xE1i tr\xEAn ng\u1EF1c."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187520
+    m_Localized: "Em bi\u1EBFt n\xF3 \xE0?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187521
+    m_Localized: "Kh\xF4ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187522
+    m_Localized: "V\u1EADy sao em nh\u1EADn ra n\xF3?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187523
+    m_Localized: "Em t\u1EEBng th\u1EA5y n\xF3 s\xE1ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187524
+    m_Localized: "Khi n\xE0o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381824
+    m_Localized: "\u0110\xEAm m\u1ECDi ng\u01B0\u1EDDi qu\xEAn t\xEAn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381825
+    m_Localized: "Em t\u1EEBng th\u1EA5y n\xF3 s\xE1ng."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

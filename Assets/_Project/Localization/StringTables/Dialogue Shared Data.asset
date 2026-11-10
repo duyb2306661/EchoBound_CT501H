@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Dialogue Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Dialogue
+  m_TableCollectionNameGuidString: 68c4685925fafb345a435960c917fb80
+  m_Entries:
+  - m_Id: 2279742951424
+    m_Key: speaker.protagonist
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050176
+    m_Key: speaker.candle_keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050177
+    m_Key: speaker.name_scribe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280112050178
+    m_Key: speaker.shadowless_child
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280120438784
+    m_Key: dialogue.candle_keeper.first.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827392
+    m_Key: dialogue.candle_keeper.first.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827393
+    m_Key: dialogue.candle_keeper.first.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827394
+    m_Key: dialogue.candle_keeper.first.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827395
+    m_Key: dialogue.candle_keeper.first.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827396
+    m_Key: dialogue.candle_keeper.first.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827397
+    m_Key: dialogue.candle_keeper.first.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827398
+    m_Key: dialogue.candle_keeper.first.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827399
+    m_Key: dialogue.candle_keeper.first.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827400
+    m_Key: dialogue.candle_keeper.first.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280128827401
+    m_Key: dialogue.candle_keeper.repeat.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798912
+    m_Key: dialogue.name_scribe.first.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798913
+    m_Key: dialogue.name_scribe.first.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280149798914
+    m_Key: dialogue.name_scribe.first.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993216
+    m_Key: dialogue.name_scribe.first.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993217
+    m_Key: dialogue.name_scribe.repeat.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993218
+    m_Key: dialogue.shadowless_child.first.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993219
+    m_Key: dialogue.shadowless_child.first.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280153993220
+    m_Key: dialogue.shadowless_child.first.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187520
+    m_Key: dialogue.shadowless_child.first.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187521
+    m_Key: dialogue.shadowless_child.first.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187522
+    m_Key: dialogue.shadowless_child.first.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187523
+    m_Key: dialogue.shadowless_child.first.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280158187524
+    m_Key: dialogue.shadowless_child.first.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381824
+    m_Key: dialogue.shadowless_child.first.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2280162381825
+    m_Key: dialogue.shadowless_child.repeat.01
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6328644023939235917
+  references:
+    version: 2
+    RefIds:
+    - rid: 6328644023939235917
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1794291591237

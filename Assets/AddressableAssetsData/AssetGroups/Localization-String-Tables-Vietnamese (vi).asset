@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-Vietnamese (vi)
   m_GUID: b250ea907024a804f8813dc434519882
   m_SerializeEntries:
+  - m_GUID: 47e3cff741d42e64493fb336fbe93c31
+    m_Address: Dialogue_vi
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-vi
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8f57770f6811c9f48a7f9f3a42efad33
     m_Address: Glossary_vi
     m_ReadOnly: 1

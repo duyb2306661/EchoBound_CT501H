@@ -134,6 +134,18 @@ MonoBehaviour:
     m_Localized: Aiming
     m_Metadata:
       m_Items: []
+  - m_Id: 2069686112276480
+    m_Localized: '[E] Talk'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276481
+    m_Localized: '[E / Space] Next'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276482
+    m_Localized: '[E / Space] Close'
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

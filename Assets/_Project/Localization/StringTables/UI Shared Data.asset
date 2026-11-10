@@ -15,6 +15,18 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 2069686112276480
+    m_Key: ui.dialogue.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276481
+    m_Key: ui.dialogue.next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276482
+    m_Key: ui.dialogue.close
+    m_Metadata:
+      m_Items: []
   - m_Id: 2052453709434880
     m_Key: ui.enemy.flyer
     m_Metadata:

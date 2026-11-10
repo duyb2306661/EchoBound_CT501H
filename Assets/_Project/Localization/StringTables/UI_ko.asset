@@ -135,6 +135,18 @@ MonoBehaviour:
     m_Localized: "\uC870\uC900 \uC911"
     m_Metadata:
       m_Items: []
+  - m_Id: 2069686112276480
+    m_Localized: "[E] \uB300\uD654\uD558\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276481
+    m_Localized: "[E / Space] \uB2E4\uC74C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069686112276482
+    m_Localized: "[E / Space] \uB2EB\uAE30"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
