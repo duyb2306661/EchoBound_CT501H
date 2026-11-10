@@ -106,6 +106,18 @@ MonoBehaviour:
     m_Localized: Enter the Archive
     m_Metadata:
       m_Items: []
+  - m_Id: 2033774150078464
+    m_Localized: Pursuing Silent Husk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2033774443679744
+    m_Localized: Detected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2033774443679745
+    m_Localized: Incapacitated
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

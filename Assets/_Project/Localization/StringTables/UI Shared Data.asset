@@ -15,6 +15,18 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 2033774150078464
+    m_Key: ui.enemy.hunter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2033774443679744
+    m_Key: ui.enemy.alerted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2033774443679745
+    m_Key: ui.enemy.incapacitated
+    m_Metadata:
+      m_Items: []
   - m_Id: 998618928828416
     m_Key: ui.route.follow_ash_chapel
     m_Metadata:
