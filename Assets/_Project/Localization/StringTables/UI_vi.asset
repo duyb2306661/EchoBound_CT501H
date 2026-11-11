@@ -146,6 +146,15 @@ MonoBehaviour:
     m_Localized: "[E / Space] \u0110\xF3ng"
     m_Metadata:
       m_Items: []
+  - m_Id: 2369948408401920
+    m_Localized: "THU H\u1ED2I NH\u1EEENG C\xC1I T\xCAN"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2369948521648128
+    m_Localized: "\u0110\xC3 THU H\u1ED2I \u2014 3/3 \xB7 M\xC1U T\u1ED0I \u0110A
+      +1"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

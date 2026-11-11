@@ -15,6 +15,14 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 2369948408401920
+    m_Key: ui.quest.names.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2369948521648128
+    m_Key: ui.quest.names.reward
+    m_Metadata:
+      m_Items: []
   - m_Id: 2069686112276480
     m_Key: ui.dialogue.interact
     m_Metadata:

@@ -138,6 +138,95 @@ MonoBehaviour:
     m_Localized: I have seen it glow before.
     m_Metadata:
       m_Items: []
+  - m_Id: 304346407686144
+    m_Localized: Mara.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346629984256
+    m_Localized: I still guard the gate. I have forgotten whom I promised.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346634178560
+    m_Localized: "Every morning, I read my family\u2019s names on the wall."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346634178561
+    m_Localized: Mara.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372864
+    m_Localized: His name?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372865
+    m_Localized: I cannot be certain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372866
+    m_Localized: "It could not hold the bearer\u2019s name. Only this one remained."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372867
+    m_Localized: Then who is Mara?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372868
+    m_Localized: If he remembered that much, she must have been someone he wanted
+      to hold on to.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372869
+    m_Localized: "Mara \u2014 evacuation record: did not survive that night."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372870
+    m_Localized: If you find more fragments like this, bring them here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372871
+    m_Localized: I will record the names you have brought back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372872
+    m_Localized: At least they have a place in the ledger now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372873
+    m_Localized: Three names. All three are recorded now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372874
+    m_Localized: Take this. It will help you on the road ahead.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372875
+    m_Localized: 'Fragment bearer: unknown.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372876
+    m_Localized: 'Returned by: the one with a luminous object fastened to the chest.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372877
+    m_Localized: "Mara \u2014 evacuation record: did not survive that night."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372878
+    m_Localized: Archive Ledger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372879
+    m_Localized: Remove the Core.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346642567168
+    m_Localized: You cannot. The system will collapse.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346642567169
+    m_Localized: Remove it. Right now.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

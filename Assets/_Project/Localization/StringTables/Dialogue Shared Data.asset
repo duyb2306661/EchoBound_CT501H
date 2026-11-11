@@ -15,6 +15,94 @@ MonoBehaviour:
   m_TableCollectionName: Dialogue
   m_TableCollectionNameGuidString: 68c4685925fafb345a435960c917fb80
   m_Entries:
+  - m_Id: 304346407686144
+    m_Key: fragment.mara.found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346629984256
+    m_Key: fragment.soldier.found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346634178560
+    m_Key: fragment.family.found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346634178561
+    m_Key: dialogue.name_scribe.mara.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372864
+    m_Key: dialogue.name_scribe.mara.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372865
+    m_Key: dialogue.name_scribe.mara.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372866
+    m_Key: dialogue.name_scribe.mara.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372867
+    m_Key: dialogue.name_scribe.mara.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372868
+    m_Key: dialogue.name_scribe.mara.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372869
+    m_Key: dialogue.name_scribe.mara.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372870
+    m_Key: dialogue.name_scribe.mara.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372871
+    m_Key: dialogue.name_scribe.delivery.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372872
+    m_Key: dialogue.name_scribe.delivery.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372873
+    m_Key: dialogue.name_scribe.reward.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372874
+    m_Key: dialogue.name_scribe.reward.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372875
+    m_Key: record.name_scribe.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372876
+    m_Key: record.name_scribe.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372877
+    m_Key: record.name_scribe.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372878
+    m_Key: speaker.archive_ledger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346638372879
+    m_Key: echo.memory.i.voice.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346642567168
+    m_Key: echo.memory.i.voice.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 304346642567169
+    m_Key: echo.memory.i.voice.03
+    m_Metadata:
+      m_Items: []
   - m_Id: 2279742951424
     m_Key: speaker.protagonist
     m_Metadata:
