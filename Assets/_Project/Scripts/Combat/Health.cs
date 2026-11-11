@@ -178,7 +178,7 @@ public class Health : MonoBehaviour
         isDead = true;
 
         Debug.Log(
-            $"{gameObject.name} died.",
+            $"{gameObject.name} reached 0 HP.",
             this
         );
 
