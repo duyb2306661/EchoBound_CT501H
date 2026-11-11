@@ -151,6 +151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 89b444221fa32cd4fb5f25992412fbc7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NameFragmentPickup
-  fragment: 0
+  fragment: 2
   quest: {fileID: 0}
   collected: 0

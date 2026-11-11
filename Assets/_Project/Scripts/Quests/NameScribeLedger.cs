@@ -6,11 +6,15 @@ public sealed class NameScribeLedger : MonoBehaviour
 {
     [SerializeField] private NameFragmentQuest quest;
     [SerializeField] private Collider2D readableArea;
+    [SerializeField] private DialogueData initialRecordConversation;
+
+    private DialogueTrigger dialogueTrigger;
 
     private void Awake()
     {
         if (quest == null) quest = FindFirstObjectByType<NameFragmentQuest>();
         if (readableArea == null) readableArea = GetComponent<Collider2D>();
+        dialogueTrigger = GetComponent<DialogueTrigger>();
     }
 
     private void OnEnable()
@@ -26,7 +30,14 @@ public sealed class NameScribeLedger : MonoBehaviour
 
     private void Refresh()
     {
-        if (readableArea != null)
-            readableArea.enabled = quest != null && quest.ArchiveLedgerEstablished;
+        bool available = quest != null && quest.ArchiveLedgerEstablished;
+        if (readableArea != null) readableArea.enabled = available;
+
+        if (dialogueTrigger == null || quest == null) return;
+        if (available && !quest.HasDelivered(NameFragmentId.Mara) &&
+            initialRecordConversation != null && initialRecordConversation.HasContent())
+            dialogueTrigger.SetConversationOverride(initialRecordConversation);
+        else
+            dialogueTrigger.ClearConversationOverride();
     }
 }

@@ -16451,6 +16451,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NameScribeLedger
   quest: {fileID: 1868312158}
   readableArea: {fileID: 256614857}
+  initialRecordConversation: {fileID: 11400000, guid: ed6273d0d0d94c73b9bd9835dc7b9421, type: 2}
 
 --- !u!61 &3000000003
 BoxCollider2D:

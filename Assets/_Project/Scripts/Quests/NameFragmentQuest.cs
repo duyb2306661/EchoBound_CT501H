@@ -97,8 +97,7 @@ public sealed class NameFragmentQuest : MonoBehaviour
 
         if (newlyDelivered > 0)
         {
-            if (delivered[(int)NameFragmentId.Mara])
-                archiveLedgerEstablished = true;
+            archiveLedgerEstablished = true;
             StateChanged?.Invoke();
         }
         return newlyDelivered;

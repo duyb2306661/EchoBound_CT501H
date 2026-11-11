@@ -35,34 +35,54 @@ public sealed class EchoMemoryISequence : MonoBehaviour
     public bool Playing => playing;
     public event Action MemoryCompleted;
 
+    private EchoDashShrine shrine;
+    private Coroutine scheduledSequence;
+
     private void Awake()
     {
         if (dialogueManager == null)
             dialogueManager = FindFirstObjectByType<DialogueManager>();
+        if (player == null)
+            player = FindFirstObjectByType<PlayerController>();
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnEnable()
     {
-        if (completed || playing) return;
-        PlayerController actor = other.GetComponentInParent<PlayerController>();
-        if (actor == null) return;
+        shrine = FindFirstObjectByType<EchoDashShrine>();
+        if (shrine == null) return;
+
+        shrine.DashAwakened += HandleDashAwakened;
+        if (shrine.Activated && player != null && player.DashUnlocked)
+            ScheduleSequence(player);
+    }
+
+    private void HandleDashAwakened(PlayerController actor)
+    {
+        ScheduleSequence(actor);
+    }
+
+    private void ScheduleSequence(PlayerController actor)
+    {
+        if (completed || playing || scheduledSequence != null || actor == null)
+            return;
+
         player = actor;
         playerCombat = actor.GetComponent<PlayerCombat>();
         playerBody = actor.GetComponent<Rigidbody2D>();
         playerCollider = actor.GetComponent<Collider2D>();
-        StartCoroutine(WaitForAwakenedDash());
+        scheduledSequence = StartCoroutine(BeginAfterDashAwakening());
     }
 
-    private IEnumerator WaitForAwakenedDash()
+    private IEnumerator BeginAfterDashAwakening()
     {
         yield return null;
-        while (player != null &&
-               (!player.DashUnlocked ||
-                (dialogueManager != null && dialogueManager.IsDialogueOpen)))
+        while (dialogueManager != null && dialogueManager.IsDialogueOpen)
             yield return null;
 
-        if (player == null || completed || playing || presentation == null)
+        scheduledSequence = null;
+        if (completed || playing || player == null || presentation == null)
             yield break;
+
         yield return PlayMemory();
     }
 
@@ -147,6 +167,9 @@ public sealed class EchoMemoryISequence : MonoBehaviour
 
     private void OnDisable()
     {
+        if (shrine != null) shrine.DashAwakened -= HandleDashAwakened;
+        StopAllCoroutines();
+        scheduledSequence = null;
         RestoreActor();
         if (presentation != null)
         {

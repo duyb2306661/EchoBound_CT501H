@@ -1,7 +1,11 @@
+using System;
 using UnityEngine;
 
 public class EchoDashShrine : MonoBehaviour
 {
+    public event Action<PlayerController> DashAwakened;
+    public bool Activated => activated;
+
     [Header("Visual Feedback")]
     [SerializeField]
     private SpriteRenderer shrineSprite;
@@ -38,9 +42,7 @@ public class EchoDashShrine : MonoBehaviour
                 activatedColor;
         }
 
-        Debug.Log(
-            "ECHO MEMORY I PLACEHOLDER: " +
-            "Echo Dash unlocked at the Echo Shrine."
-        );
+        DashAwakened?.Invoke(player);
+        Debug.Log("ECHO DASH awakened at the Echo Shrine.", this);
     }
 }
