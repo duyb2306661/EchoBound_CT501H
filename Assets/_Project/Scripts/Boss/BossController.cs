@@ -7,7 +7,7 @@ public enum BossState
     Idle,
     Attack,
     Hurt,
-    Dead
+    Incapacitated
 }
 
 [DisallowMultipleComponent]
