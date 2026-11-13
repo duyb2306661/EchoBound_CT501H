@@ -1038,11 +1038,11 @@ PrefabInstance:
       objectReference: {fileID: 1450525065}
     - target: {fileID: 5453832038729765672, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 152.46
+      value: 157
       objectReference: {fileID: 0}
     - target: {fileID: 5453832038729765672, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -9.14
+      value: -8.35
       objectReference: {fileID: 0}
     - target: {fileID: 5453832038729765672, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4930,11 +4930,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 362a37d50b6070d40b8b6343fe349279, type: 3}
+  m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
-  m_FillMethod: 4
+  m_FillMethod: 0
   m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
@@ -5025,7 +5025,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.0001, y: 0.0001}
+  m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
 --- !u!212 &884749550
 SpriteRenderer:
