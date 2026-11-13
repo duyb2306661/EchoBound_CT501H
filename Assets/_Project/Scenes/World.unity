@@ -6663,7 +6663,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0766519ae3cdbe4c811c18c0a9b821f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BellChamberInteractable
-  sequence: {fileID: 469895824}
   site: 3
 --- !u!61 &911668182
 BoxCollider2D:
@@ -14911,7 +14910,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0766519ae3cdbe4c811c18c0a9b821f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BellChamberInteractable
-  sequence: {fileID: 469895824}
   site: 0
 --- !u!61 &1111232016
 BoxCollider2D:
@@ -15254,7 +15252,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0766519ae3cdbe4c811c18c0a9b821f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BellChamberInteractable
-  sequence: {fileID: 469895824}
   site: 4
 --- !u!61 &1137370411
 BoxCollider2D:
@@ -17883,7 +17880,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0766519ae3cdbe4c811c18c0a9b821f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BellChamberInteractable
-  sequence: {fileID: 469895824}
   site: 2
 --- !u!61 &1642099475
 BoxCollider2D:
@@ -19589,7 +19585,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0766519ae3cdbe4c811c18c0a9b821f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BellChamberInteractable
-  sequence: {fileID: 469895824}
   site: 1
 --- !u!61 &1840925652
 BoxCollider2D:

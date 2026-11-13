@@ -47,6 +47,7 @@ public sealed class BellChamberSequence : MonoBehaviour
     private Mode mode = Mode.Exploring;
     private PlayerControls controls;
     private BellChamberInteractable nearbyObject;
+    private BellChamberInteractable[] chamberSites;
     private BellChamberSite nearbySite;
     private string[] slideKeys;
     private int slideIndex;
@@ -119,6 +120,7 @@ public sealed class BellChamberSequence : MonoBehaviour
             if (playerCollider == null) playerCollider = player.GetComponent<Collider2D>();
         }
         controls = new PlayerControls();
+        chamberSites = FindObjectsByType<BellChamberInteractable>(FindObjectsSortMode.None);
         SetPanel(false);
         SetChoiceButtons(false);
         SetEndButtons(false);
@@ -159,25 +161,12 @@ public sealed class BellChamberSequence : MonoBehaviour
         ShowSlides("ui.bell_chamber.header.memory", ChamberMemory, () => RefreshPrompt());
     }
 
-    public void EnterSite(BellChamberInteractable source, BellChamberSite site, PlayerController actor)
-    {
-        if (actor != player || source == null) return;
-        nearbyObject = source;
-        nearbySite = site;
-        RefreshPrompt();
-    }
-
-    public void ExitSite(BellChamberInteractable source, PlayerController actor)
-    {
-        if (actor != player || source != nearbyObject) return;
-        nearbyObject = null;
-        RefreshPrompt();
-    }
-
     private void Update()
     {
         if (controls == null || !enteredChamber || endingCommitted && mode == Mode.Exploring)
             return;
+        if (mode == Mode.Exploring) RefreshNearbySite();
+
         bool interact = controls.Gameplay.Interact.WasPressedThisFrame();
         bool jump = controls.Gameplay.Jump.WasPressedThisFrame();
 
@@ -348,6 +337,36 @@ public sealed class BellChamberSequence : MonoBehaviour
             ? new Color32(17, 39, 51, 255) : new Color32(13, 48, 43, 255);
     }
 
+    private void RefreshNearbySite()
+    {
+        BellChamberInteractable nearest = null;
+        float nearestDistance = float.PositiveInfinity;
+
+        if (player != null && playerCollider != null && playerCollider.enabled)
+        {
+            Bounds playerBounds = playerCollider.bounds;
+            foreach (BellChamberInteractable candidate in chamberSites)
+            {
+                if (candidate == null || !candidate.isActiveAndEnabled) continue;
+
+                Collider2D interactionArea = candidate.InteractionCollider;
+                if (interactionArea == null || !interactionArea.enabled ||
+                    !interactionArea.bounds.Intersects(playerBounds)) continue;
+
+                float distance = (candidate.transform.position - player.transform.position).sqrMagnitude;
+                if (distance >= nearestDistance) continue;
+
+                nearest = candidate;
+                nearestDistance = distance;
+            }
+        }
+
+        if (nearest == nearbyObject) return;
+        nearbyObject = nearest;
+        if (nearest != null) nearbySite = nearest.Site;
+        RefreshPrompt();
+    }
+
     private void RefreshPrompt()
     {
         if (interactionPrompt == null) return;
@@ -390,7 +409,8 @@ public sealed class BellChamberSequence : MonoBehaviour
 
     private void SetEndButtons(bool enabled)
     {
-        if (returnToTitleButton != null) returnToTitleButton.gameObject.SetActive(enabled);
+        if (returnToTitleButton != null)
+            returnToTitleButton.gameObject.SetActive(enabled && Application.CanStreamedLevelBeLoaded("MainMenu"));
         if (restartWorldButton != null) restartWorldButton.gameObject.SetActive(enabled);
     }
 
@@ -462,7 +482,8 @@ public sealed class BellChamberSequence : MonoBehaviour
     public void ReturnToTitle()
     {
         if (mode != Mode.EndCard) return;
-        SceneManager.LoadScene(Application.CanStreamedLevelBeLoaded("MainMenu") ? "MainMenu" : "World");
+        if (Application.CanStreamedLevelBeLoaded("MainMenu"))
+            SceneManager.LoadScene("MainMenu");
     }
 
     public void RestartWorld()
