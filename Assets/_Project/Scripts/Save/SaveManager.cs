@@ -21,6 +21,11 @@ public sealed class SaveManager : MonoBehaviour
     [SerializeField] private BellChamberSequence bellChamber;
     [SerializeField] private DialogueManager dialogueManager;
 
+    [Header("First Silent Husk")]
+    [SerializeField] private NameFragmentDrop maraFragmentDrop;
+    private Health maraFatherHealth;
+    private SilentHuskIncapacitation maraFatherIncapacitation;
+
     [Header("Save behavior")]
     [SerializeField, Min(0.1f)] private float writeDelaySeconds = 0.6f;
 
@@ -51,6 +56,12 @@ public sealed class SaveManager : MonoBehaviour
         if (echoMemoryIII == null) echoMemoryIII = FindFirstObjectByType<BellKeeperEchoMemoryIII>();
         if (bellChamber == null) bellChamber = FindFirstObjectByType<BellChamberSequence>();
         if (dialogueManager == null) dialogueManager = FindFirstObjectByType<DialogueManager>();
+        if (maraFragmentDrop == null) maraFragmentDrop = FindFirstObjectByType<NameFragmentDrop>();
+        if (maraFragmentDrop != null)
+        {
+            maraFatherHealth = maraFragmentDrop.GetComponent<Health>();
+            maraFatherIncapacitation = maraFragmentDrop.GetComponent<SilentHuskIncapacitation>();
+        }
         Debug.Log("ECHOBOUND save directory: " + Application.persistentDataPath, this);
     }
 
@@ -65,6 +76,7 @@ public sealed class SaveManager : MonoBehaviour
         if (echoMemoryIII != null) echoMemoryIII.MemoryCompleted += RequestSave;
         if (bellKeeper != null) bellKeeper.Defeated += RequestSave;
         if (bellChamber != null) bellChamber.StateChanged += RequestSave;
+        if (maraFatherHealth != null) maraFatherHealth.Died += RequestSave;
     }
 
     private void OnDisable()
@@ -78,6 +90,7 @@ public sealed class SaveManager : MonoBehaviour
         if (echoMemoryIII != null) echoMemoryIII.MemoryCompleted -= RequestSave;
         if (bellKeeper != null) bellKeeper.Defeated -= RequestSave;
         if (bellChamber != null) bellChamber.StateChanged -= RequestSave;
+        if (maraFatherHealth != null) maraFatherHealth.Died -= RequestSave;
     }
 
     private IEnumerator Start()
@@ -193,6 +206,7 @@ public sealed class SaveManager : MonoBehaviour
             data.archiveLedgerEstablished = nameQuest.ArchiveLedgerEstablished;
             data.maxHealthRewardClaimed = nameQuest.RewardClaimed;
         }
+        data.maraFatherIncapacitated = maraFatherHealth != null && maraFatherHealth.IsDead;
         if (progression != null)
         {
             data.greatGapObserved = progression.GreatGapObserved;
@@ -232,6 +246,12 @@ public sealed class SaveManager : MonoBehaviour
         if (nameQuest != null)
             nameQuest.RestoreProgress(data.collectedNames, data.deliveredNames,
                 data.archiveLedgerEstablished, data.maxHealthRewardClaimed);
+        bool maraCollected = nameQuest != null && nameQuest.HasCollected(NameFragmentId.Mara);
+        if (maraFatherIncapacitation != null && (data.maraFatherIncapacitated || maraCollected))
+        {
+            maraFatherIncapacitation.RestoreIncapacitated();
+            maraFragmentDrop.RestoreDroppedFragment(maraCollected);
+        }
         playerHealth.RestoreSnapshot(data.maxHealth, data.currentHealth);
         if (echoShrine != null) echoShrine.RestoreAwakened(data.echoDashUnlocked);
         if (echoMemoryI != null) echoMemoryI.RestoreCompleted(data.echoMemoryICompleted);

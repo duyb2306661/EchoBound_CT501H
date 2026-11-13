@@ -26,6 +26,19 @@ public sealed class NameFragmentDrop : MonoBehaviour
     {
         if (dropped || fragmentPrefab == null) return;
         dropped = true;
+        CreateFragment();
+    }
+
+    public void RestoreDroppedFragment(bool alreadyCollected)
+    {
+        if (dropped) return;
+        dropped = true;
+        if (!alreadyCollected && fragmentPrefab != null)
+            CreateFragment();
+    }
+
+    private void CreateFragment()
+    {
         Vector3 spawnPosition = transform.position + (Vector3)spawnOffset;
         Instantiate(fragmentPrefab, spawnPosition, Quaternion.identity);
     }

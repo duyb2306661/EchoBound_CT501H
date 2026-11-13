@@ -80,6 +80,18 @@ public sealed class SilentHuskIncapacitation : MonoBehaviour
 
     private void HandleIncapacitation()
     {
+        ApplyIncapacitation(true);
+    }
+
+    public void RestoreIncapacitated()
+    {
+        if (incapacitated) return;
+        health.RestoreSnapshot(health.MaxHealth, 0, false);
+        ApplyIncapacitation(false);
+    }
+
+    private void ApplyIncapacitation(bool notify)
+    {
         if (incapacitated)
             return;
         incapacitated = true;
@@ -109,7 +121,10 @@ public sealed class SilentHuskIncapacitation : MonoBehaviour
         fallenColor.a = fadedAlpha;
         spriteRenderer.color = fallenColor;
 
-        onIncapacitated?.Invoke();
-        Debug.Log($"Silent Husk incapacitated: {gameObject.name}", this);
+        if (notify)
+        {
+            onIncapacitated?.Invoke();
+            Debug.Log($"Silent Husk incapacitated: {gameObject.name}", this);
+        }
     }
 }

@@ -512,6 +512,8 @@ public sealed class BellChamberSequence : MonoBehaviour
     public void RestartWorld()
     {
         if (mode != Mode.EndCard) return;
+        SaveManager.DeleteSave();
+        GameSession.BeginNewGame();
         SceneManager.LoadScene("World");
     }
 }

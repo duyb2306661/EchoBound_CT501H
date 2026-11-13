@@ -18,6 +18,7 @@ public sealed class SaveData
     public bool[] deliveredNames = new bool[3];
     public bool archiveLedgerEstablished;
     public bool maxHealthRewardClaimed;
+    public bool maraFatherIncapacitated;
 
     public bool greatGapObserved;
     public bool echoDashAwakened;
