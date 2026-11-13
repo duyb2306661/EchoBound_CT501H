@@ -100,6 +100,7 @@ public sealed class MapManager : MonoBehaviour
     private bool CanOpenMap()
     {
         if (Time.timeScale <= 0f || player == null || saveManager == null) return false;
+        if (!player.isActiveAndEnabled || player.IsDashing) return false;
         if (playerHealth != null && playerHealth.IsDead) return false;
         if (playerRespawn != null && playerRespawn.IsRespawning) return false;
         if (dialogueManager != null && dialogueManager.IsDialogueOpen) return false;
