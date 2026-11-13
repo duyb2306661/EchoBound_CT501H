@@ -183,6 +183,18 @@ MonoBehaviour:
     m_Localized: "Sinh l\u1EF1c"
     m_Metadata:
       m_Items: []
+  - m_Id: 3176307399905280
+    m_Localized: "CH\xC9M NGANG"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293888
+    m_Localized: "LAO T\u1EDAI"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293889
+    m_Localized: "S\xD3NG C\u1ED8NG H\u01AF\u1EDENG"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

@@ -182,6 +182,18 @@ MonoBehaviour:
     m_Localized: Health
     m_Metadata:
       m_Items: []
+  - m_Id: 3176307399905280
+    m_Localized: SLASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293888
+    m_Localized: RUSH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293889
+    m_Localized: RESONANCE WAVE
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

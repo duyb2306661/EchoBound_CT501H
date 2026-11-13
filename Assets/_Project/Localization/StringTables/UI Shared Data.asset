@@ -15,6 +15,18 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 3176307399905280
+    m_Key: ui.boss.attack.slash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293888
+    m_Key: ui.boss.attack.rush
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3176307408293889
+    m_Key: ui.boss.attack.resonance_wave
+    m_Metadata:
+      m_Items: []
   - m_Id: 3150620874035200
     m_Key: ui.boss.bell_keeper
     m_Metadata:

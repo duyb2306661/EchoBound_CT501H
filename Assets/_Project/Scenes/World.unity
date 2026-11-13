@@ -1036,6 +1036,14 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1450525065}
+    - target: {fileID: 160196907331842533, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
+      propertyPath: projectileRoot
+      value: 
+      objectReference: {fileID: 989354544}
+    - target: {fileID: 160196907331842533, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
+      propertyPath: resonanceWavePrefab
+      value: 
+      objectReference: {fileID: 6360822776732700880, guid: d447ebd916fd12d418f63ca37980cdfe, type: 3}
     - target: {fileID: 5453832038729765672, guid: f6bed8d4eefa79d43b12bda766a7b190, type: 3}
       propertyPath: m_LocalPosition.x
       value: 157
@@ -12537,6 +12545,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 987856422}
   m_CullTransparentMesh: 1
+--- !u!1 &989354543
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 989354544}
+  m_Layer: 0
+  m_Name: BellKeeperProjectiles_R11
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &989354544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 989354543}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1218615356}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1019949349
 GameObject:
   m_ObjectHideFlags: 0
@@ -13640,6 +13679,7 @@ Transform:
   - {fileID: 884749548}
   - {fileID: 8896042}
   - {fileID: 1969820145}
+  - {fileID: 989354544}
   m_Father: {fileID: 545855503}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1241303545

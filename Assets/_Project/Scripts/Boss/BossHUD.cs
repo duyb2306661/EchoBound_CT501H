@@ -67,8 +67,9 @@ public sealed class BossHUD : MonoBehaviour
 
     private void UpdateHealth(int current, int maximum)
     {
-        if (healthFill != null) healthFill.fillAmount = maximum > 0
-            ? Mathf.Clamp01((float)current / maximum) : 0f;
+        if (healthFill != null)
+            healthFill.fillAmount = maximum > 0
+                ? Mathf.Clamp01((float)current / maximum) : 0f;
         if (healthValueText != null) healthValueText.text = $"{current} / {maximum}";
     }
 
@@ -79,13 +80,25 @@ public sealed class BossHUD : MonoBehaviour
         {
             BossState.Intro => "ui.boss.state.intro",
             BossState.Idle => "ui.boss.state.idle",
-            BossState.Attack => "ui.boss.state.attack",
+            BossState.Attack => GetLocalizedAttackKey(),
             BossState.Hurt => "ui.boss.state.hurt",
             BossState.Incapacitated => "ui.boss.state.incapacitated",
             _ => "ui.boss.state.idle"
         };
         stateString = new LocalizedString("UI", key);
         stateString.StringChanged += SetStateLabel;
+    }
+
+    private string GetLocalizedAttackKey()
+    {
+        if (bossController == null) return "ui.boss.state.attack";
+        return bossController.CurrentAttack switch
+        {
+            BellKeeperAttackKind.Slash => "ui.boss.attack.slash",
+            BellKeeperAttackKind.Rush => "ui.boss.attack.rush",
+            BellKeeperAttackKind.ResonanceWave => "ui.boss.attack.resonance_wave",
+            _ => "ui.boss.state.attack"
+        };
     }
 
     private void SetStateLabel(string text)
