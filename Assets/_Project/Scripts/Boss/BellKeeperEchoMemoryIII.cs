@@ -177,4 +177,18 @@ public sealed class BellKeeperEchoMemoryIII : MonoBehaviour
         if (playerCombat != null) playerCombat.enabled = combatWasEnabled;
         frozen = false;
     }
+
+    public void RestoreCompleted(bool wasCompleted)
+    {
+        if (routine != null) StopCoroutine(routine);
+        routine = null;
+        playing = false;
+        completed = wasCompleted;
+        RestoreActor();
+        if (presentation != null)
+        {
+            presentation.ClearCaption();
+            presentation.SetOpacity(0f);
+        }
+    }
 }

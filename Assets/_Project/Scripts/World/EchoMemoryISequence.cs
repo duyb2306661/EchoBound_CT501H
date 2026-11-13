@@ -178,4 +178,18 @@ public sealed class EchoMemoryISequence : MonoBehaviour
         }
         playing = false;
     }
+
+    public void RestoreCompleted(bool wasCompleted)
+    {
+        StopAllCoroutines();
+        scheduledSequence = null;
+        playing = false;
+        completed = wasCompleted;
+        RestoreActor();
+        if (presentation != null)
+        {
+            presentation.ClearCaption();
+            presentation.SetOpacity(0f);
+        }
+    }
 }

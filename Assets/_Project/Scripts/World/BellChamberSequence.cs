@@ -42,6 +42,10 @@ public sealed class BellChamberSequence : MonoBehaviour
     public bool ReleasePreviewSeen => releasePreviewSeen;
     public bool SealPreviewSeen => sealPreviewSeen;
     public bool EndingCommitted => endingCommitted;
+    public bool EnteredChamber => enteredChamber;
+    public bool SourceTracesRead => sourceTracesRead;
+    public bool AnchorPatternRead => anchorPatternRead;
+    public event Action StateChanged;
 
     private enum Mode { Exploring, Slides, Selecting, EndCard }
     private Mode mode = Mode.Exploring;
@@ -159,6 +163,7 @@ public sealed class BellChamberSequence : MonoBehaviour
         if (echoMemoryIII == null || !echoMemoryIII.Completed) return;
         enteredChamber = true;
         ShowSlides("ui.bell_chamber.header.memory", ChamberMemory, () => RefreshPrompt());
+        StateChanged?.Invoke();
     }
 
     private void Update()
@@ -278,6 +283,7 @@ public sealed class BellChamberSequence : MonoBehaviour
         SetPanel(false);
         RestoreActor();
         finished?.Invoke();
+        StateChanged?.Invoke();
         RefreshPrompt();
     }
 
@@ -477,6 +483,23 @@ public sealed class BellChamberSequence : MonoBehaviour
         ClearLocalized(ref promptString, OnPrompt);
         ClearLocalized(ref releaseString, OnReleaseLabel);
         ClearLocalized(ref sealString, OnSealLabel);
+    }
+
+    public void RestoreProgress(bool chamberEntered, bool sourceRead,
+        bool anchorRead, bool releaseSeen, bool sealSeen)
+    {
+        enteredChamber = chamberEntered;
+        sourceTracesRead = sourceRead;
+        anchorPatternRead = anchorRead;
+        releasePreviewSeen = releaseSeen;
+        sealPreviewSeen = sealSeen;
+        endingCommitted = false;
+        mode = Mode.Exploring;
+        SetPanel(false);
+        SetChoiceButtons(false);
+        SetEndButtons(false);
+        RestoreActor();
+        RefreshPrompt();
     }
 
     public void ReturnToTitle()

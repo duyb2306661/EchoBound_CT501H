@@ -16,6 +16,26 @@ public sealed class NameFragmentPickup : MonoBehaviour
         area.isTrigger = true;
     }
 
+    private void OnEnable()
+    {
+        if (quest == null) quest = FindFirstObjectByType<NameFragmentQuest>();
+        if (quest != null)
+        {
+            quest.StateChanged += RefreshCollectedState;
+            RefreshCollectedState();
+        }
+    }
+    
+    private void OnDisable()
+    {
+        if (quest != null) quest.StateChanged -= RefreshCollectedState;
+    }
+    
+    private void RefreshCollectedState()
+    {
+        if (quest != null && quest.HasCollected(fragment)) Destroy(gameObject);
+    }
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (collected || other.GetComponentInParent<PlayerController>() == null)

@@ -17,6 +17,11 @@ public sealed class DialogueTrigger : MonoBehaviour
     private DialogueData conversationOverride;
 
     public bool HasCompletedFirstConversation => firstConversationCompleted;
+    public void RestoreFirstConversationCompleted(bool completed)
+    {
+        firstConversationCompleted = completed;
+        conversationOverride = null;
+    }
     public event Action<DialogueTrigger> ConversationCompleted;
 
     public DialogueData CurrentConversation => conversationOverride != null

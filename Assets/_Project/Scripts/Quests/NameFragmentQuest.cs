@@ -111,4 +111,18 @@ public sealed class NameFragmentQuest : MonoBehaviour
         StateChanged?.Invoke();
         return true;
     }
+
+    public void RestoreProgress(bool[] savedCollected, bool[] savedDelivered,
+        bool ledgerEstablished, bool rewardAlreadyClaimed)
+    {
+        for (int i = 0; i < 3; i++)
+        {
+            collected[i] = savedCollected != null && savedCollected.Length > i && savedCollected[i];
+            delivered[i] = collected[i] && savedDelivered != null &&
+                savedDelivered.Length > i && savedDelivered[i];
+        }
+        archiveLedgerEstablished = ledgerEstablished;
+        rewardClaimed = rewardAlreadyClaimed;
+        StateChanged?.Invoke();
+    }
 }

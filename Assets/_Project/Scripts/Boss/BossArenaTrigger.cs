@@ -140,6 +140,21 @@ public sealed class BossArenaTrigger : MonoBehaviour
         ApplySeals(false, false);
     }
 
+    public void RestoreClearedForSave(bool memoryIIICompleted)
+    {
+        encounterCleared = true;
+        arenaLocked = false;
+        introCompleted = true;
+        echoMemoryIIICompleted = memoryIIICompleted;
+        if (introDialogueTrigger != null)
+        {
+            introDialogueTrigger.ClearConversationOverride();
+            introDialogueTrigger.enabled = false;
+        }
+        if (bossHUD != null) bossHUD.Hide();
+        ApplySeals(false, !memoryIIICompleted);
+    }
+
     private void ApplySeals(bool westClosed, bool eastClosed)
     {
         if (westSeal != null) westSeal.SetActive(westClosed);

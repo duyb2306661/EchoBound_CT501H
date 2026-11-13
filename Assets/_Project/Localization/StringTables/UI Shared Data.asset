@@ -315,6 +315,18 @@ MonoBehaviour:
     m_Key: ui.bell_chamber.end.restart
     m_Metadata:
       m_Items: []
+  - m_Id: 3357272193683456
+    m_Key: ui.menu.tagline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626496
+    m_Key: ui.menu.save_exists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626497
+    m_Key: ui.menu.no_save
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

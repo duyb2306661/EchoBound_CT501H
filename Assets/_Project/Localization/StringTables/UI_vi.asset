@@ -322,6 +322,19 @@ MonoBehaviour:
     m_Localized: "CH\u01A0I L\u1EA0I"
     m_Metadata:
       m_Items: []
+  - m_Id: 3357272193683456
+    m_Localized: "M\u1ED9t th\xE0nh ph\u1ED1 \u0111\xE3 qu\xEAn t\xEAn m\xECnh. M\u1ED9t
+      ng\u01B0\u1EDDi quay v\u1EC1 n\u01A1i h\u1ECD t\u1EEBng c\u1ED1 qu\xEAn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626496
+    m_Localized: "H\xC0NH TR\xCCNH \u0110\xC3 L\u01AFU"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626497
+    m_Localized: "KH\u1EDEI \u0110\u1EA6U H\xC0NH TR\xCCNH"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

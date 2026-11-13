@@ -319,6 +319,19 @@ MonoBehaviour:
     m_Localized: PLAY AGAIN
     m_Metadata:
       m_Items: []
+  - m_Id: 3357272193683456
+    m_Localized: A city that forgot its name. One person returns to the place they
+      tried to forget.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626496
+    m_Localized: SAVED JOURNEY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3357272235626497
+    m_Localized: BEGIN YOUR JOURNEY
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

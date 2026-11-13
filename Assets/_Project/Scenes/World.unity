@@ -17834,6 +17834,63 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &1632769003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1632769004}
+  - component: {fileID: 1632769005}
+  m_Layer: 0
+  m_Name: SaveManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1632769004
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632769003}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1820225082}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1632769005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632769003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2edf25dcd79ee246ac686686e048e38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveManager
+  player: {fileID: 1450525065}
+  playerRespawn: {fileID: 1450525069}
+  playerHealth: {fileID: 1450525063}
+  nameQuest: {fileID: 1868312158}
+  progression: {fileID: 60886161}
+  echoShrine: {fileID: 2548320766401428374}
+  echoMemoryI: {fileID: 3000000002}
+  bellKeeper: {fileID: 214200182}
+  arena: {fileID: 8896043}
+  echoMemoryIII: {fileID: 601790448}
+  bellChamber: {fileID: 469895824}
+  dialogueManager: {fileID: 1889312345}
+  writeDelaySeconds: 0.6
 --- !u!1 &1642099472
 GameObject:
   m_ObjectHideFlags: 0
@@ -19280,6 +19337,7 @@ Transform:
   - {fileID: 1126307782}
   - {fileID: 601790447}
   - {fileID: 469895825}
+  - {fileID: 1632769004}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1821799980
@@ -21119,6 +21177,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 123deeea5868575458438abda2715bf7, type: 3}
+--- !u!114 &2548320766401428374 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4581523897602906236, guid: 123deeea5868575458438abda2715bf7, type: 3}
+  m_PrefabInstance: {fileID: 2548320766401428373}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2157e4b829123e4e836496335d80414, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EchoDashShrine
 --- !u!1001 &5648080139110132270
 PrefabInstance:
   m_ObjectHideFlags: 0

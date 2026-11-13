@@ -45,4 +45,11 @@ public class EchoDashShrine : MonoBehaviour
         DashAwakened?.Invoke(player);
         Debug.Log("ECHO DASH awakened at the Echo Shrine.", this);
     }
+
+    public void RestoreAwakened(bool wasActivated)
+    {
+        if (!wasActivated) return;
+        activated = true;
+        if (shrineSprite != null) shrineSprite.color = activatedColor;
+    }
 }

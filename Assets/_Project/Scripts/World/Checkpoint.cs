@@ -1,7 +1,9 @@
+using System;
 using UnityEngine;
 
 public class Checkpoint : MonoBehaviour
 {
+    public static event Action CheckpointReached;
     [Header("Checkpoint")]
     [SerializeField]
     private Transform respawnPoint;
@@ -73,5 +75,6 @@ public class Checkpoint : MonoBehaviour
                 this
             );
         }
+        CheckpointReached?.Invoke();
     }
 }

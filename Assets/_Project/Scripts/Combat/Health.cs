@@ -168,6 +168,14 @@ public class Health : MonoBehaviour
         );
     }
 
+    public void RestoreSnapshot(int savedMaxHealth, int savedHealth, bool notify = true)
+    {
+        maxHealth = Mathf.Max(1, savedMaxHealth);
+        currentHealth = Mathf.Clamp(savedHealth, 0, maxHealth);
+        isDead = currentHealth == 0;
+        if (notify) HealthChanged?.Invoke(currentHealth, maxHealth);
+    }
+
     private void Die()
     {
         if (isDead)

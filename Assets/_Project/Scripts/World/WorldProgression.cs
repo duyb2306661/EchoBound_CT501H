@@ -96,4 +96,15 @@ public sealed class WorldProgression : MonoBehaviour
 
         return changed;
     }
+
+    public void RestoreProgress(bool observed, bool dashAwakened,
+        bool enteredShortcut, bool returnedShortcut, bool crossedGap)
+    {
+        greatGapObserved = observed;
+        echoDashAwakened = dashAwakened || (player != null && player.DashUnlocked);
+        shortcutEntered = enteredShortcut;
+        shortcutReturned = returnedShortcut;
+        greatGapCrossed = crossedGap;
+        StateChanged?.Invoke();
+    }
 }

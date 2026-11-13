@@ -300,6 +300,20 @@ public sealed class BossController : MonoBehaviour
         PhaseChanged?.Invoke(1);
     }
 
+    public void RestoreIncapacitatedForSave()
+    {
+        encounterActive = false;
+        bossHealth.GetComponent<Health>().RestoreSnapshot(bossHealth.MaxHealth, 0, false);
+        body.linearVelocity = Vector2.zero;
+        body.bodyType = RigidbodyType2D.Static;
+        SetIgnorePlayerCollision(false);
+        if (physicalCollider != null) physicalCollider.isTrigger = true;
+        phaseTwoTransitionComplete = false;
+        transform.rotation = startRotation * Quaternion.Euler(0f, 0f, -72f);
+        RemoveActiveWaves();
+        ChangeState(BossState.Incapacitated);
+    }
+
     public void CompletePhaseTwoTransition()
     {
         if (!encounterActive || phase != 2 ||

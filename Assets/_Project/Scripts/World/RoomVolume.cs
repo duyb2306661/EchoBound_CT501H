@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 [RequireComponent(typeof(BoxCollider2D))]
@@ -9,6 +10,12 @@ public class RoomVolume : MonoBehaviour
     public static string CurrentRoomId { get; private set; } = "";
     public string RoomId => roomId;
     public string RoomName => roomName;
+    public static event Action<string> RoomEntered;
+
+    public static void RestoreCurrentRoomId(string roomId)
+    {
+        CurrentRoomId = roomId ?? "";
+    }
 
     public void Configure(string id, string name)
     {
@@ -22,6 +29,7 @@ public class RoomVolume : MonoBehaviour
             return;
 
         CurrentRoomId = roomId;
+        RoomEntered?.Invoke(roomId);
         Debug.Log($"Entered {roomId}: {roomName}", this);
     }
 
