@@ -103,7 +103,7 @@ public sealed class BossController : MonoBehaviour
 
     private void Update()
     {
-        if (!encounterActive || currentState == BossState.Dead) return;
+        if (!encounterActive || currentState == BossState.Incapacitated) return;
         stateSeconds += Time.deltaTime;
 
         switch (currentState)
@@ -217,7 +217,7 @@ public sealed class BossController : MonoBehaviour
         body.bodyType = RigidbodyType2D.Static;
         if (physicalCollider != null) physicalCollider.isTrigger = true;
         transform.rotation = startRotation * Quaternion.Euler(0f, 0f, -72f);
-        ChangeState(BossState.Dead);
+        ChangeState(BossState.Incapacitated);
         Defeated?.Invoke();
     }
 
@@ -236,7 +236,7 @@ public sealed class BossController : MonoBehaviour
                 case BossState.Attack:
                     visuals.color = new Color(1f, 0.77f, 0.48f, normalColor.a);
                     break;
-                case BossState.Dead:
+                case BossState.Incapacitated:
                     visuals.color = new Color(normalColor.r * 0.60f,
                         normalColor.g * 0.70f, normalColor.b * 0.80f, normalColor.a);
                     break;

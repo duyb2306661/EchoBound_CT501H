@@ -81,7 +81,7 @@ public sealed class BossHUD : MonoBehaviour
             BossState.Idle => "ui.boss.state.idle",
             BossState.Attack => "ui.boss.state.attack",
             BossState.Hurt => "ui.boss.state.hurt",
-            BossState.Dead => "ui.boss.state.incapacitated",
+            BossState.Incapacitated => "ui.boss.state.incapacitated",
             _ => "ui.boss.state.idle"
         };
         stateString = new LocalizedString("UI", key);
