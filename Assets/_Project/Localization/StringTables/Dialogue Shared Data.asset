@@ -15,6 +15,50 @@ MonoBehaviour:
   m_TableCollectionName: Dialogue
   m_TableCollectionNameGuidString: 68c4685925fafb345a435960c917fb80
   m_Entries:
+  - m_Id: 1055127725461504
+    m_Key: speaker.bell_keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896960
+    m_Key: dialogue.bell_keeper.intro.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896961
+    m_Key: dialogue.bell_keeper.intro.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896962
+    m_Key: dialogue.bell_keeper.intro.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896963
+    m_Key: dialogue.bell_keeper.intro.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896964
+    m_Key: dialogue.bell_keeper.intro.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896965
+    m_Key: dialogue.bell_keeper.intro.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896966
+    m_Key: dialogue.bell_keeper.intro.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285568
+    m_Key: dialogue.bell_keeper.intro.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285569
+    m_Key: dialogue.bell_keeper.intro.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285570
+    m_Key: dialogue.bell_keeper.intro.10
+    m_Metadata:
+      m_Items: []
   - m_Id: 304346407686144
     m_Key: fragment.mara.found
     m_Metadata:

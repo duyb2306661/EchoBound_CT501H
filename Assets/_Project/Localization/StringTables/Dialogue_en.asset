@@ -227,6 +227,50 @@ MonoBehaviour:
     m_Localized: Remove it. Right now.
     m_Metadata:
       m_Items: []
+  - m_Id: 1055127725461504
+    m_Localized: Bell Keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896960
+    m_Localized: The Core.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896961
+    m_Localized: No.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896962
+    m_Localized: You know what this is?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896963
+    m_Localized: Take it away.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896964
+    m_Localized: I need to go inside.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896965
+    m_Localized: No.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896966
+    m_Localized: I do not intend to put it into the Bell.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285568
+    m_Localized: I do not know you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285569
+    m_Localized: But you know the Core.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285570
+    m_Localized: That is enough.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

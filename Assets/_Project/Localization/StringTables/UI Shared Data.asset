@@ -15,6 +15,34 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 3150620874035200
+    m_Key: ui.boss.bell_keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195968
+    m_Key: ui.boss.state.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195969
+    m_Key: ui.boss.state.idle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195970
+    m_Key: ui.boss.state.attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195971
+    m_Key: ui.boss.state.hurt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195972
+    m_Key: ui.boss.state.incapacitated
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195973
+    m_Key: ui.boss.health
+    m_Metadata:
+      m_Items: []
   - m_Id: 2369948408401920
     m_Key: ui.quest.names.title
     m_Metadata:

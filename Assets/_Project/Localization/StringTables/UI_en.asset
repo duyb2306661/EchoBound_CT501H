@@ -154,6 +154,34 @@ MonoBehaviour:
     m_Localized: "RECOVERED \u2014 3/3 \xB7 MAX HP +1"
     m_Metadata:
       m_Items: []
+  - m_Id: 3150620874035200
+    m_Localized: Bell Keeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195968
+    m_Localized: Confrontation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195969
+    m_Localized: Closing in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195970
+    m_Localized: Striking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195971
+    m_Localized: Staggered
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195972
+    m_Localized: Incapacitated
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150621050195973
+    m_Localized: Health
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

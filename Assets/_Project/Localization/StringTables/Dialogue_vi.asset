@@ -238,6 +238,50 @@ MonoBehaviour:
     m_Localized: "R\xFAt \u0111i. Ngay b\xE2y gi\u1EDD."
     m_Metadata:
       m_Items: []
+  - m_Id: 1055127725461504
+    m_Localized: "K\u1EBB Gi\u1EEF Chu\xF4ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896960
+    m_Localized: "L\xF5i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896961
+    m_Localized: "Kh\xF4ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896962
+    m_Localized: "\xD4ng bi\u1EBFt th\u1EE9 n\xE0y?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896963
+    m_Localized: "Mang n\xF3 \u0111i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896964
+    m_Localized: "T\xF4i c\u1EA7n v\xE0o trong."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896965
+    m_Localized: "Kh\xF4ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055127993896966
+    m_Localized: "T\xF4i kh\xF4ng \u0111\u1ECBnh \u0111\u01B0a n\xF3 v\xE0o Chu\xF4ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285568
+    m_Localized: "Ta kh\xF4ng bi\u1EBFt ng\u01B0\u01A1i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285569
+    m_Localized: "Nh\u01B0ng \xF4ng bi\u1EBFt c\xE1i L\xF5i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1055128002285570
+    m_Localized: "Th\u1EBF l\xE0 \u0111\u1EE7."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
