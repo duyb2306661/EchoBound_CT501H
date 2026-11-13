@@ -43,6 +43,8 @@ public sealed class BellChamberSequence : MonoBehaviour
     public bool SealPreviewSeen => sealPreviewSeen;
     public bool EndingCommitted => endingCommitted;
     public bool EnteredChamber => enteredChamber;
+    public bool CanDisplayMap => mode == Mode.Exploring && !endingCommitted;
+
     public bool SourceTracesRead => sourceTracesRead;
     public bool AnchorPatternRead => anchorPatternRead;
     public event Action StateChanged;

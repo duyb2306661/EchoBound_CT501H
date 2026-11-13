@@ -337,6 +337,71 @@ MonoBehaviour:
     m_Localized: "\uC5EC\uC815\uC744 \uC2DC\uC791\uD558\uC138\uC694"
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Localized: "\uBCA0\uC774\uB77C \uC9C0\uB3C4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Localized: "\uBC1D\uC740 \uBC29: \uD0D0\uD5D8 \uC644\uB8CC \u2022 \uCCAD\uB85D\uC0C9:
+      \uD604\uC7AC \uC704\uCE58"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Localized: "TAB / SELECT: \uC9C0\uB3C4 \uB2EB\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Localized: "\uB2EB\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Localized: "\uBFCC\uB9AC \uC2E0\uC804"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Localized: "\uBFCC\uB9AC \uD68C\uB791"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Localized: "\uAC70\uB300\uD55C \uD2C8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Localized: "\uC7AC\uC758 \uC608\uBC30\uB2F9 \u2014 \uC0C1\uCE35"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Localized: "\uC7AC\uC758 \uC608\uBC30\uB2F9 \u2014 \uD558\uCE35"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Localized: "\uBA54\uC544\uB9AC \uC2E0\uC804"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Localized: "\uC9C0\uB984\uAE38 \uC218\uC9C1 \uD1B5\uB85C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Localized: "\uAE30\uB85D \uBCF4\uAD00\uC18C \uC785\uAD6C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Localized: "\uAE4A\uC740 \uAE30\uB85D \uBCF4\uAD00\uC18C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Localized: "\uC885\uC758 \uC2EC\uCE35"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Localized: "\uC885\uC9C0\uAE30\uC758 \uAD00\uBB38"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Localized: "\uC885\uC758 \uBC29"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

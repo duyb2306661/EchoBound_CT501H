@@ -327,6 +327,70 @@ MonoBehaviour:
     m_Key: ui.menu.no_save
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Key: ui.map.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Key: ui.map.legend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Key: ui.map.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Key: ui.map.close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Key: ui.map.room.r01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Key: ui.map.room.r02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Key: ui.map.room.r03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Key: ui.map.room.r04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Key: ui.map.room.r05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Key: ui.map.room.r06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Key: ui.map.room.r07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Key: ui.map.room.r08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Key: ui.map.room.r09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Key: ui.map.room.r10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Key: ui.map.room.r11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Key: ui.map.room.r12
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

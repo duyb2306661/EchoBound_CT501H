@@ -335,6 +335,71 @@ MonoBehaviour:
     m_Localized: "KH\u1EDEI \u0110\u1EA6U H\xC0NH TR\xCCNH"
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Localized: "B\u1EA2N \u0110\u1ED2 VEYRA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Localized: "V\xF9ng s\xE1ng: \u0111\xE3 kh\xE1m ph\xE1 \u2022 Vi\u1EC1n lam:
+      v\u1ECB tr\xED hi\u1EC7n t\u1EA1i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Localized: "TAB / SELECT: \u0111\xF3ng b\u1EA3n \u0111\u1ED3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Localized: "\u0110\xF3ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Localized: "\u0110\u1EC1n R\u1EC5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Localized: "H\xE0nh Lang R\u1EC5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Localized: "Kho\u1EA3ng Tr\u1ED1ng L\u1EDBn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Localized: "Nh\xE0 Nguy\u1EC7n Tro \u2014 T\u1EA7ng Tr\xEAn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Localized: "Nh\xE0 Nguy\u1EC7n Tro \u2014 T\u1EA7ng D\u01B0\u1EDBi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Localized: "\u0110\u1EC1n V\u1ECDng \xC2m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Localized: "Tr\u1EE5c L\u1ED1i T\u1EAFt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Localized: "C\u1EEDa Kho L\u01B0u Tr\u1EEF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Localized: "Kho L\u01B0u Tr\u1EEF S\xE2u"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Localized: "H\u1EA7m Chu\xF4ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Localized: "C\u1ED5ng K\u1EBB Gi\u1EEF Chu\xF4ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Localized: "Ph\xF2ng Chu\xF4ng"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

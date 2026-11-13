@@ -332,6 +332,70 @@ MonoBehaviour:
     m_Localized: BEGIN YOUR JOURNEY
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Localized: VEYRA MAP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Localized: "Lit: explored \u2022 Cyan: current room"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Localized: 'TAB / SELECT: close map'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Localized: Root Shrine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Localized: Root Corridor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Localized: Great Gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Localized: "Ash Chapel \u2014 Upper"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Localized: "Ash Chapel \u2014 Lower"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Localized: Echo Shrine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Localized: Shortcut Shaft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Localized: Archive Entrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Localized: Deep Archive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Localized: Bell Depths
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Localized: Bell Keeper Gate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Localized: Bell Chamber
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

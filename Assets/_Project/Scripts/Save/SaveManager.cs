@@ -30,6 +30,14 @@ public sealed class SaveManager : MonoBehaviour
     [SerializeField, Min(0.1f)] private float writeDelaySeconds = 0.6f;
 
     private readonly HashSet<string> visitedRooms = new HashSet<string>();
+
+    public bool HasVisitedRoom(string roomId)
+    {
+        return !string.IsNullOrEmpty(roomId) &&
+            (visitedRooms.Contains(roomId) || RoomVolume.CurrentRoomId == roomId);
+    }
+
+
     private bool initializing = true;
     private bool savePending;
     private float nextWriteTime;

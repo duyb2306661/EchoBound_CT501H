@@ -330,6 +330,71 @@ MonoBehaviour:
     m_Localized: "\u65C5\u3092\u59CB\u3081\u3088\u3046"
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Localized: "\u30F4\u30A7\u30A4\u30E9\u306E\u5730\u56F3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Localized: "\u660E\u308B\u3044\u90E8\u5C4B\uFF1A\u63A2\u7D22\u6E08\u307F \u2022
+      \u9752\u7DD1\uFF1A\u73FE\u5728\u5730"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Localized: "TAB / SELECT\uFF1A\u5730\u56F3\u3092\u9589\u3058\u308B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Localized: "\u9589\u3058\u308B"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Localized: "\u6839\u306E\u795E\u6BBF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Localized: "\u6839\u306E\u56DE\u5ECA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Localized: "\u5927\u304D\u306A\u65AD\u7D76"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Localized: "\u7070\u306E\u793C\u62DD\u5802 \u2014 \u4E0A\u5C64"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Localized: "\u7070\u306E\u793C\u62DD\u5802 \u2014 \u4E0B\u5C64"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Localized: "\u6B8B\u97FF\u306E\u795E\u6BBF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Localized: "\u8FD1\u9053\u306E\u7E26\u5751"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Localized: "\u8A18\u9332\u5EAB\u306E\u5165\u53E3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Localized: "\u8A18\u9332\u5EAB\u6DF1\u90E8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Localized: "\u9418\u306E\u6DF1\u5C64"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Localized: "\u9418\u5B88\u308A\u306E\u9580"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Localized: "\u9418\u306E\u9593"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

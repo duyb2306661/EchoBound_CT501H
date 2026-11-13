@@ -331,6 +331,70 @@ MonoBehaviour:
     m_Localized: "\u5F00\u542F\u65C5\u7A0B"
     m_Metadata:
       m_Items: []
+  - m_Id: 3375100749729792
+    m_Localized: "\u7EF4\u62C9\u5730\u56FE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729793
+    m_Localized: "\u4EAE\u8D77\u533A\u57DF\uFF1A\u5DF2\u63A2\u7D22 \u2022 \u9752\u7EFF\u8272\uFF1A\u5F53\u524D\u4F4D\u7F6E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729794
+    m_Localized: "TAB / SELECT\uFF1A\u5173\u95ED\u5730\u56FE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729795
+    m_Localized: "\u5173\u95ED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729796
+    m_Localized: "\u6839\u4E4B\u795E\u6BBF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729797
+    m_Localized: "\u6839\u4E4B\u56DE\u5ECA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729798
+    m_Localized: "\u5DE8\u5927\u88C2\u9699"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729799
+    m_Localized: "\u7070\u70EC\u793C\u62DC\u5802 \u2014 \u4E0A\u5C42"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729800
+    m_Localized: "\u7070\u70EC\u793C\u62DC\u5802 \u2014 \u4E0B\u5C42"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729801
+    m_Localized: "\u56DE\u54CD\u795E\u6BBF"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100749729802
+    m_Localized: "\u6377\u5F84\u7AD6\u4E95"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312704
+    m_Localized: "\u6863\u6848\u5E93\u5165\u53E3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312705
+    m_Localized: "\u6863\u6848\u5E93\u6DF1\u5904"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312706
+    m_Localized: "\u949F\u4E4B\u6DF1\u5904"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312707
+    m_Localized: "\u5B88\u949F\u4EBA\u4E4B\u95E8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3375100762312708
+    m_Localized: "\u949F\u5BA4"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
