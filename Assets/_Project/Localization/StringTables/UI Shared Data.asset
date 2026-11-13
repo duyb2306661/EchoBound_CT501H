@@ -219,6 +219,102 @@ MonoBehaviour:
     m_Key: ui.objective_find_bell
     m_Metadata:
       m_Items: []
+  - m_Id: 3302036578029568
+    m_Key: ui.bell_chamber.header.memory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029569
+    m_Key: ui.bell_chamber.header.source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029570
+    m_Key: ui.bell_chamber.header.anchor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029571
+    m_Key: ui.bell_chamber.header.preview_release
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029572
+    m_Key: ui.bell_chamber.header.preview_seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029573
+    m_Key: ui.bell_chamber.header.choice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223872
+    m_Key: ui.bell_chamber.header.ending_release
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223873
+    m_Key: ui.bell_chamber.header.ending_seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223874
+    m_Key: ui.bell_chamber.advance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223875
+    m_Key: ui.bell_chamber.choice.costs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223876
+    m_Key: ui.bell_chamber.choice.hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223877
+    m_Key: ui.bell_chamber.choice.release
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223878
+    m_Key: ui.bell_chamber.choice.seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223879
+    m_Key: ui.bell_chamber.prompt.source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223880
+    m_Key: ui.bell_chamber.prompt.anchor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223881
+    m_Key: ui.bell_chamber.prompt.release
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223882
+    m_Key: ui.bell_chamber.prompt.seal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223883
+    m_Key: ui.bell_chamber.prompt.choose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223884
+    m_Key: ui.bell_chamber.prompt.first_source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223885
+    m_Key: ui.bell_chamber.prompt.first_anchor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223886
+    m_Key: ui.bell_chamber.prompt.both_previews
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223887
+    m_Key: ui.bell_chamber.end.navigation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223888
+    m_Key: ui.bell_chamber.end.return_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223889
+    m_Key: ui.bell_chamber.end.restart
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

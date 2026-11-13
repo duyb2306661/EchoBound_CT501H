@@ -222,6 +222,103 @@ MonoBehaviour:
     m_Localized: To whom?
     m_Metadata:
       m_Items: []
+  - m_Id: 3302036578029568
+    m_Localized: MEMORIES RETURN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029569
+    m_Localized: SOURCE TRACES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029570
+    m_Localized: THE ANCHOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029571
+    m_Localized: "PREVIEW \u2014 RELEASE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029572
+    m_Localized: "PREVIEW \u2014 SEAL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036578029573
+    m_Localized: FINAL CHOICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223872
+    m_Localized: RELEASE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223873
+    m_Localized: SEAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223874
+    m_Localized: "E / Space \u2014 Continue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223875
+    m_Localized: One path preserves identity and truth; the other preserves Veyra
+      and its future.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223876
+    m_Localized: "\u2190 / \u2192 select \xB7 E confirm \xB7 or click"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223877
+    m_Localized: "RELEASE \xB7 Keep your identity"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223878
+    m_Localized: "SEAL \xB7 Preserve Veyra"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223879
+    m_Localized: '[E] Inspect source traces'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223880
+    m_Localized: '[E] Inspect the anchor pattern'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223881
+    m_Localized: '[E] Preview Release'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223882
+    m_Localized: '[E] Preview Seal'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223883
+    m_Localized: '[E] Decide at the Bell'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223884
+    m_Localized: Inspect the source traces first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223885
+    m_Localized: Inspect the anchor pattern first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223886
+    m_Localized: Preview both paths before deciding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223887
+    m_Localized: Return to Menu or Play Again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223888
+    m_Localized: RETURN TO MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3302036582223889
+    m_Localized: PLAY AGAIN
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

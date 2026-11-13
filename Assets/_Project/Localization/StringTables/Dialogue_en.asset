@@ -295,6 +295,278 @@ MonoBehaviour:
     m_Localized: I cannot trust you.
     m_Metadata:
       m_Items: []
+  - m_Id: 1236507226853376
+    m_Localized: If you take the Core away, what am I to do with the Bell?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507256213504
+    m_Localized: Keep it asleep.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507256213505
+    m_Localized: And the Core?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407808
+    m_Localized: Do not let it return here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407809
+    m_Localized: For how long?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407810
+    m_Localized: I understand.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407811
+    m_Localized: The figure holding the Core turns. It is you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407812
+    m_Localized: You.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407813
+    m_Localized: Do you remember me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407814
+    m_Localized: Not all of it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407815
+    m_Localized: That day, you told me to keep it from returning.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407816
+    m_Localized: You kept your promise.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407817
+    m_Localized: Did I?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407818
+    m_Localized: Good.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407819
+    m_Localized: His eyes close. He is still breathing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407820
+    m_Localized: A research chamber. The Core schematics.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407821
+    m_Localized: Families once came to the Bell to hear loved ones again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407822
+    m_Localized: A hand tears the Core free from its mount.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407823
+    m_Localized: "\u201CAren, keep your hand there.\u201D \u2014 Aren."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407824
+    m_Localized: ECHO DASH was a learned reflex, awakened again by the Roots.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407825
+    m_Localized: Aren remembers designing the Core, leaving Veyra, and choosing to
+      sever those memories.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407826
+    m_Localized: The once-crossed memory paths now run separately.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602112
+    m_Localized: Years of the Bell sleeping let the source traces settle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602113
+    m_Localized: The Bell Keeper created that quiet, without realizing it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602114
+    m_Localized: "The Core on Aren\u2019s chest pulses in time with their body."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602115
+    m_Localized: "Years of close contact tuned the regulator to Aren\u2019s resonance."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602116
+    m_Localized: "That pattern of selfhood could help the Roots distinguish one person\u2019s
+      memories from another\u2019s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602117
+    m_Localized: 'Preview: the Core and Bell break; the pull ceases.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602118
+    m_Localized: Memories follow their source traces back to the living.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602119
+    m_Localized: The Roots lose their stabilizer and begin to die; Veyra must evacuate.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602120
+    m_Localized: Aren keeps their identity and the truth; the city loses the place
+      that sustained it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602121
+    m_Localized: 'Preview: the Core fixes a pattern of selfhood as an anchor.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602122
+    m_Localized: Memories return; the Roots live; Veyra has a future.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602123
+    m_Localized: "The path for calling the dead\u2019s memories closes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602124
+    m_Localized: The old Aren ends; others lose their link to Aren. A new person
+      can still learn and remember.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602125
+    m_Localized: Aren removes the Core and places it at the central junction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602126
+    m_Localized: The Bell and Core shatter. One last chime passes through the Roots.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602127
+    m_Localized: Memories that still have a path home rush back to their owners.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602128
+    m_Localized: The Silent Husks stop. Some remember names and loved ones.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602129
+    m_Localized: "The father in the tunnel opens his eyes. \u201CMara.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602130
+    m_Localized: "Mara\u2019s Echo fades beside the glowing Roots, then disappears."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602131
+    m_Localized: "The Bell Keeper opens his eyes and sees his old friend. \u201CAren.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602132
+    m_Localized: "\u201CYou remember?\u201D \u2014 \u201CYes.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602133
+    m_Localized: He leaves his post and walks upward beside Aren.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602134
+    m_Localized: The Roots die in sections; water shifts course and old structures
+      weaken.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602135
+    m_Localized: Veyra has time to evacuate. People call one another by name as they
+      pack.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602136
+    m_Localized: Aren leaves the city, carrying memory and responsibility.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602137
+    m_Localized: They remembered who they were, just in time to say farewell to a
+      fading city.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602138
+    m_Localized: Aren returns the Core to the central mechanism, fixing a pattern
+      of selfhood as an anchor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602139
+    m_Localized: The Bell rings. Memories return to Veyra, and the Roots steady.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796416
+    m_Localized: "The paths for calling the dead\u2019s echoes close."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796417
+    m_Localized: "Aren\u2019s life memories fall away: childhood, friends, their
+      own name."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796418
+    m_Localized: The anchor keeps only a boundary pattern. The old Aren ends.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796419
+    m_Localized: A stranger steps out. The Bell Keeper looks at them, then turns
+      away.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796420
+    m_Localized: "Mara\u2019s father follows a remembered name and finds the Shadowless
+      Child."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796421
+    m_Localized: "\u201CMara?\u201D \u2014 \u201CMara.\u201D Her Echo remains by
+      the glowing Roots."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796422
+    m_Localized: The Name Scribe still has the page describing the one with a glowing
+      object on their chest.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796423
+    m_Localized: The words remain, but the scribe cannot connect them to the passing
+      stranger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796424
+    m_Localized: At the Great Gap, the body recalls ECHO DASH and crosses.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796425
+    m_Localized: The chest is empty. The learned movement remains.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796426
+    m_Localized: "The stranger wakes at the Root Shrine: \u201CWho are you?\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796427
+    m_Localized: "The Candle Keeper answers: \u201CI am the Candle Keeper.\u201D"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796428
+    m_Localized: "He returns. The stranger says, \u201CCandle Keeper.\u201D A new
+      memory has stayed."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796429
+    m_Localized: "The city remembers everyone\u2019s name, except the one who saved
+      it."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

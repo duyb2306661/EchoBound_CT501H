@@ -291,6 +291,262 @@ MonoBehaviour:
     m_Key: dialogue.shadowless_child.repeat.01
     m_Metadata:
       m_Items: []
+  - m_Id: 1236507226853376
+    m_Key: echo.memory.iii.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507256213504
+    m_Key: echo.memory.iii.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507256213505
+    m_Key: echo.memory.iii.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407808
+    m_Key: echo.memory.iii.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407809
+    m_Key: echo.memory.iii.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407810
+    m_Key: echo.memory.iii.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407811
+    m_Key: echo.memory.iii.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407812
+    m_Key: echo.memory.iii.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407813
+    m_Key: echo.memory.iii.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407814
+    m_Key: echo.memory.iii.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407815
+    m_Key: echo.memory.iii.11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407816
+    m_Key: echo.memory.iii.12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407817
+    m_Key: echo.memory.iii.13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407818
+    m_Key: echo.memory.iii.14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407819
+    m_Key: echo.memory.iii.15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407820
+    m_Key: r12.memory.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407821
+    m_Key: r12.memory.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407822
+    m_Key: r12.memory.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407823
+    m_Key: r12.memory.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407824
+    m_Key: r12.memory.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407825
+    m_Key: r12.memory.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507260407826
+    m_Key: r12.source.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602112
+    m_Key: r12.source.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602113
+    m_Key: r12.source.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602114
+    m_Key: r12.anchor.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602115
+    m_Key: r12.anchor.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602116
+    m_Key: r12.anchor.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602117
+    m_Key: r12.preview.release.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602118
+    m_Key: r12.preview.release.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602119
+    m_Key: r12.preview.release.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602120
+    m_Key: r12.preview.release.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602121
+    m_Key: r12.preview.seal.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602122
+    m_Key: r12.preview.seal.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602123
+    m_Key: r12.preview.seal.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602124
+    m_Key: r12.preview.seal.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602125
+    m_Key: r12.ending.release.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602126
+    m_Key: r12.ending.release.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602127
+    m_Key: r12.ending.release.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602128
+    m_Key: r12.ending.release.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602129
+    m_Key: r12.ending.release.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602130
+    m_Key: r12.ending.release.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602131
+    m_Key: r12.ending.release.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602132
+    m_Key: r12.ending.release.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602133
+    m_Key: r12.ending.release.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602134
+    m_Key: r12.ending.release.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602135
+    m_Key: r12.ending.release.11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602136
+    m_Key: r12.ending.release.12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602137
+    m_Key: r12.ending.release.13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602138
+    m_Key: r12.ending.seal.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507264602139
+    m_Key: r12.ending.seal.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796416
+    m_Key: r12.ending.seal.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796417
+    m_Key: r12.ending.seal.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796418
+    m_Key: r12.ending.seal.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796419
+    m_Key: r12.ending.seal.06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796420
+    m_Key: r12.ending.seal.07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796421
+    m_Key: r12.ending.seal.08
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796422
+    m_Key: r12.ending.seal.09
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796423
+    m_Key: r12.ending.seal.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796424
+    m_Key: r12.ending.seal.11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796425
+    m_Key: r12.ending.seal.12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796426
+    m_Key: r12.ending.seal.13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796427
+    m_Key: r12.ending.seal.14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796428
+    m_Key: r12.ending.seal.15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1236507268796429
+    m_Key: r12.ending.seal.16
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
