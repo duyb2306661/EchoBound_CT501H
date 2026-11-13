@@ -15,6 +15,34 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 07c37ee9a5f11f8419377819c1c6191b
   m_Entries:
+  - m_Id: 3250138781110272
+    m_Key: ui.boss.attack.falling_echo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664704
+    m_Key: ui.boss.state.phase_transition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664705
+    m_Key: ui.boss.state.guard_return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664706
+    m_Key: ui.boss.state.combo_pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053312
+    m_Key: ui.boss.phase2.fragment.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053313
+    m_Key: ui.boss.phase2.fragment.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053314
+    m_Key: ui.boss.phase2.fragment.03
+    m_Metadata:
+      m_Items: []
   - m_Id: 3176307399905280
     m_Key: ui.boss.attack.slash
     m_Metadata:

@@ -83,6 +83,9 @@ public sealed class BossHUD : MonoBehaviour
             BossState.Attack => GetLocalizedAttackKey(),
             BossState.Hurt => "ui.boss.state.hurt",
             BossState.Incapacitated => "ui.boss.state.incapacitated",
+            BossState.PhaseTransition => "ui.boss.state.phase_transition",
+            BossState.GuardReturn => "ui.boss.state.guard_return",
+            BossState.ComboPause => "ui.boss.state.combo_pause",
             _ => "ui.boss.state.idle"
         };
         stateString = new LocalizedString("UI", key);
@@ -97,6 +100,7 @@ public sealed class BossHUD : MonoBehaviour
             BellKeeperAttackKind.Slash => "ui.boss.attack.slash",
             BellKeeperAttackKind.Rush => "ui.boss.attack.rush",
             BellKeeperAttackKind.ResonanceWave => "ui.boss.attack.resonance_wave",
+            BellKeeperAttackKind.FallingEcho => "ui.boss.attack.falling_echo",
             _ => "ui.boss.state.attack"
         };
     }

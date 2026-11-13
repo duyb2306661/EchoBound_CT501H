@@ -7,14 +7,18 @@ public enum BossState
     Idle,
     Attack,
     Hurt,
-    Incapacitated
+    Incapacitated,
+    PhaseTransition,
+    GuardReturn,
+    ComboPause
 }
 
 public enum BellKeeperAttackKind
 {
     Slash,
     Rush,
-    ResonanceWave
+    ResonanceWave,
+    FallingEcho
 }
 
 [DisallowMultipleComponent]
@@ -66,6 +70,27 @@ public sealed class BossController : MonoBehaviour
     [SerializeField, Min(1)] private int waveDamage = 1;
     [SerializeField] private Vector2 waveSpawnOffset = new Vector2(0.90f, -0.18f);
 
+    [Header("Phase 2 - Canonical Guarding")]
+    [SerializeField] private Transform bellDoorGuardAnchor;
+    [SerializeField, Min(1f)] private float phaseTwoSpeedMultiplier = 1.20f;
+    [SerializeField, Min(0.1f)] private float guardMoveSpeed = 7.5f;
+    [SerializeField, Min(0.1f)] private float guardArrivalDistance = 0.22f;
+    [SerializeField, Min(0.1f)] private float guardReturnTimeoutSeconds = 3.6f;
+    [SerializeField, Min(0.1f)] private float guardPlayerSeparation = 0.75f;
+    [SerializeField, Min(0.01f)] private float phaseTwoComboPauseSeconds = 0.24f;
+
+    [Header("Phase 2 - Falling Echo")]
+    [SerializeField] private BellKeeperFallingEcho fallingEchoPrefab;
+    [SerializeField, Min(1)] private int fallingEchoCount = 2;
+    [SerializeField, Min(0.1f)] private float fallingEchoSpacing = 1.45f;
+    [SerializeField] private float fallingEchoGroundY = -9.47f;
+    [SerializeField, Min(0.5f)] private float fallingEchoStartHeight = 6.0f;
+    [SerializeField, Min(0.01f)] private float fallingEchoWindupSeconds = 0.62f;
+    [SerializeField, Min(0.01f)] private float fallingEchoWarningSeconds = 0.72f;
+    [SerializeField, Min(0.1f)] private float fallingEchoFallSpeed = 14f;
+    [SerializeField, Min(1)] private int fallingEchoDamage = 1;
+    [SerializeField, Min(0.01f)] private float fallingEchoRecoverySeconds = 0.72f;
+
     [Header("Target Detection")]
     [SerializeField, Min(0.5f)] private float decisionRange = 12f;
     [SerializeField, Min(0.1f)] private float closeRange = 2.30f;
@@ -76,6 +101,7 @@ public sealed class BossController : MonoBehaviour
     [SerializeField] private Color slashWarningColor = new Color(0.96f, 0.70f, 0.42f, 0.52f);
     [SerializeField] private Color rushWarningColor = new Color(0.87f, 0.48f, 0.38f, 0.52f);
     [SerializeField] private Color waveWarningColor = new Color(0.56f, 0.81f, 0.93f, 0.58f);
+    [SerializeField] private Color fallingWarningColor = new Color(0.60f, 0.83f, 0.96f, 0.50f);
 
     [Header("Runtime State")]
     [SerializeField] private BossState currentState = BossState.Intro;
@@ -90,6 +116,8 @@ public sealed class BossController : MonoBehaviour
     public event Action<BossState> StateChanged;
     public event Action<int> PhaseChanged;
     public event Action Defeated;
+    public event Action<int> GuardReturned;
+    public event Action<BellKeeperAttackKind> AttackExecuted;
 
     private Rigidbody2D body;
     private SpriteRenderer visuals;
@@ -106,6 +134,12 @@ public sealed class BossController : MonoBehaviour
     private int facing = 1;
     private bool actionApplied;
     private bool dashHitApplied;
+    private int phaseTwoComboStep;
+    private int completedGuardReturns;
+    private float guardGoalX;
+    private int phaseTwoComboNumber;
+    private bool phaseTwoTransitionComplete;
+    private Collider2D playerPhysicalCollider;
 
     private void Awake()
     {
@@ -114,6 +148,7 @@ public sealed class BossController : MonoBehaviour
         physicalCollider = GetComponent<Collider2D>();
         if (bossHealth == null) bossHealth = GetComponent<BossHealth>();
         if (player == null) player = FindFirstObjectByType<PlayerController>();
+        if (player != null) playerPhysicalCollider = player.GetComponent<Collider2D>();
         if (attackTelegraph == null)
         {
             Transform child = transform.Find("BellKeeperAttackTelegraph");
@@ -175,7 +210,22 @@ public sealed class BossController : MonoBehaviour
                 UpdateAttack();
                 break;
             case BossState.Hurt:
-                if (stateSeconds >= hurtSeconds) ChangeState(BossState.Idle);
+                if (stateSeconds >= hurtSeconds)
+                {
+                    if (phase == 2) BeginGuardReturn();
+                    else ChangeState(BossState.Idle);
+                }
+                break;
+            case BossState.PhaseTransition:
+                break;
+            case BossState.GuardReturn:
+                if (Mathf.Abs(transform.position.x - guardGoalX) <= guardArrivalDistance ||
+                    stateSeconds >= guardReturnTimeoutSeconds)
+                    CompleteGuardReturn();
+                break;
+            case BossState.ComboPause:
+                if (stateSeconds >= phaseTwoComboPauseSeconds)
+                    BeginPhaseTwoAttack();
                 break;
         }
     }
@@ -187,15 +237,24 @@ public sealed class BossController : MonoBehaviour
         if (encounterActive && player != null && currentState == BossState.Idle)
         {
             float dx = player.transform.position.x - transform.position.x;
-            if (Mathf.Abs(dx) > attackDistance * 0.82f)
+            if (phase == 1 && Mathf.Abs(dx) > attackDistance * 0.82f)
                 horizontal = Mathf.Sign(dx) * walkSpeed;
+            else if (phase == 2 && dx > attackDistance * 1.5f &&
+                     transform.position.x < Mathf.Min(guardGoalX, rightBoundaryX))
+                horizontal = walkSpeed * phaseTwoSpeedMultiplier;
+        }
+        else if (encounterActive && currentState == BossState.GuardReturn)
+        {
+            float remaining = guardGoalX - transform.position.x;
+            if (Mathf.Abs(remaining) > guardArrivalDistance)
+                horizontal = Mathf.Sign(remaining) * guardMoveSpeed;
         }
         else if (encounterActive && currentState == BossState.Attack &&
                  currentAttack == BellKeeperAttackKind.Rush &&
-                 stateSeconds >= rushWindupSeconds &&
-                 stateSeconds < rushWindupSeconds + rushDurationSeconds)
+                 stateSeconds >= CurrentWindup() &&
+                 stateSeconds < CurrentWindup() + CurrentActiveTime())
         {
-            horizontal = facing * rushSpeed;
+            horizontal = facing * rushSpeed * PhaseSpeed();
             TryDealRushDamage();
         }
 
@@ -218,6 +277,12 @@ public sealed class BossController : MonoBehaviour
         attackSequence = 0;
         actionApplied = false;
         dashHitApplied = false;
+        phaseTwoComboStep = 0;
+        phaseTwoComboNumber = 0;
+        completedGuardReturns = 0;
+        phaseTwoTransitionComplete = false;
+        guardGoalX = Mathf.Clamp(160.2f, leftBoundaryX, rightBoundaryX);
+        SetIgnorePlayerCollision(false);
         body.bodyType = originalBodyType;
         transform.SetPositionAndRotation(startPosition, startRotation);
         body.linearVelocity = Vector2.zero;
@@ -235,8 +300,66 @@ public sealed class BossController : MonoBehaviour
         PhaseChanged?.Invoke(1);
     }
 
+    public void CompletePhaseTwoTransition()
+    {
+        if (!encounterActive || phase != 2 ||
+            currentState != BossState.PhaseTransition) return;
+        phaseTwoTransitionComplete = true;
+        BeginGuardReturn();
+    }
+
+    private float PhaseSpeed() => phase == 2 ? phaseTwoSpeedMultiplier : 1f;
+
+    private void BeginGuardReturn()
+    {
+        if (phase != 2 || !phaseTwoTransitionComplete) return;
+        float anchor = bellDoorGuardAnchor != null
+            ? bellDoorGuardAnchor.position.x : 160.2f;
+        float target = anchor;
+        if (player != null)
+            target = Mathf.Max(target, player.transform.position.x + guardPlayerSeparation);
+        guardGoalX = Mathf.Clamp(target, leftBoundaryX + 0.2f, rightBoundaryX - 0.05f);
+        SetIgnorePlayerCollision(true);
+        ChangeState(BossState.GuardReturn);
+    }
+
+    private void CompleteGuardReturn()
+    {
+        SetIgnorePlayerCollision(false);
+        body.linearVelocityX = 0f;
+        completedGuardReturns++;
+        GuardReturned?.Invoke(completedGuardReturns);
+        ChangeState(BossState.Idle);
+    }
+
+    private void SetIgnorePlayerCollision(bool ignore)
+    {
+        if (physicalCollider != null && playerPhysicalCollider != null)
+            Physics2D.IgnoreCollision(physicalCollider, playerPhysicalCollider, ignore);
+    }
+
+    private void BeginPhaseTwoAttack()
+    {
+        if (player == null || phase != 2) return;
+        currentAttack = phaseTwoComboStep switch
+        {
+            0 => BellKeeperAttackKind.Rush,
+            1 => BellKeeperAttackKind.Slash,
+            _ => BellKeeperAttackKind.FallingEcho
+        };
+        facing = player.transform.position.x < transform.position.x ? -1 : 1;
+        visuals.flipX = facing < 0;
+        ChangeState(BossState.Attack);
+        ShowAttackTelegraph();
+    }
+
     private void BeginAttack()
     {
+        if (phase == 2)
+        {
+            BeginPhaseTwoAttack();
+            return;
+        }
         float distance = Mathf.Abs(player.transform.position.x - transform.position.x);
         if (distance <= Mathf.Max(closeRange, strikeDistance))
             currentAttack = attackSequence % 3 == 2
@@ -271,35 +394,57 @@ public sealed class BossController : MonoBehaviour
                 case BellKeeperAttackKind.ResonanceWave:
                     SpawnResonanceWave();
                     break;
+                case BellKeeperAttackKind.FallingEcho:
+                    SpawnFallingEchoes();
+                    break;
             }
+            AttackExecuted?.Invoke(currentAttack);
         }
         if (stateSeconds >= windup + active + recovery)
-            ChangeState(BossState.Idle);
+        {
+            if (phase == 2)
+            {
+                phaseTwoComboStep++;
+                if (phaseTwoComboStep < 3) ChangeState(BossState.ComboPause);
+                else
+                {
+                    phaseTwoComboStep = 0;
+                    phaseTwoComboNumber++;
+                    BeginGuardReturn();
+                }
+            }
+            else ChangeState(BossState.Idle);
+        }
     }
 
     private float CurrentWindup()
     {
-        return currentAttack switch
+        float raw = currentAttack switch
         {
             BellKeeperAttackKind.Slash => strikeWindupSeconds,
             BellKeeperAttackKind.Rush => rushWindupSeconds,
+            BellKeeperAttackKind.FallingEcho => fallingEchoWindupSeconds,
             _ => waveWindupSeconds
         };
+        return raw / PhaseSpeed();
     }
 
     private float CurrentActiveTime()
     {
-        return currentAttack == BellKeeperAttackKind.Rush ? rushDurationSeconds : 0f;
+        return currentAttack == BellKeeperAttackKind.Rush
+            ? rushDurationSeconds / PhaseSpeed() : 0f;
     }
 
     private float CurrentRecovery()
     {
-        return currentAttack switch
+        float raw = currentAttack switch
         {
             BellKeeperAttackKind.Slash => strikeRecoverySeconds,
             BellKeeperAttackKind.Rush => rushRecoverySeconds,
+            BellKeeperAttackKind.FallingEcho => fallingEchoRecoverySeconds,
             _ => waveRecoverySeconds
         };
+        return raw / PhaseSpeed();
     }
 
     private void TryDealSlashDamage()
@@ -346,20 +491,48 @@ public sealed class BossController : MonoBehaviour
             leftBoundaryX, rightBoundaryX);
     }
 
+    private void SpawnFallingEchoes()
+    {
+        if (fallingEchoPrefab == null)
+        {
+            Debug.LogError("BellKeeperFallingEcho prefab reference needs assignment.", this);
+            return;
+        }
+        if (player == null) return;
+        float baseX = player.transform.position.x;
+        float startX = baseX - (fallingEchoCount - 1) * fallingEchoSpacing * 0.5f;
+        for (int i = 0; i < fallingEchoCount; i++)
+        {
+            float x = Mathf.Clamp(startX + i * fallingEchoSpacing,
+                leftBoundaryX + 0.45f, rightBoundaryX - 0.45f);
+            BellKeeperFallingEcho shard = Instantiate(fallingEchoPrefab,
+                new Vector3(x, fallingEchoGroundY + fallingEchoStartHeight, 0f),
+                Quaternion.identity, projectileRoot);
+            shard.Initialize(fallingEchoGroundY, fallingEchoWarningSeconds,
+                fallingEchoFallSpeed * PhaseSpeed(), fallingEchoDamage);
+        }
+    }
+
     private void RemoveActiveWaves()
     {
         if (projectileRoot == null) return;
         for (int i = projectileRoot.childCount - 1; i >= 0; i--)
         {
             Transform child = projectileRoot.GetChild(i);
-            if (child.GetComponent<BellKeeperResonanceWave>() != null)
+            if (child.GetComponent<BellKeeperResonanceWave>() != null ||
+                child.GetComponent<BellKeeperFallingEcho>() != null)
+            {
+                foreach (Collider2D collider in child.GetComponentsInChildren<Collider2D>())
+                    collider.enabled = false;
                 Destroy(child.gameObject);
+            }
         }
     }
 
     private void UpdateFacing()
     {
-        if (player == null || currentState == BossState.Attack) return;
+        if (player == null || currentState == BossState.Attack ||
+            currentState == BossState.PhaseTransition) return;
         facing = player.transform.position.x < transform.position.x ? -1 : 1;
         visuals.flipX = facing < 0;
     }
@@ -386,6 +559,12 @@ public sealed class BossController : MonoBehaviour
                 centerOffset = slashHitboxOffset.x;
                 color = slashWarningColor;
                 break;
+            case BellKeeperAttackKind.FallingEcho:
+                worldWidth = 1.4f;
+                worldHeight = 0.35f;
+                centerOffset = 0f;
+                color = fallingWarningColor;
+                break;
             case BellKeeperAttackKind.Rush:
                 worldWidth = 4.0f;
                 worldHeight = 0.55f;
@@ -404,7 +583,8 @@ public sealed class BossController : MonoBehaviour
         Transform tr = attackTelegraph.transform;
         tr.localPosition = new Vector3(facing * centerOffset / sx,
             currentAttack == BellKeeperAttackKind.Slash ? slashHitboxOffset.y / sy :
-            currentAttack == BellKeeperAttackKind.ResonanceWave ? waveSpawnOffset.y / sy : -0.2f / sy, -0.05f);
+            currentAttack == BellKeeperAttackKind.ResonanceWave ? waveSpawnOffset.y / sy :
+            currentAttack == BellKeeperAttackKind.FallingEcho ? -0.7f / sy : -0.2f / sy, -0.05f);
         tr.localScale = new Vector3(worldWidth / sx, worldHeight / sy, 1f);
         attackTelegraph.color = color;
         ShowTelegraph(true);
@@ -417,13 +597,26 @@ public sealed class BossController : MonoBehaviour
 
     private void HandleHealthChanged(int current, int maximum)
     {
-        if (phase == 1 && maximum > 0 && current > 0 && current * 2 <= maximum)
+        if (encounterActive && phase == 1 && maximum > 0 && current > 0 &&
+            current * 2 <= maximum)
         {
+            previousHealth = current;
             phase = 2;
+            phaseTwoComboStep = 0;
+            phaseTwoTransitionComplete = false;
+            body.linearVelocityX = 0f;
+            RemoveActiveWaves();
+            ChangeState(BossState.PhaseTransition);
             PhaseChanged?.Invoke(2);
+            return;
         }
-        if (current < previousHealth && current > 0 && encounterActive)
+        if (current < previousHealth && current > 0 && encounterActive &&
+            currentState != BossState.PhaseTransition &&
+            currentState != BossState.GuardReturn)
+        {
+            if (phase == 2) phaseTwoComboStep = 0;
             ChangeState(BossState.Hurt);
+        }
         previousHealth = current;
     }
 
@@ -432,7 +625,9 @@ public sealed class BossController : MonoBehaviour
         encounterActive = false;
         body.linearVelocity = Vector2.zero;
         body.bodyType = RigidbodyType2D.Static;
+        SetIgnorePlayerCollision(false);
         if (physicalCollider != null) physicalCollider.isTrigger = true;
+        phaseTwoTransitionComplete = false;
         transform.rotation = startRotation * Quaternion.Euler(0f, 0f, -72f);
         RemoveActiveWaves();
         ChangeState(BossState.Incapacitated);
@@ -455,6 +650,12 @@ public sealed class BossController : MonoBehaviour
                     break;
                 case BossState.Attack:
                     visuals.color = new Color(1f, 0.77f, 0.48f, normalColor.a);
+                    break;
+                case BossState.PhaseTransition:
+                    visuals.color = new Color(0.68f, 0.80f, 0.94f, normalColor.a);
+                    break;
+                case BossState.GuardReturn:
+                    visuals.color = new Color(0.69f, 0.66f, 0.79f, normalColor.a);
                     break;
                 case BossState.Incapacitated:
                     visuals.color = new Color(normalColor.r * 0.60f,

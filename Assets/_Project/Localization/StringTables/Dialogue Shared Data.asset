@@ -15,6 +15,30 @@ MonoBehaviour:
   m_TableCollectionName: Dialogue
   m_TableCollectionNameGuidString: 68c4685925fafb345a435960c917fb80
   m_Entries:
+  - m_Id: 1170777823301632
+    m_Key: dialogue.bell_keeper.phase2.01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016832
+    m_Key: dialogue.bell_keeper.phase2.02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016833
+    m_Key: dialogue.bell_keeper.phase2.03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016834
+    m_Key: dialogue.bell_keeper.phase2.04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016835
+    m_Key: dialogue.bell_keeper.phase2.05
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016836
+    m_Key: dialogue.bell_keeper.phase2.06
+    m_Metadata:
+      m_Items: []
   - m_Id: 1055127725461504
     m_Key: speaker.bell_keeper
     m_Metadata:

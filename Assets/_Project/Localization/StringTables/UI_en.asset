@@ -194,6 +194,34 @@ MonoBehaviour:
     m_Localized: RESONANCE WAVE
     m_Metadata:
       m_Items: []
+  - m_Id: 3250138781110272
+    m_Localized: FALLING ECHO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664704
+    m_Localized: RESONANCE FRACTURE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664705
+    m_Localized: GUARD THE DOOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138814664706
+    m_Localized: RECOVERING RHYTHM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053312
+    m_Localized: How long have I stood here?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053313
+    m_Localized: I made a promise.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3250138823053314
+    m_Localized: To whom?
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

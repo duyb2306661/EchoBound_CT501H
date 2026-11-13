@@ -271,6 +271,30 @@ MonoBehaviour:
     m_Localized: That is enough.
     m_Metadata:
       m_Items: []
+  - m_Id: 1170777823301632
+    m_Localized: No.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016832
+    m_Localized: "If it reaches the Bell\u2014"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016833
+    m_Localized: It will start again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016834
+    m_Localized: "I told you. I won\u2019t take it in there."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016835
+    m_Localized: "I don\u2019t remember you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1170778033016836
+    m_Localized: I cannot trust you.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
