@@ -33,7 +33,11 @@ MonoBehaviour:
   m_defaultTextMeshProUITextContainerSize: {x: 200, y: 50}
   m_autoSizeTextContainer: 0
   m_IsTextObjectScaleStatic: 0
-  m_fallbackFontAssets: []
+  m_fallbackFontAssets:
+  - {fileID: 11400000, guid: bef8104c20ba63d4184ea5a30de5a96b, type: 2}
+  - {fileID: 11400000, guid: a0efe365c4fd76743ae632ab21e79e69, type: 2}
+  - {fileID: 11400000, guid: c364b46050db9ad4a89e615afcbca0e4, type: 2}
+  - {fileID: 11400000, guid: 1c3c038344de68b4c960b9ad327d0020, type: 2}
   m_matchMaterialPreset: 1
   m_HideSubTextObjects: 0
   m_defaultSpriteAsset: {fileID: 11400000, guid: c41005c129ba4d66911b75229fd70b45,
