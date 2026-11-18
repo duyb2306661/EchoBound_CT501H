@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.Localization;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -32,6 +33,7 @@ public sealed class PauseMenuController : MonoBehaviour
     private bool playerWasEnabled;
     private bool combatWasEnabled;
     private float timeScaleBeforePause = 1f;
+    private GameObject selectedBeforePause;
     private LocalizedString pauseLocalization;
     private LocalizedString resumeLocalization;
     private LocalizedString settingsLocalization;
@@ -109,11 +111,16 @@ public sealed class PauseMenuController : MonoBehaviour
         playerWasEnabled = player != null && player.enabled;
         combatWasEnabled = playerCombat != null && playerCombat.enabled;
         timeScaleBeforePause = Time.timeScale;
+        selectedBeforePause = EventSystem.current != null
+            ? EventSystem.current.currentSelectedGameObject : null;
         paused = true;
         if (player != null) player.enabled = false;
         if (playerCombat != null) playerCombat.enabled = false;
         Time.timeScale = 0f;
         pausePanel.SetActive(true);
+        if (EventSystem.current != null && resumeButton != null &&
+            resumeButton.isActiveAndEnabled && resumeButton.interactable)
+            EventSystem.current.SetSelectedGameObject(resumeButton.gameObject);
     }
     public void Resume()
     {
@@ -124,6 +131,13 @@ public sealed class PauseMenuController : MonoBehaviour
         Time.timeScale = timeScaleBeforePause;
         if (player != null) player.enabled = playerWasEnabled;
         if (playerCombat != null) playerCombat.enabled = combatWasEnabled;
+        if (EventSystem.current != null)
+        {
+            GameObject previous = selectedBeforePause != null && selectedBeforePause.activeInHierarchy
+                ? selectedBeforePause : null;
+            EventSystem.current.SetSelectedGameObject(previous);
+        }
+        selectedBeforePause = null;
         paused = false;
     }
     public void OpenSettings()

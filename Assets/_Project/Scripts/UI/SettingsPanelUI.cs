@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.Localization;
 using UnityEngine.UI;
 [DisallowMultipleComponent]
@@ -28,6 +29,7 @@ public sealed class SettingsPanelUI : MonoBehaviour
     [SerializeField] private TMP_Text backLabelText;
     [SerializeField] private Button backButton;
     private GameObject returnPanel;
+    private GameObject selectedBeforeSettings;
     private LocalizedString titleLocalization;
     private LocalizedString audioLocalization;
     private LocalizedString masterLocalization;
@@ -88,10 +90,20 @@ public sealed class SettingsPanelUI : MonoBehaviour
     private void Open(GameObject previousPanel)
     {
         if (settingsPanel == null || audioSettings == null) return;
+        selectedBeforeSettings = EventSystem.current != null
+            ? EventSystem.current.currentSelectedGameObject : null;
         returnPanel = previousPanel;
         RefreshSliders();
         if (returnPanel != null) returnPanel.SetActive(false);
         settingsPanel.SetActive(true);
+        if (EventSystem.current != null)
+        {
+            GameObject first = masterSlider != null && masterSlider.isActiveAndEnabled &&
+                masterSlider.interactable ? masterSlider.gameObject :
+                backButton != null && backButton.isActiveAndEnabled &&
+                backButton.interactable ? backButton.gameObject : null;
+            EventSystem.current.SetSelectedGameObject(first);
+        }
     }
     public void Close()
     {
@@ -99,6 +111,19 @@ public sealed class SettingsPanelUI : MonoBehaviour
         GameObject panel = returnPanel;
         returnPanel = null;
         if (panel != null) panel.SetActive(true);
+        if (EventSystem.current != null)
+        {
+            GameObject previous = selectedBeforeSettings != null &&
+                selectedBeforeSettings.activeInHierarchy ? selectedBeforeSettings : null;
+            if (previous == null && panel != null)
+            {
+                Button fallback = panel.GetComponentInChildren<Button>();
+                if (fallback != null && fallback.isActiveAndEnabled && fallback.interactable)
+                    previous = fallback.gameObject;
+            }
+            EventSystem.current.SetSelectedGameObject(previous);
+        }
+        selectedBeforeSettings = null;
     }
     private void RefreshSliders()
     {
