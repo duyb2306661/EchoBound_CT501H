@@ -400,6 +400,30 @@ MonoBehaviour:
     m_Localized: "Ph\xF2ng Chu\xF4ng"
     m_Metadata:
       m_Items: []
+  - m_Id: 4904296789626880
+    m_Localized: "V\u1EC1 menu ch\xEDnh"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119296
+    m_Localized: "\xC2M THANH"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119297
+    m_Localized: "\xC2m l\u01B0\u1EE3ng t\u1ED5ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119298
+    m_Localized: "Nh\u1EA1c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119299
+    m_Localized: "Hi\u1EC7u \u1EE9ng \xE2m thanh"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119300
+    m_Localized: "Thay \u0111\u1ED5i \u0111\u01B0\u1EE3c l\u01B0u t\u1EF1 \u0111\u1ED9ng"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

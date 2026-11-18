@@ -391,6 +391,30 @@ MonoBehaviour:
     m_Key: ui.map.room.r12
     m_Metadata:
       m_Items: []
+  - m_Id: 4904296789626880
+    m_Key: ui.pause.return_to_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119296
+    m_Key: ui.settings.audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119297
+    m_Key: ui.settings.master
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119298
+    m_Key: ui.settings.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119299
+    m_Key: ui.settings.sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119300
+    m_Key: ui.settings.hint
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

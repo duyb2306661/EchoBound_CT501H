@@ -396,6 +396,30 @@ MonoBehaviour:
     m_Localized: Bell Chamber
     m_Metadata:
       m_Items: []
+  - m_Id: 4904296789626880
+    m_Localized: Return to Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119296
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119297
+    m_Localized: Master Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119298
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119299
+    m_Localized: Sound Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4904297016119300
+    m_Localized: Changes are saved automatically
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
