@@ -1,0 +1,10 @@
+source	license	original asset	ECHOBOUND role	integration changes
+LuizMelo Tiny Platformer Forest	CC0-1.0	Tileset(16x16)/Tileset.png	R01-R12 gameplay surface	Multiple slicing; art-only tilemap; mint/teal palette; source collision tile renderer hidden while collider topology is preserved
+LuizMelo Tiny Platformer Forest	CC0-1.0	Background/Layer_01.png; Layer_02.png; Layer_03.png	Imported reference/depth material	Bilinear import and no mipmaps; evaluated during composition; not used as the final dominant backdrop
+OpenDuelyst / Counterplay Games	CC0-1.0	f2_3rdgeneral.png + plist	Aren/player	TexturePacker plist slicing; 38 PPU; custom foot pivot; idle/run/jump/attack/hurt clips; cyan-white tint
+OpenDuelyst / Counterplay Games	CC0-1.0	f1_3rdgeneral.png + plist	Bell Keeper boss	Plist slicing; guard/advance/slash/hurt/incapacitated mapping; luminous teal tint; gameplay callbacks retained
+OpenDuelyst / Counterplay Games	CC0-1.0	f4_crawler; f4_husk; neutral_monsterdragonhawk; neutral_shadowranged	Vỏ Câm crawler/hunter/flyer/spitter	Plist slicing; per-species controllers; hit/fallen clips; unified palette; existing AI/facing/projectile logic retained
+OpenDuelyst / Counterplay Games	CC0-1.0	f1_sister; neutral_owlshadescholar; f6_ghostseraphim	Candle Keeper; Name Scribe; Shadowless Child	Single sliced renderer per NPC; ambient loop controllers; old full-sheet renderer disabled
+OpenDuelyst / Counterplay Games	CC0-1.0	f1_ironcliffemonument.png + plist	R12 Chuông Vọng Tâm resonator	Sliced idle frame; enlarged focal scale; recolor; three resonance halos; five point-light rays
+OpenDuelyst / Counterplay Games	CC0-1.0	obsidian_woods background/cliff/pillar	R01-R12 far and middle depth	Room-specific cyan/moss/indigo/amber color grading; continuous parallax; crop/scale per room
+OpenDuelyst / Counterplay Games	CC0-1.0	frostfire_pillars_far.png	R08-R12 archive/bell architecture	Recolored and repeated as deep-city arcades; scaled to frame gameplay and R12 focal point

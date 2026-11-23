@@ -222,6 +222,7 @@ MonoBehaviour:
   patrolHalfRange: 2
   chaseLeashRadius: 5
   startFacingRight: 1
+  sourceFacesRight: 1
   turnPauseDuration: 0.14
   detectionRange: 6
   detectionVerticalTolerance: 1.25

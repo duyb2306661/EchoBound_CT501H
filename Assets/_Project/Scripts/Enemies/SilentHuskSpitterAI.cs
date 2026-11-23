@@ -13,6 +13,8 @@ public sealed class SilentHuskSpitterAI : MonoBehaviour
     [SerializeField] private Transform muzzle;
     [SerializeField] private RootSplinterProjectile projectilePrefab;
     [SerializeField] private LayerMask groundLayer;
+    [SerializeField, Tooltip("True only when the unflipped source sheet faces right.")]
+    private bool sourceFacesRight;
 
     [Header("Perception")]
     [SerializeField, Min(0.5f)] private float detectionRange = 6.5f;
@@ -133,11 +135,12 @@ public sealed class SilentHuskSpitterAI : MonoBehaviour
         currentState = SpitterState.Aim;
         stateTimer = aimDuration;
         visual.color = telegraphColor;
-        visual.flipX = playerTarget.transform.position.x < transform.position.x;
+        bool facingRight = playerTarget.transform.position.x >= transform.position.x;
+        visual.flipX = SpriteFacingPolicy.ShouldFlip(facingRight, sourceFacesRight);
         if (muzzle != null)
         {
             Vector3 offset = muzzle.localPosition;
-            offset.x = Mathf.Abs(offset.x) * (visual.flipX ? -1f : 1f);
+            offset.x = Mathf.Abs(offset.x) * (facingRight ? 1f : -1f);
             muzzle.localPosition = offset;
         }
         lockedAimPoint = playerTarget.transform.position;

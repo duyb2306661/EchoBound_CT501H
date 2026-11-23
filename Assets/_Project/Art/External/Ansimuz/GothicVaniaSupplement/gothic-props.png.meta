@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: fc16ec0ad6f6bf944b823d57303fe85d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4880845565164398625
+    second: gothic-props_0
+  - first:
+      213: -7774236899852325230
+    second: gothic-props_1
+  - first:
+      213: -5292477311907389788
+    second: gothic-props_2
+  - first:
+      213: -2576095202063503254
+    second: gothic-props_3
+  - first:
+      213: -7900372677643519518
+    second: gothic-props_4
+  - first:
+      213: 2085359911184179177
+    second: gothic-props_5
+  - first:
+      213: -8027635756648921057
+    second: gothic-props_6
+  - first:
+      213: -4020523030186733270
+    second: gothic-props_7
+  - first:
+      213: -4516438397232621744
+    second: gothic-props_8
+  - first:
+      213: -1628680989981584084
+    second: gothic-props_9
+  - first:
+      213: -1560807318489628627
+    second: gothic-props_10
+  - first:
+      213: -9207979701174852051
+    second: gothic-props_11
+  - first:
+      213: 110275994085059072
+    second: gothic-props_12
+  - first:
+      213: 7114858255546699272
+    second: gothic-props_13
+  - first:
+      213: -4122829013298752188
+    second: gothic-props_14
+  - first:
+      213: -7731856745888854912
+    second: gothic-props_15
+  - first:
+      213: 3291026903080059442
+    second: gothic-props_16
+  - first:
+      213: -281328138212075412
+    second: gothic-props_17
+  - first:
+      213: 2977941743597840027
+    second: gothic-props_18
+  - first:
+      213: 7638891994467990830
+    second: gothic-props_19
+  - first:
+      213: -5101757419052464897
+    second: gothic-props_20
+  - first:
+      213: 6984123629574250665
+    second: gothic-props_21
+  - first:
+      213: -5053817919424603405
+    second: gothic-props_22
+  - first:
+      213: 3375501429957450981
+    second: gothic-props_23
+  - first:
+      213: 8071516427698588392
+    second: gothic-props_24
+  - first:
+      213: 1833782403371545572
+    second: gothic-props_25
+  - first:
+      213: 5465465015194460459
+    second: gothic-props_26
+  - first:
+      213: -1643094572534902106
+    second: gothic-props_27
+  - first:
+      213: -2255122994314930544
+    second: gothic-props_28
+  - first:
+      213: -1113943415681195101
+    second: gothic-props_29
+  - first:
+      213: -2122781488194575152
+    second: gothic-props_30
+  - first:
+      213: -1583222193110698931
+    second: gothic-props_31
+  - first:
+      213: 2247636055067271755
+    second: gothic-props_32
+  - first:
+      213: 4720373319197802081
+    second: gothic-props_33
+  - first:
+      213: 1232537091066213146
+    second: gothic-props_34
+  - first:
+      213: 5480434954385837231
+    second: gothic-props_35
+  - first:
+      213: -2990100051847298702
+    second: gothic-props_36
+  - first:
+      213: -251017992599571881
+    second: gothic-props_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gothic-props_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 92
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1282a238e2f3cb340800000000000000
+      internalID: 4880845565164398625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_1
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 76
+        width: 71
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6190babc5c1490800000000000000
+      internalID: -7774236899852325230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 92
+        width: 19
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae12f1fce75d86b0800000000000000
+      internalID: -5292477311907389788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_3
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 122
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60ba6dff0fdf3cd0800000000000000
+      internalID: -2576095202063503254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_4
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 125
+        width: 6
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e93bdb58ec3c5290800000000000000
+      internalID: -7900372677643519518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 118
+        width: 8
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef19fe5acfa0fc10800000000000000
+      internalID: 2085359911184179177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_6
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 113
+        width: 9
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1887b2cfcb189090800000000000000
+      internalID: -8027635756648921057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_7
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 89
+        width: 7
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21517e0b9b3438c0800000000000000
+      internalID: -4020523030186733270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 89
+        width: 7
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057d303f4336251c0800000000000000
+      internalID: -4516438397232621744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_9
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 89
+        width: 13
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2557bbc443c569e0800000000000000
+      internalID: -1628680989981584084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 104
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20889a6306e65ae0800000000000000
+      internalID: -1560807318489628627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 104
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26277c6f3fa63080800000000000000
+      internalID: -9207979701174852051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_12
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 104
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a61beae67c78100800000000000000
+      internalID: 110275994085059072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 92
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ecd1523ed0db260800000000000000
+      internalID: 7114858255546699272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 82
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44557a82bd4c8c6c0800000000000000
+      internalID: -4122829013298752188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_15
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 81
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c4617314de2b490800000000000000
+      internalID: -7731856745888854912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_16
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 92
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232475028831cad20800000000000000
+      internalID: 3291026903080059442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_17
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 75
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c681c808c85881cf0800000000000000
+      internalID: -281328138212075412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_18
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 66
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96e4fcec36c35920800000000000000
+      internalID: 2977941743597840027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 53
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2df6dfdbcbc20a60800000000000000
+      internalID: 7638891994467990830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 53
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff40a2b58aae239b0800000000000000
+      internalID: -5101757419052464897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_21
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 53
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a06f2800779ce060800000000000000
+      internalID: 6984123629574250665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 53
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa5139e06b3dd9b0800000000000000
+      internalID: -5053817919424603405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 35
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecdf679aa038de20800000000000000
+      internalID: 3375501429957450981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 48
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea44bf1d69c30070800000000000000
+      internalID: 8071516427698588392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_25
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 49
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3b25c4167e27910800000000000000
+      internalID: 1833782403371545572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_26
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 30
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21adfa597b39db40800000000000000
+      internalID: 5465465015194460459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_27
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 30
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a25fa7113e8239e0800000000000000
+      internalID: -1643094572534902106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 30
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0961b07b59134b0e0800000000000000
+      internalID: -2255122994314930544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_29
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 32
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3ef688d5a7a80f0800000000000000
+      internalID: -1113943415681195101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_30
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 32
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d42364cb7d5a82e0800000000000000
+      internalID: -2122781488194575152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_31
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 7
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d443f1bbdc3470ae0800000000000000
+      internalID: -1583222193110698931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_32
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 8
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4225a66515313f10800000000000000
+      internalID: 2247636055067271755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_33
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 10
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e34023682228140800000000000000
+      internalID: 4720373319197802081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_34
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 10
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13be7d34f9da1110800000000000000
+      internalID: 1232537091066213146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_35
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 9
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac4dceed8a6e0c40800000000000000
+      internalID: 5480434954385837231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_36
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 8
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271c3c658d70186d0800000000000000
+      internalID: -2990100051847298702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gothic-props_37
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 8
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752fed63774348cf0800000000000000
+      internalID: -251017992599571881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gothic-props_0: 4880845565164398625
+      gothic-props_1: -7774236899852325230
+      gothic-props_10: -1560807318489628627
+      gothic-props_11: -9207979701174852051
+      gothic-props_12: 110275994085059072
+      gothic-props_13: 7114858255546699272
+      gothic-props_14: -4122829013298752188
+      gothic-props_15: -7731856745888854912
+      gothic-props_16: 3291026903080059442
+      gothic-props_17: -281328138212075412
+      gothic-props_18: 2977941743597840027
+      gothic-props_19: 7638891994467990830
+      gothic-props_2: -5292477311907389788
+      gothic-props_20: -5101757419052464897
+      gothic-props_21: 6984123629574250665
+      gothic-props_22: -5053817919424603405
+      gothic-props_23: 3375501429957450981
+      gothic-props_24: 8071516427698588392
+      gothic-props_25: 1833782403371545572
+      gothic-props_26: 5465465015194460459
+      gothic-props_27: -1643094572534902106
+      gothic-props_28: -2255122994314930544
+      gothic-props_29: -1113943415681195101
+      gothic-props_3: -2576095202063503254
+      gothic-props_30: -2122781488194575152
+      gothic-props_31: -1583222193110698931
+      gothic-props_32: 2247636055067271755
+      gothic-props_33: 4720373319197802081
+      gothic-props_34: 1232537091066213146
+      gothic-props_35: 5480434954385837231
+      gothic-props_36: -2990100051847298702
+      gothic-props_37: -251017992599571881
+      gothic-props_4: -7900372677643519518
+      gothic-props_5: 2085359911184179177
+      gothic-props_6: -8027635756648921057
+      gothic-props_7: -4020523030186733270
+      gothic-props_8: -4516438397232621744
+      gothic-props_9: -1628680989981584084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

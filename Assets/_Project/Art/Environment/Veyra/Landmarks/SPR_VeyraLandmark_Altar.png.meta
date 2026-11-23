@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: d92ec75ab0134804e9e3f20cf044bd5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6664574759322611843
+    second: SPR_VeyraLandmark_Altar_0
+  - first:
+      213: -5402206862009007719
+    second: SPR_VeyraLandmark_Altar_1
+  - first:
+      213: 4725979025473809260
+    second: SPR_VeyraLandmark_Altar_2
+  - first:
+      213: -1251627044576571225
+    second: SPR_VeyraLandmark_Altar_3
+  - first:
+      213: -8983056319088074454
+    second: SPR_VeyraLandmark_Altar_4
+  - first:
+      213: 8820328852721593409
+    second: SPR_VeyraLandmark_Altar_5
+  - first:
+      213: 8960648424572679547
+    second: SPR_VeyraLandmark_Altar_6
+  - first:
+      213: -8904197385918716120
+    second: SPR_VeyraLandmark_Altar_7
+  - first:
+      213: 3540247367870010777
+    second: SPR_VeyraLandmark_Altar_8
+  - first:
+      213: -4992349233268125019
+    second: SPR_VeyraLandmark_Altar_9
+  - first:
+      213: -6502566121918661959
+    second: SPR_VeyraLandmark_Altar_10
+  - first:
+      213: 6881017712252592386
+    second: SPR_VeyraLandmark_Altar_11
+  - first:
+      213: -6034363115851204490
+    second: SPR_VeyraLandmark_Altar_12
+  - first:
+      213: -5586731064300867567
+    second: SPR_VeyraLandmark_Altar_13
+  - first:
+      213: 6190230509041952951
+    second: SPR_VeyraLandmark_Altar_14
+  - first:
+      213: -6683437150171820563
+    second: SPR_VeyraLandmark_Altar_15
+  - first:
+      213: 9122467972540517010
+    second: SPR_VeyraLandmark_Altar_16
+  - first:
+      213: -485426841280319774
+    second: SPR_VeyraLandmark_Altar_17
+  - first:
+      213: 341426872293100529
+    second: SPR_VeyraLandmark_Altar_18
+  - first:
+      213: 1052624623779956913
+    second: SPR_VeyraLandmark_Altar_19
+  - first:
+      213: 8034879312280897248
+    second: SPR_VeyraLandmark_Altar_20
+  - first:
+      213: 8137596850267040714
+    second: SPR_VeyraLandmark_Altar_21
+  - first:
+      213: -4301028346579135118
+    second: SPR_VeyraLandmark_Altar_22
+  - first:
+      213: 2991775787594696210
+    second: SPR_VeyraLandmark_Altar_23
+  - first:
+      213: -7059805077517198363
+    second: SPR_VeyraLandmark_Altar_24
+  - first:
+      213: 5379602991069654734
+    second: SPR_VeyraLandmark_Altar_25
+  - first:
+      213: 976411413726519896
+    second: SPR_VeyraLandmark_Altar_26
+  - first:
+      213: 8022371689712886371
+    second: SPR_VeyraLandmark_Altar_27
+  - first:
+      213: 4663360235642383099
+    second: SPR_VeyraLandmark_Altar_28
+  - first:
+      213: 2447613263105969916
+    second: SPR_VeyraLandmark_Altar_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 105
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3807574ee635d7c50800000000000000
+      internalID: 6664574759322611843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 114
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99186ca2b718705b0800000000000000
+      internalID: -5402206862009007719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 105
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b205562ec069140800000000000000
+      internalID: 4725979025473809260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_3
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 94
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0ddb895d351aee0800000000000000
+      internalID: -1251627044576571225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_4
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 61
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a216d6f3fd5c55380800000000000000
+      internalID: -8983056319088074454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 97
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c69940c5a186a70800000000000000
+      internalID: 8820328852721593409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_6
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 94
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7571df344e9a5c70800000000000000
+      internalID: 8960648424572679547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 94
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8276a5a67afed6480800000000000000
+      internalID: -8904197385918716120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_8
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 94
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99557ea593c712130800000000000000
+      internalID: 3540247367870010777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_9
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 11
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a21c5ca2dc97bab0800000000000000
+      internalID: -4992349233268125019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_10
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 83
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba7c8e609e32c5a0800000000000000
+      internalID: -6502566121918661959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 83
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201acffe6294e7f50800000000000000
+      internalID: 6881017712252592386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_12
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 73
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67838f1b7b2a14ca0800000000000000
+      internalID: -6034363115851204490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 72
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110f4b062b1f772b0800000000000000
+      internalID: -5586731064300867567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 83
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b82b39c9dd18e550800000000000000
+      internalID: 6190230509041952951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_15
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 74
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded0c518259af33a0800000000000000
+      internalID: -6683437150171820563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 66
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ac722c944899e70800000000000000
+      internalID: 9122467972540517010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 66
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeeb091cda6349f0800000000000000
+      internalID: -485426841280319774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 58
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb8dcf6eedfcb400800000000000000
+      internalID: 341426872293100529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 43
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8cb3ea48cab9e00800000000000000
+      internalID: 1052624623779956913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e643a5f920a18f60800000000000000
+      internalID: 8034879312280897248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 18
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb2181783d8ee070800000000000000
+      internalID: 8137596850267040714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 18
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275d341b18daf44c0800000000000000
+      internalID: -4301028346579135118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_23
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 15
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216423b4a3ce48920800000000000000
+      internalID: 2991775787594696210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_24
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 31
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb961bbfa8860e90800000000000000
+      internalID: -7059805077517198363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_25
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 5
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecee5530b6038aa40800000000000000
+      internalID: 5379602991069654734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_26
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 11
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8526ecde109ec8d00800000000000000
+      internalID: 976411413726519896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_27
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 17
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362ac752c80355f60800000000000000
+      internalID: 8022371689712886371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_28
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa65214d6597b040800000000000000
+      internalID: 4663360235642383099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Altar_29
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 5
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe47f67b4ba7f120800000000000000
+      internalID: 2447613263105969916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_VeyraLandmark_Altar_0: 6664574759322611843
+      SPR_VeyraLandmark_Altar_1: -5402206862009007719
+      SPR_VeyraLandmark_Altar_10: -6502566121918661959
+      SPR_VeyraLandmark_Altar_11: 6881017712252592386
+      SPR_VeyraLandmark_Altar_12: -6034363115851204490
+      SPR_VeyraLandmark_Altar_13: -5586731064300867567
+      SPR_VeyraLandmark_Altar_14: 6190230509041952951
+      SPR_VeyraLandmark_Altar_15: -6683437150171820563
+      SPR_VeyraLandmark_Altar_16: 9122467972540517010
+      SPR_VeyraLandmark_Altar_17: -485426841280319774
+      SPR_VeyraLandmark_Altar_18: 341426872293100529
+      SPR_VeyraLandmark_Altar_19: 1052624623779956913
+      SPR_VeyraLandmark_Altar_2: 4725979025473809260
+      SPR_VeyraLandmark_Altar_20: 8034879312280897248
+      SPR_VeyraLandmark_Altar_21: 8137596850267040714
+      SPR_VeyraLandmark_Altar_22: -4301028346579135118
+      SPR_VeyraLandmark_Altar_23: 2991775787594696210
+      SPR_VeyraLandmark_Altar_24: -7059805077517198363
+      SPR_VeyraLandmark_Altar_25: 5379602991069654734
+      SPR_VeyraLandmark_Altar_26: 976411413726519896
+      SPR_VeyraLandmark_Altar_27: 8022371689712886371
+      SPR_VeyraLandmark_Altar_28: 4663360235642383099
+      SPR_VeyraLandmark_Altar_29: 2447613263105969916
+      SPR_VeyraLandmark_Altar_3: -1251627044576571225
+      SPR_VeyraLandmark_Altar_4: -8983056319088074454
+      SPR_VeyraLandmark_Altar_5: 8820328852721593409
+      SPR_VeyraLandmark_Altar_6: 8960648424572679547
+      SPR_VeyraLandmark_Altar_7: -8904197385918716120
+      SPR_VeyraLandmark_Altar_8: 3540247367870010777
+      SPR_VeyraLandmark_Altar_9: -4992349233268125019
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

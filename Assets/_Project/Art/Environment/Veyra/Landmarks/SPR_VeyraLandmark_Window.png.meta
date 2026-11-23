@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 5575e3edcc256c946b453ea9c03d2bb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5717808326155680563
+    second: SPR_VeyraLandmark_Window_0
+  - first:
+      213: 7183749549232395083
+    second: SPR_VeyraLandmark_Window_1
+  - first:
+      213: 8740377615788705533
+    second: SPR_VeyraLandmark_Window_2
+  - first:
+      213: -888373534647179167
+    second: SPR_VeyraLandmark_Window_3
+  - first:
+      213: 831935541612352784
+    second: SPR_VeyraLandmark_Window_4
+  - first:
+      213: 4265248554502056508
+    second: SPR_VeyraLandmark_Window_5
+  - first:
+      213: 6211425448763399061
+    second: SPR_VeyraLandmark_Window_6
+  - first:
+      213: -8617597343887966978
+    second: SPR_VeyraLandmark_Window_7
+  - first:
+      213: -3151198123639139336
+    second: SPR_VeyraLandmark_Window_8
+  - first:
+      213: 7854520737320144242
+    second: SPR_VeyraLandmark_Window_9
+  - first:
+      213: 3473982363780803084
+    second: SPR_VeyraLandmark_Window_10
+  - first:
+      213: -6365524189093209162
+    second: SPR_VeyraLandmark_Window_11
+  - first:
+      213: -3748334494653109265
+    second: SPR_VeyraLandmark_Window_12
+  - first:
+      213: 1104570338445493411
+    second: SPR_VeyraLandmark_Window_13
+  - first:
+      213: 8704894183134987467
+    second: SPR_VeyraLandmark_Window_14
+  - first:
+      213: 4616817508885224828
+    second: SPR_VeyraLandmark_Window_15
+  - first:
+      213: 3929428513621996721
+    second: SPR_VeyraLandmark_Window_16
+  - first:
+      213: -4480799617186669900
+    second: SPR_VeyraLandmark_Window_17
+  - first:
+      213: -1987891626187440313
+    second: SPR_VeyraLandmark_Window_18
+  - first:
+      213: 1233511962408383792
+    second: SPR_VeyraLandmark_Window_19
+  - first:
+      213: 9132251741833918512
+    second: SPR_VeyraLandmark_Window_20
+  - first:
+      213: -5951016625055876844
+    second: SPR_VeyraLandmark_Window_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 42
+        width: 123
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bb74ed06cb95f40800000000000000
+      internalID: 5717808326155680563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 93
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b439e55672ec1b360800000000000000
+      internalID: 7183749549232395083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_2
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 92
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df68cdf022f0c4970800000000000000
+      internalID: 8740377615788705533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_3
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 79
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1682f7f1afcdba3f0800000000000000
+      internalID: -888373534647179167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 52
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01593d1a7f0ab8b00800000000000000
+      internalID: 831935541612352784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_5
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 79
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ae7d946f4313b30800000000000000
+      internalID: 4265248554502056508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b1d5e398a633650800000000000000
+      internalID: 6211425448763399061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 55
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc353cafd4286880800000000000000
+      internalID: -8617597343887966978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 42
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f39c979002b444d0800000000000000
+      internalID: -3151198123639139336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 29
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d08ecdefcd00d60800000000000000
+      internalID: 7854520737320144242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 29
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a602dcd80163030800000000000000
+      internalID: 3473982363780803084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_11
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 14
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb51fbd97d19a7a0800000000000000
+      internalID: -6365524189093209162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 29
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febabdaf2ad3bfbc0800000000000000
+      internalID: -3748334494653109265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_13
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 29
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a40a7cded8345f00800000000000000
+      internalID: 1104570338445493411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_14
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 42
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc40029932ffdc870800000000000000
+      internalID: 8704894183134987467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_15
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 42
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d58e9301b321040800000000000000
+      internalID: 4616817508885224828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 6
+        width: 63
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4fab40a62288630800000000000000
+      internalID: 3929428513621996721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_17
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 3
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bad1eb0d7001d1c0800000000000000
+      internalID: -4480799617186669900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 23
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fbf1929179964e0800000000000000
+      internalID: -1987891626187440313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 2
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035fb8928905e1110800000000000000
+      internalID: 1233511962408383792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038f37f03964cbe70800000000000000
+      internalID: 9132251741833918512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Window_21
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 3
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419b91bc8edb96da0800000000000000
+      internalID: -5951016625055876844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_VeyraLandmark_Window_0: 5717808326155680563
+      SPR_VeyraLandmark_Window_1: 7183749549232395083
+      SPR_VeyraLandmark_Window_10: 3473982363780803084
+      SPR_VeyraLandmark_Window_11: -6365524189093209162
+      SPR_VeyraLandmark_Window_12: -3748334494653109265
+      SPR_VeyraLandmark_Window_13: 1104570338445493411
+      SPR_VeyraLandmark_Window_14: 8704894183134987467
+      SPR_VeyraLandmark_Window_15: 4616817508885224828
+      SPR_VeyraLandmark_Window_16: 3929428513621996721
+      SPR_VeyraLandmark_Window_17: -4480799617186669900
+      SPR_VeyraLandmark_Window_18: -1987891626187440313
+      SPR_VeyraLandmark_Window_19: 1233511962408383792
+      SPR_VeyraLandmark_Window_2: 8740377615788705533
+      SPR_VeyraLandmark_Window_20: 9132251741833918512
+      SPR_VeyraLandmark_Window_21: -5951016625055876844
+      SPR_VeyraLandmark_Window_3: -888373534647179167
+      SPR_VeyraLandmark_Window_4: 831935541612352784
+      SPR_VeyraLandmark_Window_5: 4265248554502056508
+      SPR_VeyraLandmark_Window_6: 6211425448763399061
+      SPR_VeyraLandmark_Window_7: -8617597343887966978
+      SPR_VeyraLandmark_Window_8: -3151198123639139336
+      SPR_VeyraLandmark_Window_9: 7854520737320144242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2679 @@
+fileFormatVersion: 2
+guid: 4a99efd5ee71b9c4991e6ec41239269c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -562649464180317128
+    second: f1_sister_0
+  - first:
+      213: 8915310308346684997
+    second: f1_sister_1
+  - first:
+      213: -8053973270999033853
+    second: f1_sister_2
+  - first:
+      213: -2449041735215535093
+    second: f1_sister_3
+  - first:
+      213: -5799719697639713607
+    second: f1_sister_4
+  - first:
+      213: -6171516082319548211
+    second: f1_sister_5
+  - first:
+      213: -4640671708859923376
+    second: f1_sister_6
+  - first:
+      213: 5963339877003021099
+    second: f1_sister_7
+  - first:
+      213: -7831248559328211124
+    second: f1_sister_8
+  - first:
+      213: 6386417803512569734
+    second: f1_sister_9
+  - first:
+      213: 8379765766031834457
+    second: f1_sister_10
+  - first:
+      213: -3354263063661392068
+    second: f1_sister_11
+  - first:
+      213: -7358706281823518901
+    second: f1_sister_12
+  - first:
+      213: 3146408171895105795
+    second: f1_sister_13
+  - first:
+      213: -9103211800582932269
+    second: f1_sister_14
+  - first:
+      213: 5037760189591885105
+    second: f1_sister_15
+  - first:
+      213: 609428962976842842
+    second: f1_sister_16
+  - first:
+      213: -286971362699981251
+    second: f1_sister_17
+  - first:
+      213: -7750180373682183034
+    second: f1_sister_18
+  - first:
+      213: -6668180698676391807
+    second: f1_sister_19
+  - first:
+      213: 2119781648224492733
+    second: f1_sister_20
+  - first:
+      213: 3460970373813992756
+    second: f1_sister_21
+  - first:
+      213: 3578015581958202364
+    second: f1_sister_22
+  - first:
+      213: -6024273339640293534
+    second: f1_sister_23
+  - first:
+      213: 8199076920174160984
+    second: f1_sister_24
+  - first:
+      213: -411848051737543871
+    second: f1_sister_25
+  - first:
+      213: -3793195908490268811
+    second: f1_sister_26
+  - first:
+      213: -850070447154058449
+    second: f1_sister_27
+  - first:
+      213: -8212152482115384192
+    second: f1_sister_28
+  - first:
+      213: -4317305460494646500
+    second: f1_sister_29
+  - first:
+      213: 4049690284174687730
+    second: f1_sister_30
+  - first:
+      213: -8535432810640754941
+    second: f1_sister_31
+  - first:
+      213: 1538040072344579765
+    second: f1_sister_32
+  - first:
+      213: 7758028152535605435
+    second: f1_sister_33
+  - first:
+      213: -9057995674629055548
+    second: f1_sister_34
+  - first:
+      213: 7234115885529794797
+    second: f1_sister_35
+  - first:
+      213: -5649961260440412888
+    second: f1_sister_36
+  - first:
+      213: -1033226997549236633
+    second: f1_sister_37
+  - first:
+      213: -1873338606145550402
+    second: f1_sister_38
+  - first:
+      213: -6891233379746694642
+    second: f1_sister_39
+  - first:
+      213: 3723029705766935814
+    second: f1_sister_40
+  - first:
+      213: 3598050372471212651
+    second: f1_sister_41
+  - first:
+      213: -7817579796131791966
+    second: f1_sister_42
+  - first:
+      213: -1707700149220119027
+    second: f1_sister_43
+  - first:
+      213: -7475287120301252716
+    second: f1_sister_44
+  - first:
+      213: 6796816248709061206
+    second: f1_sister_45
+  - first:
+      213: 6746258558396862854
+    second: f1_sister_46
+  - first:
+      213: -4866415072880216750
+    second: f1_sister_47
+  - first:
+      213: -7392157343382277557
+    second: f1_sister_48
+  - first:
+      213: -3249677434678379192
+    second: f1_sister_49
+  - first:
+      213: 2247747343329242313
+    second: f1_sister_50
+  - first:
+      213: 3546279387605008796
+    second: f1_sister_51
+  - first:
+      213: -4614953518896198611
+    second: f1_sister_52
+  - first:
+      213: 3357270566608956741
+    second: f1_sister_53
+  - first:
+      213: 1740591877635939283
+    second: f1_sister_54
+  - first:
+      213: 525398628375100129
+    second: f1_sister_55
+  - first:
+      213: 2983329217559065471
+    second: f1_sister_56
+  - first:
+      213: -5175676755987182743
+    second: f1_sister_57
+  - first:
+      213: 6640338559833057170
+    second: f1_sister_58
+  - first:
+      213: 5809159649545572063
+    second: f1_sister_59
+  - first:
+      213: 3403128321678220914
+    second: f1_sister_60
+  - first:
+      213: -1169354673101018373
+    second: f1_sister_61
+  - first:
+      213: 1240937930436734923
+    second: f1_sister_62
+  - first:
+      213: -4474419213191282831
+    second: f1_sister_63
+  - first:
+      213: -2682593105817448530
+    second: f1_sister_64
+  - first:
+      213: -1729569408436720351
+    second: f1_sister_65
+  - first:
+      213: 841986426462532517
+    second: f1_sister_66
+  - first:
+      213: 3402003018290444841
+    second: f1_sister_67
+  - first:
+      213: -8358287402084006859
+    second: f1_sister_68
+  - first:
+      213: -3422744299738130480
+    second: f1_sister_69
+  - first:
+      213: -365990554516139185
+    second: f1_sister_70
+  - first:
+      213: 7747239330957363998
+    second: f1_sister_71
+  - first:
+      213: -1385579448150811299
+    second: f1_sister_72
+  - first:
+      213: -7418711023632873753
+    second: f1_sister_73
+  - first:
+      213: 1608357095436916059
+    second: f1_sister_74
+  - first:
+      213: 6898806587579114068
+    second: f1_sister_75
+  - first:
+      213: -3929723007827346577
+    second: f1_sister_76
+  - first:
+      213: 2959893902241289537
+    second: f1_sister_77
+  - first:
+      213: 1559513468618118045
+    second: f1_sister_78
+  - first:
+      213: 7598085591451593369
+    second: f1_sister_79
+  - first:
+      213: 8940219437010268830
+    second: f1_sister_80
+  - first:
+      213: 8897343136579294738
+    second: f1_sister_81
+  - first:
+      213: 1363043051473554258
+    second: f1_sister_82
+  - first:
+      213: -933996642724112064
+    second: f1_sister_83
+  - first:
+      213: -7518492322431781919
+    second: f1_sister_84
+  - first:
+      213: 2764929665205976074
+    second: f1_sister_85
+  - first:
+      213: -5247538071785401326
+    second: f1_sister_86
+  - first:
+      213: -8796415723848308956
+    second: f1_sister_87
+  - first:
+      213: -4438296687483569095
+    second: f1_sister_88
+  - first:
+      213: -3669437362700293002
+    second: f1_sister_89
+  - first:
+      213: -652760497273665049
+    second: f1_sister_90
+  - first:
+      213: -7005225675551497917
+    second: f1_sister_91
+  - first:
+      213: 6024384256168010371
+    second: f1_sister_92
+  - first:
+      213: -4737896508254134865
+    second: f1_sister_93
+  - first:
+      213: 8532593255736055182
+    second: f1_sister_94
+  - first:
+      213: -7233623992853613490
+    second: f1_sister_95
+  - first:
+      213: -712951562008477923
+    second: f1_sister_96
+  - first:
+      213: 4258511280109941447
+    second: f1_sister_97
+  - first:
+      213: -7535220724862405434
+    second: f1_sister_98
+  - first:
+      213: 4198104320146038199
+    second: f1_sister_99
+  - first:
+      213: 1191434264279482205
+    second: f1_sister_100
+  - first:
+      213: 6460086697659723086
+    second: f1_sister_attack_000
+  - first:
+      213: 8695356874650628955
+    second: f1_sister_attack_001
+  - first:
+      213: -3231747371325303911
+    second: f1_sister_attack_002
+  - first:
+      213: -3970313620738810918
+    second: f1_sister_attack_003
+  - first:
+      213: 4376393277895508250
+    second: f1_sister_attack_004
+  - first:
+      213: 8703475478937393264
+    second: f1_sister_attack_005
+  - first:
+      213: 3502653099053632689
+    second: f1_sister_attack_006
+  - first:
+      213: 186509358381506882
+    second: f1_sister_attack_007
+  - first:
+      213: -6696929737866764646
+    second: f1_sister_attack_008
+  - first:
+      213: 8764709714965783897
+    second: f1_sister_attack_009
+  - first:
+      213: -5139248797129001426
+    second: f1_sister_attack_010
+  - first:
+      213: 4674684808737772746
+    second: f1_sister_attack_011
+  - first:
+      213: 6774871140596692742
+    second: f1_sister_attack_012
+  - first:
+      213: -8586488827416706071
+    second: f1_sister_attack_013
+  - first:
+      213: -8074239731264656292
+    second: f1_sister_attack_014
+  - first:
+      213: 8389237615336698021
+    second: f1_sister_attack_015
+  - first:
+      213: -3572432542641254741
+    second: f1_sister_attack_016
+  - first:
+      213: -429582688643288859
+    second: f1_sister_attack_017
+  - first:
+      213: -3579639803863694251
+    second: f1_sister_attack_018
+  - first:
+      213: 6206715093828442065
+    second: f1_sister_attack_019
+  - first:
+      213: 4384651129129333761
+    second: f1_sister_attack_020
+  - first:
+      213: 7475669771871303439
+    second: f1_sister_attack_021
+  - first:
+      213: 3612931747819729257
+    second: f1_sister_attack_022
+  - first:
+      213: -764817622778852140
+    second: f1_sister_attack_023
+  - first:
+      213: 9009058295975184985
+    second: f1_sister_attack_024
+  - first:
+      213: 9140340791322141227
+    second: f1_sister_attack_025
+  - first:
+      213: 3210510607042586173
+    second: f1_sister_attack_026
+  - first:
+      213: -4557607105488066325
+    second: f1_sister_attack_027
+  - first:
+      213: -4896549370579868085
+    second: f1_sister_attack_028
+  - first:
+      213: 1393115350651759234
+    second: f1_sister_breathing_000
+  - first:
+      213: -3481766390981691217
+    second: f1_sister_breathing_001
+  - first:
+      213: 5816318562446756583
+    second: f1_sister_breathing_002
+  - first:
+      213: 1307683124563594826
+    second: f1_sister_breathing_003
+  - first:
+      213: 9134525359469590383
+    second: f1_sister_breathing_004
+  - first:
+      213: 2470312584048635000
+    second: f1_sister_breathing_005
+  - first:
+      213: 3189131427952276453
+    second: f1_sister_breathing_006
+  - first:
+      213: -5877794095688952919
+    second: f1_sister_breathing_007
+  - first:
+      213: 6430119309286800031
+    second: f1_sister_breathing_008
+  - first:
+      213: -8824465032888214434
+    second: f1_sister_breathing_009
+  - first:
+      213: 4726973001161538568
+    second: f1_sister_breathing_010
+  - first:
+      213: 3658220116196620318
+    second: f1_sister_breathing_011
+  - first:
+      213: 8845001462490416904
+    second: f1_sister_death_000
+  - first:
+      213: 2929428160921450370
+    second: f1_sister_death_001
+  - first:
+      213: 8262909588050533742
+    second: f1_sister_death_002
+  - first:
+      213: 1806903921640589196
+    second: f1_sister_death_003
+  - first:
+      213: -1614022182533330529
+    second: f1_sister_death_004
+  - first:
+      213: 3086491167137719747
+    second: f1_sister_death_005
+  - first:
+      213: -8004251565525148187
+    second: f1_sister_death_006
+  - first:
+      213: 4890836612276031037
+    second: f1_sister_death_007
+  - first:
+      213: -4014721354206207055
+    second: f1_sister_death_008
+  - first:
+      213: -8475835033712395451
+    second: f1_sister_death_009
+  - first:
+      213: 8157850401821164860
+    second: f1_sister_death_010
+  - first:
+      213: -7254750096652105394
+    second: f1_sister_death_011
+  - first:
+      213: -3663558219784552891
+    second: f1_sister_death_012
+  - first:
+      213: 7430044027734878352
+    second: f1_sister_death_013
+  - first:
+      213: 6860827152983016453
+    second: f1_sister_death_014
+  - first:
+      213: -6929792918229850028
+    second: f1_sister_death_015
+  - first:
+      213: 8598232400767326410
+    second: f1_sister_death_016
+  - first:
+      213: -5375538604493453350
+    second: f1_sister_death_017
+  - first:
+      213: -6897623422984870083
+    second: f1_sister_death_018
+  - first:
+      213: 987522618397401606
+    second: f1_sister_hit_000
+  - first:
+      213: -4024719266274485162
+    second: f1_sister_hit_001
+  - first:
+      213: 6923551532773214860
+    second: f1_sister_hit_002
+  - first:
+      213: -3783256027984261718
+    second: f1_sister_idle_000
+  - first:
+      213: 1367356553237563637
+    second: f1_sister_idle_001
+  - first:
+      213: 8322054948306309521
+    second: f1_sister_idle_002
+  - first:
+      213: 705113804350783290
+    second: f1_sister_idle_003
+  - first:
+      213: -7155649885913077963
+    second: f1_sister_idle_004
+  - first:
+      213: -4419607407588815823
+    second: f1_sister_idle_005
+  - first:
+      213: 1479148658884264939
+    second: f1_sister_idle_006
+  - first:
+      213: 1048147593118945222
+    second: f1_sister_idle_007
+  - first:
+      213: -8199716538527491600
+    second: f1_sister_idle_008
+  - first:
+      213: -4051786209772007495
+    second: f1_sister_idle_009
+  - first:
+      213: 9221045047433255978
+    second: f1_sister_idle_010
+  - first:
+      213: -730763785007337352
+    second: f1_sister_idle_011
+  - first:
+      213: 3657902182269940269
+    second: f1_sister_run_000
+  - first:
+      213: -4261244312383989100
+    second: f1_sister_run_001
+  - first:
+      213: -3825111069744179800
+    second: f1_sister_run_002
+  - first:
+      213: -8845706857337262531
+    second: f1_sister_run_003
+  - first:
+      213: 1192542844656782293
+    second: f1_sister_run_004
+  - first:
+      213: -5591100360195399450
+    second: f1_sister_run_005
+  - first:
+      213: -360405278654519901
+    second: f1_sister_run_006
+  - first:
+      213: -1106618681179300692
+    second: f1_sister_run_007
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f1_sister_attack_000
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4deb30ef96d6a950800000000000000
+      internalID: 6460086697659723086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_001
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b533dcce10d1ca870800000000000000
+      internalID: 8695356874650628955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_002
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9935a5863e68623d0800000000000000
+      internalID: -3231747371325303911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_003
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbd7fc2ccc96e8c0800000000000000
+      internalID: -3970313620738810918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_004
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a118e56cf721cbc30800000000000000
+      internalID: 4376393277895508250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_005
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078d269c5d4f8c870800000000000000
+      internalID: 8703475478937393264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_006
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc438c8f6ceb9030800000000000000
+      internalID: 3502653099053632689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_007
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241ad95f54d969200800000000000000
+      internalID: 186509358381506882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_008
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e93b0a2e9bf03a0800000000000000
+      internalID: -6696929737866764646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_009
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95563ff5c0182a970800000000000000
+      internalID: 8764709714965783897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_010
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26b5caa278bda8b0800000000000000
+      internalID: -5139248797129001426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_011
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4dab5e011dfd040800000000000000
+      internalID: 4674684808737772746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_012
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607bf46586d250e50800000000000000
+      internalID: 6774871140596692742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_013
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e387f597e9a6d880800000000000000
+      internalID: -8586488827416706071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_014
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cef9a5eb982ff80800000000000000
+      internalID: -8074239731264656292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_015
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a03d7eb92f8c6470800000000000000
+      internalID: 8389237615336698021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_016
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae82dfa78b2c6ec0800000000000000
+      internalID: -3572432542641254741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_017
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e072c912d0d90af0800000000000000
+      internalID: -429582688643288859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_018
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5540bda6090925ec0800000000000000
+      internalID: -3579639803863694251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_019
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d713b54e7ea22650800000000000000
+      internalID: 6206715093828442065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_020
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104f4c798f869dc30800000000000000
+      internalID: 4384651129129333761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_021
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07b38abc0aeeb760800000000000000
+      internalID: 7475669771871303439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_022
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961b6825846b32230800000000000000
+      internalID: 3612931747819729257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_023
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcce4c9c62d265f0800000000000000
+      internalID: -764817622778852140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_024
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a0364c9ca960d70800000000000000
+      internalID: 9009058295975184985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_025
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22e4c8a58309de70800000000000000
+      internalID: 9140340791322141227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_026
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36a56813660e8c20800000000000000
+      internalID: 3210510607042586173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_027
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8669b1c7020c0c0800000000000000
+      internalID: -4557607105488066325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_attack_028
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46ac6d5a46fb0cb0800000000000000
+      internalID: -4896549370579868085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28aedb6c707555310800000000000000
+      internalID: 1393115350651759234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa874a22ae74eafc0800000000000000
+      internalID: -3481766390981691217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea46279ae6b7b050800000000000000
+      internalID: 5816318562446756583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ec2669fd2d52210800000000000000
+      internalID: 1307683124563594826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f677bfaea6a54ce70800000000000000
+      internalID: 9134525359469590383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c6568f430584220800000000000000
+      internalID: 2470312584048635000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e331211322124c20800000000000000
+      internalID: 3189131427952276453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3529f6961ed6ea0800000000000000
+      internalID: -5877794095688952919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a7b6d817f5c3950800000000000000
+      internalID: 6430119309286800031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c97dd7ec3398580800000000000000
+      internalID: -8824465032888214434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c781566e4999140800000000000000
+      internalID: 4726973001161538568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18761840db94c230800000000000000
+      internalID: 3658220116196620318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_000
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8074d81a7f1cfba70800000000000000
+      internalID: 8845001462490416904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_001
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287bfbe346b67a820800000000000000
+      internalID: 2929428160921450370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_002
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ddbe6dd70cba270800000000000000
+      internalID: 8262909588050533742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_003
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87c5a81b89631910800000000000000
+      internalID: 1806903921640589196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_004
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99008e5067d999e0800000000000000
+      internalID: -1614022182533330529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_005
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5ef931d5b65da20800000000000000
+      internalID: 3086491167137719747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_006
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed52080c9f2be090800000000000000
+      internalID: -8004251565525148187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_007
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e00317cfdbfd340800000000000000
+      internalID: 4890836612276031037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_008
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b32d520338d848c0800000000000000
+      internalID: -4014721354206207055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_009
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bf2c891f8cf5a80800000000000000
+      internalID: -8475835033712395451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_010
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c350453e7b1863170800000000000000
+      internalID: 8157850401821164860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_011
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4902d27933f15b90800000000000000
+      internalID: -7254750096652105394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_012
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e77cf953d682dc0800000000000000
+      internalID: -3663558219784552891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_013
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09866aa5da1dc1760800000000000000
+      internalID: 7430044027734878352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_014
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50448e602fd863f50800000000000000
+      internalID: 6860827152983016453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_015
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45864e57e0e64df90800000000000000
+      internalID: -6929792918229850028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_016
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac89df720de035770800000000000000
+      internalID: 8598232400767326410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_017
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7c4cabe104665b0800000000000000
+      internalID: -5375538604493453350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_death_018
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37a29eba08b640a0800000000000000
+      internalID: -6897623422984870083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_hit_000
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602ad3dd69264bd00800000000000000
+      internalID: 987522618397401606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_hit_001
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cd905b6235528c0800000000000000
+      internalID: -4024719266274485162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_hit_002
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a0f0fbf65651060800000000000000
+      internalID: 6923551532773214860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_000
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad84a5efac2f7bc0800000000000000
+      internalID: -3783256027984261718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_001
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f807056a83d9f210800000000000000
+      internalID: 1367356553237563637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_002
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191541322e0ed7370800000000000000
+      internalID: 8322054948306309521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_003
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f7d8ae44119c900800000000000000
+      internalID: 705113804350783290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_004
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537261d475602bc90800000000000000
+      internalID: -7155649885913077963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_005
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ccbf79a766aa2c0800000000000000
+      internalID: -4419607407588815823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_006
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3cace4eddf68410800000000000000
+      internalID: 1479148658884264939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_007
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf0900cea4cb8e00800000000000000
+      internalID: 1048147593118945222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_008
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f95c2e8041c43e80800000000000000
+      internalID: -8199716538527491600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_009
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf86b4d8e925c7c0800000000000000
+      internalID: -4051786209772007495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c522e8d9bb7ff70800000000000000
+      internalID: 9221045047433255978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_idle_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870fae3953ecbd5f0800000000000000
+      internalID: -730763785007337352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22735587aa73c230800000000000000
+      internalID: 3657902182269940269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ad23bffd40dd4c0800000000000000
+      internalID: -4261244312383989100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5db759fb97aeac0800000000000000
+      internalID: -3825111069744179800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eec25da7cbd3580800000000000000
+      internalID: -8845706857337262531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db833b1663cc8010800000000000000
+      internalID: 1192542844656782293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0aef668db6862b0800000000000000
+      internalID: -5591100360195399450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a52f9efe459ffaf0800000000000000
+      internalID: -360405278654519901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_sister_run_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac1f7e2c2084a0f0800000000000000
+      internalID: -1106618681179300692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f1_sister_0: -562649464180317128
+      f1_sister_1: 8915310308346684997
+      f1_sister_10: 8379765766031834457
+      f1_sister_100: 1191434264279482205
+      f1_sister_11: -3354263063661392068
+      f1_sister_12: -7358706281823518901
+      f1_sister_13: 3146408171895105795
+      f1_sister_14: -9103211800582932269
+      f1_sister_15: 5037760189591885105
+      f1_sister_16: 609428962976842842
+      f1_sister_17: -286971362699981251
+      f1_sister_18: -7750180373682183034
+      f1_sister_19: -6668180698676391807
+      f1_sister_2: -8053973270999033853
+      f1_sister_20: 2119781648224492733
+      f1_sister_21: 3460970373813992756
+      f1_sister_22: 3578015581958202364
+      f1_sister_23: -6024273339640293534
+      f1_sister_24: 8199076920174160984
+      f1_sister_25: -411848051737543871
+      f1_sister_26: -3793195908490268811
+      f1_sister_27: -850070447154058449
+      f1_sister_28: -8212152482115384192
+      f1_sister_29: -4317305460494646500
+      f1_sister_3: -2449041735215535093
+      f1_sister_30: 4049690284174687730
+      f1_sister_31: -8535432810640754941
+      f1_sister_32: 1538040072344579765
+      f1_sister_33: 7758028152535605435
+      f1_sister_34: -9057995674629055548
+      f1_sister_35: 7234115885529794797
+      f1_sister_36: -5649961260440412888
+      f1_sister_37: -1033226997549236633
+      f1_sister_38: -1873338606145550402
+      f1_sister_39: -6891233379746694642
+      f1_sister_4: -5799719697639713607
+      f1_sister_40: 3723029705766935814
+      f1_sister_41: 3598050372471212651
+      f1_sister_42: -7817579796131791966
+      f1_sister_43: -1707700149220119027
+      f1_sister_44: -7475287120301252716
+      f1_sister_45: 6796816248709061206
+      f1_sister_46: 6746258558396862854
+      f1_sister_47: -4866415072880216750
+      f1_sister_48: -7392157343382277557
+      f1_sister_49: -3249677434678379192
+      f1_sister_5: -6171516082319548211
+      f1_sister_50: 2247747343329242313
+      f1_sister_51: 3546279387605008796
+      f1_sister_52: -4614953518896198611
+      f1_sister_53: 3357270566608956741
+      f1_sister_54: 1740591877635939283
+      f1_sister_55: 525398628375100129
+      f1_sister_56: 2983329217559065471
+      f1_sister_57: -5175676755987182743
+      f1_sister_58: 6640338559833057170
+      f1_sister_59: 5809159649545572063
+      f1_sister_6: -4640671708859923376
+      f1_sister_60: 3403128321678220914
+      f1_sister_61: -1169354673101018373
+      f1_sister_62: 1240937930436734923
+      f1_sister_63: -4474419213191282831
+      f1_sister_64: -2682593105817448530
+      f1_sister_65: -1729569408436720351
+      f1_sister_66: 841986426462532517
+      f1_sister_67: 3402003018290444841
+      f1_sister_68: -8358287402084006859
+      f1_sister_69: -3422744299738130480
+      f1_sister_7: 5963339877003021099
+      f1_sister_70: -365990554516139185
+      f1_sister_71: 7747239330957363998
+      f1_sister_72: -1385579448150811299
+      f1_sister_73: -7418711023632873753
+      f1_sister_74: 1608357095436916059
+      f1_sister_75: 6898806587579114068
+      f1_sister_76: -3929723007827346577
+      f1_sister_77: 2959893902241289537
+      f1_sister_78: 1559513468618118045
+      f1_sister_79: 7598085591451593369
+      f1_sister_8: -7831248559328211124
+      f1_sister_80: 8940219437010268830
+      f1_sister_81: 8897343136579294738
+      f1_sister_82: 1363043051473554258
+      f1_sister_83: -933996642724112064
+      f1_sister_84: -7518492322431781919
+      f1_sister_85: 2764929665205976074
+      f1_sister_86: -5247538071785401326
+      f1_sister_87: -8796415723848308956
+      f1_sister_88: -4438296687483569095
+      f1_sister_89: -3669437362700293002
+      f1_sister_9: 6386417803512569734
+      f1_sister_90: -652760497273665049
+      f1_sister_91: -7005225675551497917
+      f1_sister_92: 6024384256168010371
+      f1_sister_93: -4737896508254134865
+      f1_sister_94: 8532593255736055182
+      f1_sister_95: -7233623992853613490
+      f1_sister_96: -712951562008477923
+      f1_sister_97: 4258511280109941447
+      f1_sister_98: -7535220724862405434
+      f1_sister_99: 4198104320146038199
+      f1_sister_attack_000: 6460086697659723086
+      f1_sister_attack_001: 8695356874650628955
+      f1_sister_attack_002: -3231747371325303911
+      f1_sister_attack_003: -3970313620738810918
+      f1_sister_attack_004: 4376393277895508250
+      f1_sister_attack_005: 8703475478937393264
+      f1_sister_attack_006: 3502653099053632689
+      f1_sister_attack_007: 186509358381506882
+      f1_sister_attack_008: -6696929737866764646
+      f1_sister_attack_009: 8764709714965783897
+      f1_sister_attack_010: -5139248797129001426
+      f1_sister_attack_011: 4674684808737772746
+      f1_sister_attack_012: 6774871140596692742
+      f1_sister_attack_013: -8586488827416706071
+      f1_sister_attack_014: -8074239731264656292
+      f1_sister_attack_015: 8389237615336698021
+      f1_sister_attack_016: -3572432542641254741
+      f1_sister_attack_017: -429582688643288859
+      f1_sister_attack_018: -3579639803863694251
+      f1_sister_attack_019: 6206715093828442065
+      f1_sister_attack_020: 4384651129129333761
+      f1_sister_attack_021: 7475669771871303439
+      f1_sister_attack_022: 3612931747819729257
+      f1_sister_attack_023: -764817622778852140
+      f1_sister_attack_024: 9009058295975184985
+      f1_sister_attack_025: 9140340791322141227
+      f1_sister_attack_026: 3210510607042586173
+      f1_sister_attack_027: -4557607105488066325
+      f1_sister_attack_028: -4896549370579868085
+      f1_sister_breathing_000: 1393115350651759234
+      f1_sister_breathing_001: -3481766390981691217
+      f1_sister_breathing_002: 5816318562446756583
+      f1_sister_breathing_003: 1307683124563594826
+      f1_sister_breathing_004: 9134525359469590383
+      f1_sister_breathing_005: 2470312584048635000
+      f1_sister_breathing_006: 3189131427952276453
+      f1_sister_breathing_007: -5877794095688952919
+      f1_sister_breathing_008: 6430119309286800031
+      f1_sister_breathing_009: -8824465032888214434
+      f1_sister_breathing_010: 4726973001161538568
+      f1_sister_breathing_011: 3658220116196620318
+      f1_sister_death_000: 8845001462490416904
+      f1_sister_death_001: 2929428160921450370
+      f1_sister_death_002: 8262909588050533742
+      f1_sister_death_003: 1806903921640589196
+      f1_sister_death_004: -1614022182533330529
+      f1_sister_death_005: 3086491167137719747
+      f1_sister_death_006: -8004251565525148187
+      f1_sister_death_007: 4890836612276031037
+      f1_sister_death_008: -4014721354206207055
+      f1_sister_death_009: -8475835033712395451
+      f1_sister_death_010: 8157850401821164860
+      f1_sister_death_011: -7254750096652105394
+      f1_sister_death_012: -3663558219784552891
+      f1_sister_death_013: 7430044027734878352
+      f1_sister_death_014: 6860827152983016453
+      f1_sister_death_015: -6929792918229850028
+      f1_sister_death_016: 8598232400767326410
+      f1_sister_death_017: -5375538604493453350
+      f1_sister_death_018: -6897623422984870083
+      f1_sister_hit_000: 987522618397401606
+      f1_sister_hit_001: -4024719266274485162
+      f1_sister_hit_002: 6923551532773214860
+      f1_sister_idle_000: -3783256027984261718
+      f1_sister_idle_001: 1367356553237563637
+      f1_sister_idle_002: 8322054948306309521
+      f1_sister_idle_003: 705113804350783290
+      f1_sister_idle_004: -7155649885913077963
+      f1_sister_idle_005: -4419607407588815823
+      f1_sister_idle_006: 1479148658884264939
+      f1_sister_idle_007: 1048147593118945222
+      f1_sister_idle_008: -8199716538527491600
+      f1_sister_idle_009: -4051786209772007495
+      f1_sister_idle_010: 9221045047433255978
+      f1_sister_idle_011: -730763785007337352
+      f1_sister_run_000: 3657902182269940269
+      f1_sister_run_001: -4261244312383989100
+      f1_sister_run_002: -3825111069744179800
+      f1_sister_run_003: -8845706857337262531
+      f1_sister_run_004: 1192542844656782293
+      f1_sister_run_005: -5591100360195399450
+      f1_sister_run_006: -360405278654519901
+      f1_sister_run_007: -1106618681179300692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

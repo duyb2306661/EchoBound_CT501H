@@ -1,0 +1,2723 @@
+fileFormatVersion: 2
+guid: d548882c8af19ec4d80be20a4b4563c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 167660187852176073
+    second: f4_husk_0
+  - first:
+      213: 5821419631345777845
+    second: f4_husk_1
+  - first:
+      213: 8967352719362110586
+    second: f4_husk_2
+  - first:
+      213: 6619402305540637055
+    second: f4_husk_3
+  - first:
+      213: 4434591556520941688
+    second: f4_husk_4
+  - first:
+      213: -5726401331831605624
+    second: f4_husk_5
+  - first:
+      213: 4366169257797244764
+    second: f4_husk_6
+  - first:
+      213: -9081807896431443322
+    second: f4_husk_7
+  - first:
+      213: 2241657883573633139
+    second: f4_husk_8
+  - first:
+      213: 4139941862112230146
+    second: f4_husk_9
+  - first:
+      213: 1092417485205407555
+    second: f4_husk_10
+  - first:
+      213: -7443241868007509287
+    second: f4_husk_11
+  - first:
+      213: 1601150274717560365
+    second: f4_husk_12
+  - first:
+      213: -6597728623618195928
+    second: f4_husk_13
+  - first:
+      213: -133604010478579509
+    second: f4_husk_14
+  - first:
+      213: 2366051568119382576
+    second: f4_husk_15
+  - first:
+      213: 983592042926825028
+    second: f4_husk_16
+  - first:
+      213: 519934004108857776
+    second: f4_husk_17
+  - first:
+      213: -4074636659273183759
+    second: f4_husk_18
+  - first:
+      213: 2943501047613476873
+    second: f4_husk_19
+  - first:
+      213: 281646586352369646
+    second: f4_husk_20
+  - first:
+      213: -720281146599829224
+    second: f4_husk_21
+  - first:
+      213: 3926255452362614592
+    second: f4_husk_22
+  - first:
+      213: 6048454792589249937
+    second: f4_husk_23
+  - first:
+      213: 6990758602674189827
+    second: f4_husk_24
+  - first:
+      213: -4443479804280509362
+    second: f4_husk_25
+  - first:
+      213: 7453320217025558821
+    second: f4_husk_26
+  - first:
+      213: 7216356376949660781
+    second: f4_husk_27
+  - first:
+      213: 4262941099470588222
+    second: f4_husk_28
+  - first:
+      213: -3188798213055936634
+    second: f4_husk_29
+  - first:
+      213: -3875494353701862012
+    second: f4_husk_30
+  - first:
+      213: -6256984826666935834
+    second: f4_husk_31
+  - first:
+      213: -3618498143945602498
+    second: f4_husk_32
+  - first:
+      213: 3301389040790222804
+    second: f4_husk_33
+  - first:
+      213: 8314950582800794089
+    second: f4_husk_34
+  - first:
+      213: -1624780604133618642
+    second: f4_husk_35
+  - first:
+      213: 8671754956065104764
+    second: f4_husk_36
+  - first:
+      213: 1928089635987336750
+    second: f4_husk_37
+  - first:
+      213: 2458147519766782260
+    second: f4_husk_38
+  - first:
+      213: 4389135830166560366
+    second: f4_husk_39
+  - first:
+      213: -2917627489867791372
+    second: f4_husk_40
+  - first:
+      213: 2798300583136489275
+    second: f4_husk_41
+  - first:
+      213: 8964749084272367384
+    second: f4_husk_42
+  - first:
+      213: -2481965160910757366
+    second: f4_husk_43
+  - first:
+      213: -8174780459255652499
+    second: f4_husk_44
+  - first:
+      213: -2498220647313877093
+    second: f4_husk_45
+  - first:
+      213: 2794244665616219901
+    second: f4_husk_46
+  - first:
+      213: 7698587354010889953
+    second: f4_husk_47
+  - first:
+      213: 681080999377083847
+    second: f4_husk_48
+  - first:
+      213: -1492203251048606618
+    second: f4_husk_49
+  - first:
+      213: 5872047026203764936
+    second: f4_husk_50
+  - first:
+      213: -2091182458833178852
+    second: f4_husk_51
+  - first:
+      213: -2516513684173390107
+    second: f4_husk_52
+  - first:
+      213: 251917774365048230
+    second: f4_husk_53
+  - first:
+      213: -6309202707501547049
+    second: f4_husk_54
+  - first:
+      213: -7211361666640163937
+    second: f4_husk_55
+  - first:
+      213: 4288505672459314299
+    second: f4_husk_56
+  - first:
+      213: 2068641071465253556
+    second: f4_husk_57
+  - first:
+      213: 2710881749468543876
+    second: f4_husk_58
+  - first:
+      213: -3062394338648139335
+    second: f4_husk_59
+  - first:
+      213: 4765025391630796893
+    second: f4_husk_60
+  - first:
+      213: 1438994592853736352
+    second: f4_husk_61
+  - first:
+      213: -3524303913997392416
+    second: f4_husk_62
+  - first:
+      213: -6109842855894833031
+    second: f4_husk_63
+  - first:
+      213: 5818049056634596556
+    second: f4_husk_64
+  - first:
+      213: 7597948369129286954
+    second: f4_husk_65
+  - first:
+      213: -4301424274158001403
+    second: f4_husk_66
+  - first:
+      213: 3646698921226582443
+    second: f4_husk_67
+  - first:
+      213: 1504475510539270839
+    second: f4_husk_68
+  - first:
+      213: 6355083044508037057
+    second: f4_husk_69
+  - first:
+      213: -6248800472778008424
+    second: f4_husk_70
+  - first:
+      213: 401053918325108049
+    second: f4_husk_71
+  - first:
+      213: -4802198036108726636
+    second: f4_husk_72
+  - first:
+      213: 2758272546920773105
+    second: f4_husk_73
+  - first:
+      213: 7802755067343114598
+    second: f4_husk_74
+  - first:
+      213: 7748881152170047335
+    second: f4_husk_75
+  - first:
+      213: -5413138191379729709
+    second: f4_husk_76
+  - first:
+      213: -2626024469735645209
+    second: f4_husk_77
+  - first:
+      213: 6956869306957264253
+    second: f4_husk_78
+  - first:
+      213: 1628415166993280655
+    second: f4_husk_79
+  - first:
+      213: -5519141081488711398
+    second: f4_husk_80
+  - first:
+      213: 6785620342767024064
+    second: f4_husk_81
+  - first:
+      213: 3087317541744884937
+    second: f4_husk_82
+  - first:
+      213: -456293162284675972
+    second: f4_husk_83
+  - first:
+      213: 5923475456124635365
+    second: f4_husk_84
+  - first:
+      213: -6413606096998919265
+    second: f4_husk_85
+  - first:
+      213: 9006379755511767297
+    second: f4_husk_86
+  - first:
+      213: -1200881400464113663
+    second: f4_husk_87
+  - first:
+      213: -7172955164358983475
+    second: f4_husk_88
+  - first:
+      213: -846087407841345895
+    second: f4_husk_89
+  - first:
+      213: -3627250005873985859
+    second: f4_husk_90
+  - first:
+      213: -6815364123372066773
+    second: f4_husk_91
+  - first:
+      213: -1570715204518819105
+    second: f4_husk_92
+  - first:
+      213: -1262800486378238692
+    second: f4_husk_93
+  - first:
+      213: -5426786146297146988
+    second: f4_husk_94
+  - first:
+      213: -2402864687945033868
+    second: f4_husk_95
+  - first:
+      213: 4139167787260612737
+    second: f4_husk_96
+  - first:
+      213: -6046488195809496504
+    second: f4_husk_97
+  - first:
+      213: 3164400307982366996
+    second: f4_husk_98
+  - first:
+      213: -8905740818909377974
+    second: f4_husk_99
+  - first:
+      213: -4654643042710002249
+    second: f4_husk_100
+  - first:
+      213: 2755519412807620380
+    second: f4_husk_101
+  - first:
+      213: 2401519732863761049
+    second: f4_husk_102
+  - first:
+      213: 6273247339100063163
+    second: f4_husk_103
+  - first:
+      213: 2751333065970674077
+    second: f4_husk_104
+  - first:
+      213: 7120002361519903122
+    second: f4_husk_105
+  - first:
+      213: 63012284481679163
+    second: f4_husk_106
+  - first:
+      213: -9184012952801210903
+    second: f4_husk_107
+  - first:
+      213: 4074103692626876304
+    second: f4_husk_108
+  - first:
+      213: -4832807207376936132
+    second: f4_husk_109
+  - first:
+      213: -2150785959793348323
+    second: f4_husk_110
+  - first:
+      213: 5252073041199994381
+    second: f4_husk_111
+  - first:
+      213: -9021620743620451241
+    second: f4_husk_112
+  - first:
+      213: 3554284071590854112
+    second: f4_husk_113
+  - first:
+      213: -3534929723706607409
+    second: f4_husk_114
+  - first:
+      213: 4887910927767453987
+    second: f4_husk_115
+  - first:
+      213: -2129448165683896434
+    second: f4_husk_116
+  - first:
+      213: 1723057769015304959
+    second: f4_husk_117
+  - first:
+      213: 362496535346927468
+    second: f4_husk_118
+  - first:
+      213: 831993161481005055
+    second: f4_husk_119
+  - first:
+      213: 8380095431211834533
+    second: f4_husk_120
+  - first:
+      213: -8876881367402947159
+    second: f4_husk_121
+  - first:
+      213: 8969876320699168498
+    second: f4_husk_122
+  - first:
+      213: 4731418807649291695
+    second: f4_husk_123
+  - first:
+      213: -3069258414273968137
+    second: f4_husk_124
+  - first:
+      213: 7097642392572358352
+    second: f4_husk_attack_000
+  - first:
+      213: -504163566668891431
+    second: f4_husk_attack_001
+  - first:
+      213: -659874921509439943
+    second: f4_husk_attack_002
+  - first:
+      213: -4616582369511519731
+    second: f4_husk_attack_003
+  - first:
+      213: -8786955604546021401
+    second: f4_husk_attack_004
+  - first:
+      213: 7249772993561682625
+    second: f4_husk_attack_005
+  - first:
+      213: -3052806152275634094
+    second: f4_husk_attack_006
+  - first:
+      213: -7247935029145575588
+    second: f4_husk_attack_007
+  - first:
+      213: 1360473919082770231
+    second: f4_husk_attack_008
+  - first:
+      213: -5891852838166167193
+    second: f4_husk_attack_009
+  - first:
+      213: 6258728557852931746
+    second: f4_husk_attack_010
+  - first:
+      213: -6466171001667305933
+    second: f4_husk_attack_011
+  - first:
+      213: 7103431808007387404
+    second: f4_husk_attack_012
+  - first:
+      213: -5643715021963244849
+    second: f4_husk_attack_013
+  - first:
+      213: 7912742555363142594
+    second: f4_husk_attack_014
+  - first:
+      213: -7931327247510024490
+    second: f4_husk_attack_015
+  - first:
+      213: -8693486647160899293
+    second: f4_husk_attack_016
+  - first:
+      213: 8148212644610970683
+    second: f4_husk_attack_017
+  - first:
+      213: -3892137358215738176
+    second: f4_husk_attack_018
+  - first:
+      213: -4163340814499833001
+    second: f4_husk_attack_019
+  - first:
+      213: 170788228411788417
+    second: f4_husk_attack_020
+  - first:
+      213: 3513437673489515378
+    second: f4_husk_attack_021
+  - first:
+      213: 2457705559303226557
+    second: f4_husk_breathing_000
+  - first:
+      213: -1794200721198038067
+    second: f4_husk_breathing_001
+  - first:
+      213: -5359468134034333828
+    second: f4_husk_breathing_002
+  - first:
+      213: 3098029458603812327
+    second: f4_husk_breathing_003
+  - first:
+      213: -4182486457246471740
+    second: f4_husk_breathing_004
+  - first:
+      213: -3109261204730671943
+    second: f4_husk_breathing_005
+  - first:
+      213: -864986899920205255
+    second: f4_husk_breathing_006
+  - first:
+      213: 7046167390813002954
+    second: f4_husk_breathing_007
+  - first:
+      213: -228060181830310701
+    second: f4_husk_breathing_008
+  - first:
+      213: 3493561441356211513
+    second: f4_husk_breathing_009
+  - first:
+      213: 4903903506105999108
+    second: f4_husk_breathing_010
+  - first:
+      213: -4311292014165158293
+    second: f4_husk_breathing_011
+  - first:
+      213: -7614630100546386760
+    second: f4_husk_breathing_012
+  - first:
+      213: -5326002395707826258
+    second: f4_husk_breathing_013
+  - first:
+      213: -7776139890939715746
+    second: f4_husk_death_000
+  - first:
+      213: -6725384186330189719
+    second: f4_husk_death_001
+  - first:
+      213: 7385103007769486734
+    second: f4_husk_death_002
+  - first:
+      213: 4316727426426867914
+    second: f4_husk_death_003
+  - first:
+      213: -1108734917113273803
+    second: f4_husk_death_004
+  - first:
+      213: -4845990094749820972
+    second: f4_husk_death_005
+  - first:
+      213: 3192366577020364356
+    second: f4_husk_death_006
+  - first:
+      213: -1586451404911783828
+    second: f4_husk_death_007
+  - first:
+      213: -7853740801023076773
+    second: f4_husk_death_008
+  - first:
+      213: -3834865376168945754
+    second: f4_husk_death_009
+  - first:
+      213: -7368352122346240779
+    second: f4_husk_death_010
+  - first:
+      213: -4204993664280357873
+    second: f4_husk_death_011
+  - first:
+      213: -1110091590388543418
+    second: f4_husk_death_012
+  - first:
+      213: -3187833186790744705
+    second: f4_husk_death_013
+  - first:
+      213: 4678321394022732241
+    second: f4_husk_death_014
+  - first:
+      213: -6944183630659747684
+    second: f4_husk_death_015
+  - first:
+      213: -4611016156403062157
+    second: f4_husk_death_016
+  - first:
+      213: -6207227062206144118
+    second: f4_husk_death_017
+  - first:
+      213: -676133229240559426
+    second: f4_husk_death_018
+  - first:
+      213: 7819936720720698866
+    second: f4_husk_death_019
+  - first:
+      213: -7445406086353047773
+    second: f4_husk_death_020
+  - first:
+      213: 7183406799512240190
+    second: f4_husk_death_021
+  - first:
+      213: -7522329486926569683
+    second: f4_husk_hit_000
+  - first:
+      213: 7246888036194574140
+    second: f4_husk_hit_001
+  - first:
+      213: -2267242056309274297
+    second: f4_husk_hit_002
+  - first:
+      213: 4903281709221930012
+    second: f4_husk_idle_000
+  - first:
+      213: 2522147789758039963
+    second: f4_husk_idle_001
+  - first:
+      213: -2758831274412175512
+    second: f4_husk_idle_002
+  - first:
+      213: 2419661478220822851
+    second: f4_husk_idle_003
+  - first:
+      213: 1008730902007639
+    second: f4_husk_idle_004
+  - first:
+      213: -5071311230841601094
+    second: f4_husk_idle_005
+  - first:
+      213: 4887391044213193811
+    second: f4_husk_idle_006
+  - first:
+      213: -8193820496371639314
+    second: f4_husk_idle_007
+  - first:
+      213: -6410988823781477480
+    second: f4_husk_idle_008
+  - first:
+      213: 7453150315314639101
+    second: f4_husk_idle_009
+  - first:
+      213: -7358439242551344359
+    second: f4_husk_idle_010
+  - first:
+      213: -6189629021949508189
+    second: f4_husk_idle_011
+  - first:
+      213: 802681957770811091
+    second: f4_husk_run_000
+  - first:
+      213: 7455362820409504176
+    second: f4_husk_run_001
+  - first:
+      213: -7928126536506404475
+    second: f4_husk_run_002
+  - first:
+      213: -1756014587426315176
+    second: f4_husk_run_003
+  - first:
+      213: -2749353342439813068
+    second: f4_husk_run_004
+  - first:
+      213: -2948424480336888380
+    second: f4_husk_run_005
+  - first:
+      213: -9051634129094123112
+    second: f4_husk_run_006
+  - first:
+      213: 2346521827581635992
+    second: f4_husk_run_007
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f4_husk_attack_000
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de6700b624ef7260800000000000000
+      internalID: 7097642392572358352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_001
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dab10448e9d009f0800000000000000
+      internalID: -504163566668891431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_002
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936bd3b4147a7d6f0800000000000000
+      internalID: -659874921509439943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_003
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a4fec6bca9eefb0800000000000000
+      internalID: -4616582369511519731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_004
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e718e5de667e0680800000000000000
+      internalID: -8786955604546021401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_005
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2e67f602e5c9460800000000000000
+      internalID: 7249772993561682625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_006
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258db7d9af042a5d0800000000000000
+      internalID: -3052806152275634094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_007
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fdaa00e792a6b90800000000000000
+      internalID: -7247935029145575588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_008
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fac1142df51e210800000000000000
+      internalID: 1360473919082770231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_009
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7618a306f0feb3ea0800000000000000
+      internalID: -5891852838166167193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_010
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6ba6496787bd650800000000000000
+      internalID: 6258728557852931746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_011
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e30b4bbbb8346a0800000000000000
+      internalID: -6466171001667305933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_012
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09bd720895749260800000000000000
+      internalID: 7103431808007387404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_013
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca4856d61f7da1b0800000000000000
+      internalID: -5643715021963244849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_014
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb698b3e65bfcd60800000000000000
+      internalID: 7912742555363142594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_015
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dec9cee3e34ee190800000000000000
+      internalID: -7931327247510024490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_016
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3297f5854f78a5780800000000000000
+      internalID: -8693486647160899293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_017
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34126caa34441170800000000000000
+      internalID: 8148212644610970683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_018
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc0682b1b95cf9c0800000000000000
+      internalID: -3892137358215738176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_019
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b1ad86697d836c0800000000000000
+      internalID: -4163340814499833001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_020
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c8d462df2ce5200800000000000000
+      internalID: 170788228411788417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_attack_021
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27341d4f2fc32c030800000000000000
+      internalID: 3513437673489515378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db485c84f268b1220800000000000000
+      internalID: 2457705559303226557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3cd3d33f7b917e0800000000000000
+      internalID: -1794200721198038067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f9bd5b0285f95b0800000000000000
+      internalID: -5359468134034333828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5a6c7e0696efa20800000000000000
+      internalID: 3098029458603812327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c921f51ab2d4f5c0800000000000000
+      internalID: -4182486457246471740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc002a686fa9d4d0800000000000000
+      internalID: -3109261204730671943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac3e65ff2fef3f0800000000000000
+      internalID: -864986899920205255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc9955e8e309c160800000000000000
+      internalID: 7046167390813002954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e7921974c5dcf0800000000000000
+      internalID: -228060181830310701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935e9090f9f9b7030800000000000000
+      internalID: 3493561441356211513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f9d3eb14a2e0440800000000000000
+      internalID: 4903903506105999108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6615bc51c63b24c0800000000000000
+      internalID: -4311292014165158293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b48fe08446635690800000000000000
+      internalID: -7614630100546386760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf94fa1a0d3616b0800000000000000
+      internalID: -5326002395707826258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_000
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f1bcc08f9951490800000000000000
+      internalID: -7776139890939715746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_001
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96072c317b2aaa2a0800000000000000
+      internalID: -6725384186330189719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_002
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85e4cfbe082d7660800000000000000
+      internalID: 7385103007769486734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_003
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac01c5c29b818eb30800000000000000
+      internalID: 4316727426426867914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_004
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532246b977bfc90f0800000000000000
+      internalID: -1108734917113273803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_005
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d710691fa59fbcb0800000000000000
+      internalID: -4845990094749820972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_006
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446e028ec709d4c20800000000000000
+      internalID: 3192366577020364356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_007
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6050d44adacbf9e0800000000000000
+      internalID: -1586451404911783828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_008
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5617053a58e10390800000000000000
+      internalID: -7853740801023076773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a751042242d7cac0800000000000000
+      internalID: -3834865376168945754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f48e8fa8ca5eb990800000000000000
+      internalID: -7368352122346240779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f041dc59a8cd4a5c0800000000000000
+      internalID: -4204993664280357873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6401ebe74992890f0800000000000000
+      internalID: -1110091590388543418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dd2224b9a82c3d0800000000000000
+      internalID: -3187833186790744705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1d5d3658cbce040800000000000000
+      internalID: 4678321394022732241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90817f97cd41af90800000000000000
+      internalID: -6944183630659747684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a22086c316200c0800000000000000
+      internalID: -4611016156403062157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_017
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81e20dcfdf7bd9a0800000000000000
+      internalID: -6207227062206144118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8574a0964ed96f0800000000000000
+      internalID: -676133229240559426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_019
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd1794040ff58c60800000000000000
+      internalID: 7819936720720698866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f2566ac9a9ca890800000000000000
+      internalID: -7445406086353047773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_death_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e308d02cc6690b360800000000000000
+      internalID: 7183406799512240190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_hit_000
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f9b48cf215b9790800000000000000
+      internalID: -7522329486926569683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_hit_001
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fd764f54e129460800000000000000
+      internalID: 7246888036194574140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_hit_002
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7490cd5bc532980e0800000000000000
+      internalID: -2267242056309274297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_000
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14e7df5cb4fb0440800000000000000
+      internalID: 4903281709221930012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_001
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9780974d08700320800000000000000
+      internalID: 2522147789758039963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_002
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f8c65a299a6b9d0800000000000000
+      internalID: -2758831274412175512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_003
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3497c066b4d549120800000000000000
+      internalID: 2419661478220822851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_004
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f86177f65930000800000000000000
+      internalID: 1008730902007639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_005
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3cc34fd451f99b0800000000000000
+      internalID: -5071311230841601094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_006
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cb0cc924083d340800000000000000
+      internalID: 4887391044213193811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_007
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1445
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb1478dba3b94e80800000000000000
+      internalID: -8193820496371639314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_008
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1596
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8937183b1a79707a0800000000000000
+      internalID: -6410988823781477480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_009
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1747
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df07be929b8ee6760800000000000000
+      internalID: 7453150315314639101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_010
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1898
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913ce6ede7291e990800000000000000
+      internalID: -7358439242551344359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_idle_011
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 86
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a54047d2350a1aa0800000000000000
+      internalID: -6189629021949508189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_000
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 237
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65b80ecf2b32b00800000000000000
+      internalID: 802681957770811091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_001
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 388
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1b9262cf4c67760800000000000000
+      internalID: 7455362820409504176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_002
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 539
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58110398be2a9f190800000000000000
+      internalID: -7928126536506404475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_003
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 690
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854ec08590261a7e0800000000000000
+      internalID: -1756014587426315176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_004
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 841
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43097d5a3b558d9d0800000000000000
+      internalID: -2749353342439813068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_005
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 992
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd347a7e871517d0800000000000000
+      internalID: -2948424480336888380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_006
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891ea8a97b2226280800000000000000
+      internalID: -9051634129094123112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_husk_run_007
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1294
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d24b67b25809020800000000000000
+      internalID: 2346521827581635992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f4_husk_0: 167660187852176073
+      f4_husk_1: 5821419631345777845
+      f4_husk_10: 1092417485205407555
+      f4_husk_100: -4654643042710002249
+      f4_husk_101: 2755519412807620380
+      f4_husk_102: 2401519732863761049
+      f4_husk_103: 6273247339100063163
+      f4_husk_104: 2751333065970674077
+      f4_husk_105: 7120002361519903122
+      f4_husk_106: 63012284481679163
+      f4_husk_107: -9184012952801210903
+      f4_husk_108: 4074103692626876304
+      f4_husk_109: -4832807207376936132
+      f4_husk_11: -7443241868007509287
+      f4_husk_110: -2150785959793348323
+      f4_husk_111: 5252073041199994381
+      f4_husk_112: -9021620743620451241
+      f4_husk_113: 3554284071590854112
+      f4_husk_114: -3534929723706607409
+      f4_husk_115: 4887910927767453987
+      f4_husk_116: -2129448165683896434
+      f4_husk_117: 1723057769015304959
+      f4_husk_118: 362496535346927468
+      f4_husk_119: 831993161481005055
+      f4_husk_12: 1601150274717560365
+      f4_husk_120: 8380095431211834533
+      f4_husk_121: -8876881367402947159
+      f4_husk_122: 8969876320699168498
+      f4_husk_123: 4731418807649291695
+      f4_husk_124: -3069258414273968137
+      f4_husk_13: -6597728623618195928
+      f4_husk_14: -133604010478579509
+      f4_husk_15: 2366051568119382576
+      f4_husk_16: 983592042926825028
+      f4_husk_17: 519934004108857776
+      f4_husk_18: -4074636659273183759
+      f4_husk_19: 2943501047613476873
+      f4_husk_2: 8967352719362110586
+      f4_husk_20: 281646586352369646
+      f4_husk_21: -720281146599829224
+      f4_husk_22: 3926255452362614592
+      f4_husk_23: 6048454792589249937
+      f4_husk_24: 6990758602674189827
+      f4_husk_25: -4443479804280509362
+      f4_husk_26: 7453320217025558821
+      f4_husk_27: 7216356376949660781
+      f4_husk_28: 4262941099470588222
+      f4_husk_29: -3188798213055936634
+      f4_husk_3: 6619402305540637055
+      f4_husk_30: -3875494353701862012
+      f4_husk_31: -6256984826666935834
+      f4_husk_32: -3618498143945602498
+      f4_husk_33: 3301389040790222804
+      f4_husk_34: 8314950582800794089
+      f4_husk_35: -1624780604133618642
+      f4_husk_36: 8671754956065104764
+      f4_husk_37: 1928089635987336750
+      f4_husk_38: 2458147519766782260
+      f4_husk_39: 4389135830166560366
+      f4_husk_4: 4434591556520941688
+      f4_husk_40: -2917627489867791372
+      f4_husk_41: 2798300583136489275
+      f4_husk_42: 8964749084272367384
+      f4_husk_43: -2481965160910757366
+      f4_husk_44: -8174780459255652499
+      f4_husk_45: -2498220647313877093
+      f4_husk_46: 2794244665616219901
+      f4_husk_47: 7698587354010889953
+      f4_husk_48: 681080999377083847
+      f4_husk_49: -1492203251048606618
+      f4_husk_5: -5726401331831605624
+      f4_husk_50: 5872047026203764936
+      f4_husk_51: -2091182458833178852
+      f4_husk_52: -2516513684173390107
+      f4_husk_53: 251917774365048230
+      f4_husk_54: -6309202707501547049
+      f4_husk_55: -7211361666640163937
+      f4_husk_56: 4288505672459314299
+      f4_husk_57: 2068641071465253556
+      f4_husk_58: 2710881749468543876
+      f4_husk_59: -3062394338648139335
+      f4_husk_6: 4366169257797244764
+      f4_husk_60: 4765025391630796893
+      f4_husk_61: 1438994592853736352
+      f4_husk_62: -3524303913997392416
+      f4_husk_63: -6109842855894833031
+      f4_husk_64: 5818049056634596556
+      f4_husk_65: 7597948369129286954
+      f4_husk_66: -4301424274158001403
+      f4_husk_67: 3646698921226582443
+      f4_husk_68: 1504475510539270839
+      f4_husk_69: 6355083044508037057
+      f4_husk_7: -9081807896431443322
+      f4_husk_70: -6248800472778008424
+      f4_husk_71: 401053918325108049
+      f4_husk_72: -4802198036108726636
+      f4_husk_73: 2758272546920773105
+      f4_husk_74: 7802755067343114598
+      f4_husk_75: 7748881152170047335
+      f4_husk_76: -5413138191379729709
+      f4_husk_77: -2626024469735645209
+      f4_husk_78: 6956869306957264253
+      f4_husk_79: 1628415166993280655
+      f4_husk_8: 2241657883573633139
+      f4_husk_80: -5519141081488711398
+      f4_husk_81: 6785620342767024064
+      f4_husk_82: 3087317541744884937
+      f4_husk_83: -456293162284675972
+      f4_husk_84: 5923475456124635365
+      f4_husk_85: -6413606096998919265
+      f4_husk_86: 9006379755511767297
+      f4_husk_87: -1200881400464113663
+      f4_husk_88: -7172955164358983475
+      f4_husk_89: -846087407841345895
+      f4_husk_9: 4139941862112230146
+      f4_husk_90: -3627250005873985859
+      f4_husk_91: -6815364123372066773
+      f4_husk_92: -1570715204518819105
+      f4_husk_93: -1262800486378238692
+      f4_husk_94: -5426786146297146988
+      f4_husk_95: -2402864687945033868
+      f4_husk_96: 4139167787260612737
+      f4_husk_97: -6046488195809496504
+      f4_husk_98: 3164400307982366996
+      f4_husk_99: -8905740818909377974
+      f4_husk_attack_000: 7097642392572358352
+      f4_husk_attack_001: -504163566668891431
+      f4_husk_attack_002: -659874921509439943
+      f4_husk_attack_003: -4616582369511519731
+      f4_husk_attack_004: -8786955604546021401
+      f4_husk_attack_005: 7249772993561682625
+      f4_husk_attack_006: -3052806152275634094
+      f4_husk_attack_007: -7247935029145575588
+      f4_husk_attack_008: 1360473919082770231
+      f4_husk_attack_009: -5891852838166167193
+      f4_husk_attack_010: 6258728557852931746
+      f4_husk_attack_011: -6466171001667305933
+      f4_husk_attack_012: 7103431808007387404
+      f4_husk_attack_013: -5643715021963244849
+      f4_husk_attack_014: 7912742555363142594
+      f4_husk_attack_015: -7931327247510024490
+      f4_husk_attack_016: -8693486647160899293
+      f4_husk_attack_017: 8148212644610970683
+      f4_husk_attack_018: -3892137358215738176
+      f4_husk_attack_019: -4163340814499833001
+      f4_husk_attack_020: 170788228411788417
+      f4_husk_attack_021: 3513437673489515378
+      f4_husk_breathing_000: 2457705559303226557
+      f4_husk_breathing_001: -1794200721198038067
+      f4_husk_breathing_002: -5359468134034333828
+      f4_husk_breathing_003: 3098029458603812327
+      f4_husk_breathing_004: -4182486457246471740
+      f4_husk_breathing_005: -3109261204730671943
+      f4_husk_breathing_006: -864986899920205255
+      f4_husk_breathing_007: 7046167390813002954
+      f4_husk_breathing_008: -228060181830310701
+      f4_husk_breathing_009: 3493561441356211513
+      f4_husk_breathing_010: 4903903506105999108
+      f4_husk_breathing_011: -4311292014165158293
+      f4_husk_breathing_012: -7614630100546386760
+      f4_husk_breathing_013: -5326002395707826258
+      f4_husk_death_000: -7776139890939715746
+      f4_husk_death_001: -6725384186330189719
+      f4_husk_death_002: 7385103007769486734
+      f4_husk_death_003: 4316727426426867914
+      f4_husk_death_004: -1108734917113273803
+      f4_husk_death_005: -4845990094749820972
+      f4_husk_death_006: 3192366577020364356
+      f4_husk_death_007: -1586451404911783828
+      f4_husk_death_008: -7853740801023076773
+      f4_husk_death_009: -3834865376168945754
+      f4_husk_death_010: -7368352122346240779
+      f4_husk_death_011: -4204993664280357873
+      f4_husk_death_012: -1110091590388543418
+      f4_husk_death_013: -3187833186790744705
+      f4_husk_death_014: 4678321394022732241
+      f4_husk_death_015: -6944183630659747684
+      f4_husk_death_016: -4611016156403062157
+      f4_husk_death_017: -6207227062206144118
+      f4_husk_death_018: -676133229240559426
+      f4_husk_death_019: 7819936720720698866
+      f4_husk_death_020: -7445406086353047773
+      f4_husk_death_021: 7183406799512240190
+      f4_husk_hit_000: -7522329486926569683
+      f4_husk_hit_001: 7246888036194574140
+      f4_husk_hit_002: -2267242056309274297
+      f4_husk_idle_000: 4903281709221930012
+      f4_husk_idle_001: 2522147789758039963
+      f4_husk_idle_002: -2758831274412175512
+      f4_husk_idle_003: 2419661478220822851
+      f4_husk_idle_004: 1008730902007639
+      f4_husk_idle_005: -5071311230841601094
+      f4_husk_idle_006: 4887391044213193811
+      f4_husk_idle_007: -8193820496371639314
+      f4_husk_idle_008: -6410988823781477480
+      f4_husk_idle_009: 7453150315314639101
+      f4_husk_idle_010: -7358439242551344359
+      f4_husk_idle_011: -6189629021949508189
+      f4_husk_run_000: 802681957770811091
+      f4_husk_run_001: 7455362820409504176
+      f4_husk_run_002: -7928126536506404475
+      f4_husk_run_003: -1756014587426315176
+      f4_husk_run_004: -2749353342439813068
+      f4_husk_run_005: -2948424480336888380
+      f4_husk_run_006: -9051634129094123112
+      f4_husk_run_007: 2346521827581635992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

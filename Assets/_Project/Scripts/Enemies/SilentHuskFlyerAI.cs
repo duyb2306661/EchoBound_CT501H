@@ -12,6 +12,8 @@ public sealed class SilentHuskFlyerAI : MonoBehaviour
     [Header("References")]
     [SerializeField] private PlayerHealth playerTarget;
     [SerializeField] private LayerMask groundLayer;
+    [SerializeField, Tooltip("True only when the unflipped source sheet faces right.")]
+    private bool sourceFacesRight;
 
     [Header("Patrol")]
     [SerializeField, Min(0.1f)] private float patrolSpeed = 1.3f;
@@ -119,7 +121,7 @@ public sealed class SilentHuskFlyerAI : MonoBehaviour
         patrolClock += dt;
         Vector2 point = PatrolPoint();
         body.MovePosition(Vector2.MoveTowards(body.position, point, patrolSpeed * dt));
-        visual.flipX = point.x < body.position.x;
+        visual.flipX = SpriteFacingPolicy.ShouldFlip(point.x >= body.position.x, sourceFacesRight);
         if (cooldownRemaining <= 0f && TargetBelowAndVisible()) BeginDive();
     }
 
@@ -142,7 +144,7 @@ public sealed class SilentHuskFlyerAI : MonoBehaviour
         diveCount++;
         diveDestination = (Vector2)playerTarget.transform.position;
         visual.color = diveColor;
-        visual.flipX = diveDestination.x < body.position.x;
+        visual.flipX = SpriteFacingPolicy.ShouldFlip(diveDestination.x >= body.position.x, sourceFacesRight);
     }
 
     private void TickDive(float dt)

@@ -1,0 +1,605 @@
+fileFormatVersion: 2
+guid: 66ef7371fecf0644a9ad37d21e9b6e27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4942277400971567128
+    second: SPR_Aren_Strip_v4_0
+  - first:
+      213: 7688910875417857256
+    second: SPR_Aren_Strip_v4_1
+  - first:
+      213: 118289812814048288
+    second: SPR_Aren_Strip_v4_2
+  - first:
+      213: -7922471680433689798
+    second: SPR_Aren_Strip_v4_3
+  - first:
+      213: -3271637363158405935
+    second: SPR_Aren_Strip_v4_4
+  - first:
+      213: -8823197009668811319
+    second: SPR_Aren_Strip_v4_5
+  - first:
+      213: 7401819068669288807
+    second: SPR_Aren_Strip_v4_6
+  - first:
+      213: 1841251467731146416
+    second: SPR_Aren_Strip_v4_7
+  - first:
+      213: 8670497288918384168
+    second: SPR_Aren_Strip_v4_8
+  - first:
+      213: -4662593968696768450
+    second: SPR_Aren_Strip_v4_9
+  - first:
+      213: 3858544847304652090
+    second: SPR_Aren_Strip_v4_10
+  - first:
+      213: 6929364072585016333
+    second: SPR_Aren_Strip_v4_11
+  - first:
+      213: 3616872934933104051
+    second: SPR_Aren_Strip_v4_12
+  - first:
+      213: 8327105584594139106
+    second: SPR_Aren_Strip_v4_13
+  - first:
+      213: -5448496589660103333
+    second: SPR_Aren_Strip_v4_14
+  - first:
+      213: -7595467363763904660
+    second: SPR_Aren_Strip_v4_15
+  - first:
+      213: -7703094372941528648
+    second: SPR_Aren_Strip_v4_16
+  - first:
+      213: 5457845590152271211
+    second: SPR_Aren_Strip_v4_17
+  - first:
+      213: -6070127016120060625
+    second: SPR_Aren_Strip_v4_18
+  - first:
+      213: 2393393843389263225
+    second: SPR_Aren_Strip_v4_19
+  - first:
+      213: 5905917453689701891
+    second: SPR_Aren_Strip_v4_20
+  - first:
+      213: 2380035287902156640
+    second: SPR_Aren_Strip_v4_21
+  - first:
+      213: -5034290303592899797
+    second: SPR_Aren_Strip_v4_22
+  - first:
+      213: 2213467556626514087
+    second: SPR_Aren_Strip_v4_23
+  - first:
+      213: -7458405752939273219
+    second: SPR_Aren_Strip_v4_24
+  - first:
+      213: 4804258934982408883
+    second: SPR_Aren_Strip_v4_25
+  - first:
+      213: -5131881332512792654
+    second: SPR_Aren_Strip_v4_26
+  - first:
+      213: 2758470768379165117
+    second: SPR_Aren_Strip_v4_27
+  - first:
+      213: 5513195636469893386
+    second: SPR_Aren_Strip_v4_28
+  - first:
+      213: -8457428517253893419
+    second: SPR_Aren_Strip_v4_29
+  - first:
+      213: 7865681654854132739
+    second: SPR_Aren_Strip_v4_30
+  - first:
+      213: -8066288313535918186
+    second: SPR_Aren_Strip_v4_31
+  - first:
+      213: 2498471472541667888
+    second: SPR_Aren_Strip_v4_32
+  - first:
+      213: -1647926802753320406
+    second: SPR_Aren_Strip_v4_33
+  - first:
+      213: 3789987187494287197
+    second: SPR_Aren_Strip_v4_34
+  - first:
+      213: -8643152077313207044
+    second: SPR_Aren_Strip_v4_35
+  - first:
+      213: -3823343120000113253
+    second: SPR_Aren_Strip_v4_36
+  - first:
+      213: 8921166270258457155
+    second: SPR_Aren_Strip_v4_37
+  - first:
+      213: 2179952152894599117
+    second: SPR_Aren_Strip_v4_38
+  - first:
+      213: 2723504019226981015
+    second: SPR_Aren_Strip_v4_39
+  - first:
+      213: 6427449171894493390
+    second: SPR_Aren_Strip_v4_40
+  - first:
+      213: 2826867654115656018
+    second: SPR_Aren_Strip_v4_41
+  - first:
+      213: -5801457104198492816
+    second: SPR_Aren_Strip_v4_42
+  - first:
+      213: 5558549515181503025
+    second: SPR_Aren_Strip_v4_43
+  - first:
+      213: -48008036575241251
+    second: SPR_Aren_Strip_v4_44
+  - first:
+      213: -2813628783157799594
+    second: SPR_Aren_Strip_v4_45
+  - first:
+      213: 1049663287728436137
+    second: SPR_Aren_Strip_v4_46
+  - first:
+      213: 8202392919316507449
+    second: SPR_Aren_Strip_v4_47
+  - first:
+      213: -6072789471693515439
+    second: SPR_Aren_Strip_v4_48
+  - first:
+      213: 5276033126448250703
+    second: SPR_Aren_Strip_v4_49
+  - first:
+      213: 6696904458466163717
+    second: SPR_Aren_Strip_v4_50
+  - first:
+      213: -3363759173814690166
+    second: SPR_Aren_Strip_v4_51
+  - first:
+      213: -8133949785594422091
+    second: SPR_Aren_Strip_v4_52
+  - first:
+      213: 1850052888933978308
+    second: SPR_Aren_Strip_v4_53
+  - first:
+      213: -1445309621888119222
+    second: SPR_Aren_Strip_v4_54
+  - first:
+      213: -4857713768414815827
+    second: SPR_Aren_Strip_v4_55
+  - first:
+      213: 2988047548938794677
+    second: SPR_Aren_Strip_v4_56
+  - first:
+      213: 4678487852201247437
+    second: SPR_Aren_Strip_v4_57
+  - first:
+      213: -2689234212674187770
+    second: SPR_Aren_Strip_v4_58
+  - first:
+      213: -8719357979903523644
+    second: SPR_Aren_Strip_v4_59
+  - first:
+      213: 5083230734155363512
+    second: SPR_Aren_Strip_v4_60
+  - first:
+      213: 4931971783354157377
+    second: SPR_Aren_Strip_v4_61
+  - first:
+      213: 671163420018497106
+    second: SPR_Aren_Strip_v4_62
+  - first:
+      213: 8348970016032760315
+    second: SPR_Aren_Strip_v4_63
+  - first:
+      213: 1940164995938770027
+    second: SPR_Aren_Strip_v4_64
+  - first:
+      213: 7185594131823586150
+    second: SPR_Aren_Strip_v4_65
+  - first:
+      213: -1123859556330624016
+    second: SPR_Aren_Strip_v4_66
+  - first:
+      213: -6542197391801409996
+    second: SPR_Aren_Strip_v4_67
+  - first:
+      213: -352278396007092802
+    second: SPR_Aren_Strip_v4_68
+  - first:
+      213: 4357151049945922047
+    second: SPR_Aren_Strip_v4_69
+  - first:
+      213: 3952843678341581005
+    second: SPR_Aren_Strip_v4_70
+  - first:
+      213: 3490374035643723658
+    second: SPR_Aren_Strip_v4_71
+  - first:
+      213: 107761238715350233
+    second: SPR_Aren_Strip_v4_72
+  - first:
+      213: -8101437983335060752
+    second: SPR_Aren_Strip_v4_73
+  - first:
+      213: -1959576443313122063
+    second: SPR_Aren_Strip_v4_74
+  - first:
+      213: 1404909289284444027
+    second: SPR_Aren_Strip_v4_75
+  - first:
+      213: 2414178924836565073
+    second: SPR_Aren_Strip_v4_76
+  - first:
+      213: 6769553100093578541
+    second: SPR_Aren_Strip_v4_77
+  - first:
+      213: -514756784784190340
+    second: SPR_Aren_Strip_v4_78
+  - first:
+      213: -5197081326080945213
+    second: SPR_Aren_Strip_v4_79
+  - first:
+      213: -8675953791350257484
+    second: SPR_Aren_Strip_v4_80
+  - first:
+      213: -2091514893161076949
+    second: SPR_Aren_Strip_v4_81
+  - first:
+      213: 6698248462584647241
+    second: SPR_Aren_Strip_v4_82
+  - first:
+      213: -783106491910683195
+    second: Aren_0
+  - first:
+      213: -6272990974217296321
+    second: Aren_1
+  - first:
+      213: 8409341692005240572
+    second: Aren_2
+  - first:
+      213: -6466710329050936578
+    second: Aren_3
+  - first:
+      213: -7043896436284956602
+    second: Aren_4
+  - first:
+      213: 1154393353673344164
+    second: Aren_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 181
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aren_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 270
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c58c507bc8d125f0800000000000000
+      internalID: -783106491910683195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36eb86d1fbd1f8a0800000000000000
+      internalID: -6272990974217296321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_2
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 320
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfecadad6bbf3b470800000000000000
+      internalID: 8409341692005240572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_3
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 0
+        width: 370
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efac193c731a146a0800000000000000
+      internalID: -6466710329050936578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_4
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 0
+        width: 410
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406898e28d0f3e90800000000000000
+      internalID: -7043896436284956602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a485c093aa350010800000000000000
+      internalID: 1154393353673344164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aren_0: -783106491910683195
+      Aren_1: -6272990974217296321
+      Aren_2: 8409341692005240572
+      Aren_3: -6466710329050936578
+      Aren_4: -7043896436284956602
+      Aren_5: 1154393353673344164
+      SPR_Aren_Strip_v4_0: -4942277400971567128
+      SPR_Aren_Strip_v4_1: 7688910875417857256
+      SPR_Aren_Strip_v4_10: 3858544847304652090
+      SPR_Aren_Strip_v4_11: 6929364072585016333
+      SPR_Aren_Strip_v4_12: 3616872934933104051
+      SPR_Aren_Strip_v4_13: 8327105584594139106
+      SPR_Aren_Strip_v4_14: -5448496589660103333
+      SPR_Aren_Strip_v4_15: -7595467363763904660
+      SPR_Aren_Strip_v4_16: -7703094372941528648
+      SPR_Aren_Strip_v4_17: 5457845590152271211
+      SPR_Aren_Strip_v4_18: -6070127016120060625
+      SPR_Aren_Strip_v4_19: 2393393843389263225
+      SPR_Aren_Strip_v4_2: 118289812814048288
+      SPR_Aren_Strip_v4_20: 5905917453689701891
+      SPR_Aren_Strip_v4_21: 2380035287902156640
+      SPR_Aren_Strip_v4_22: -5034290303592899797
+      SPR_Aren_Strip_v4_23: 2213467556626514087
+      SPR_Aren_Strip_v4_24: -7458405752939273219
+      SPR_Aren_Strip_v4_25: 4804258934982408883
+      SPR_Aren_Strip_v4_26: -5131881332512792654
+      SPR_Aren_Strip_v4_27: 2758470768379165117
+      SPR_Aren_Strip_v4_28: 5513195636469893386
+      SPR_Aren_Strip_v4_29: -8457428517253893419
+      SPR_Aren_Strip_v4_3: -7922471680433689798
+      SPR_Aren_Strip_v4_30: 7865681654854132739
+      SPR_Aren_Strip_v4_31: -8066288313535918186
+      SPR_Aren_Strip_v4_32: 2498471472541667888
+      SPR_Aren_Strip_v4_33: -1647926802753320406
+      SPR_Aren_Strip_v4_34: 3789987187494287197
+      SPR_Aren_Strip_v4_35: -8643152077313207044
+      SPR_Aren_Strip_v4_36: -3823343120000113253
+      SPR_Aren_Strip_v4_37: 8921166270258457155
+      SPR_Aren_Strip_v4_38: 2179952152894599117
+      SPR_Aren_Strip_v4_39: 2723504019226981015
+      SPR_Aren_Strip_v4_4: -3271637363158405935
+      SPR_Aren_Strip_v4_40: 6427449171894493390
+      SPR_Aren_Strip_v4_41: 2826867654115656018
+      SPR_Aren_Strip_v4_42: -5801457104198492816
+      SPR_Aren_Strip_v4_43: 5558549515181503025
+      SPR_Aren_Strip_v4_44: -48008036575241251
+      SPR_Aren_Strip_v4_45: -2813628783157799594
+      SPR_Aren_Strip_v4_46: 1049663287728436137
+      SPR_Aren_Strip_v4_47: 8202392919316507449
+      SPR_Aren_Strip_v4_48: -6072789471693515439
+      SPR_Aren_Strip_v4_49: 5276033126448250703
+      SPR_Aren_Strip_v4_5: -8823197009668811319
+      SPR_Aren_Strip_v4_50: 6696904458466163717
+      SPR_Aren_Strip_v4_51: -3363759173814690166
+      SPR_Aren_Strip_v4_52: -8133949785594422091
+      SPR_Aren_Strip_v4_53: 1850052888933978308
+      SPR_Aren_Strip_v4_54: -1445309621888119222
+      SPR_Aren_Strip_v4_55: -4857713768414815827
+      SPR_Aren_Strip_v4_56: 2988047548938794677
+      SPR_Aren_Strip_v4_57: 4678487852201247437
+      SPR_Aren_Strip_v4_58: -2689234212674187770
+      SPR_Aren_Strip_v4_59: -8719357979903523644
+      SPR_Aren_Strip_v4_6: 7401819068669288807
+      SPR_Aren_Strip_v4_60: 5083230734155363512
+      SPR_Aren_Strip_v4_61: 4931971783354157377
+      SPR_Aren_Strip_v4_62: 671163420018497106
+      SPR_Aren_Strip_v4_63: 8348970016032760315
+      SPR_Aren_Strip_v4_64: 1940164995938770027
+      SPR_Aren_Strip_v4_65: 7185594131823586150
+      SPR_Aren_Strip_v4_66: -1123859556330624016
+      SPR_Aren_Strip_v4_67: -6542197391801409996
+      SPR_Aren_Strip_v4_68: -352278396007092802
+      SPR_Aren_Strip_v4_69: 4357151049945922047
+      SPR_Aren_Strip_v4_7: 1841251467731146416
+      SPR_Aren_Strip_v4_70: 3952843678341581005
+      SPR_Aren_Strip_v4_71: 3490374035643723658
+      SPR_Aren_Strip_v4_72: 107761238715350233
+      SPR_Aren_Strip_v4_73: -8101437983335060752
+      SPR_Aren_Strip_v4_74: -1959576443313122063
+      SPR_Aren_Strip_v4_75: 1404909289284444027
+      SPR_Aren_Strip_v4_76: 2414178924836565073
+      SPR_Aren_Strip_v4_77: 6769553100093578541
+      SPR_Aren_Strip_v4_78: -514756784784190340
+      SPR_Aren_Strip_v4_79: -5197081326080945213
+      SPR_Aren_Strip_v4_8: 8670497288918384168
+      SPR_Aren_Strip_v4_80: -8675953791350257484
+      SPR_Aren_Strip_v4_81: -2091514893161076949
+      SPR_Aren_Strip_v4_82: 6698248462584647241
+      SPR_Aren_Strip_v4_9: -4662593968696768450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

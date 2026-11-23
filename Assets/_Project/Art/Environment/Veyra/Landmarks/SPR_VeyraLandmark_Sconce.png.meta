@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 9ff08f7a725162547b0dedb9c4d9417e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7960332918219930421
+    second: SPR_VeyraLandmark_Sconce_0
+  - first:
+      213: -7319375757449894732
+    second: SPR_VeyraLandmark_Sconce_1
+  - first:
+      213: 5603934518335875925
+    second: SPR_VeyraLandmark_Sconce_2
+  - first:
+      213: -481959473856710918
+    second: SPR_VeyraLandmark_Sconce_3
+  - first:
+      213: 2037287123929485158
+    second: SPR_VeyraLandmark_Sconce_4
+  - first:
+      213: -946764024255739847
+    second: SPR_VeyraLandmark_Sconce_5
+  - first:
+      213: 5991900879812139615
+    second: SPR_VeyraLandmark_Sconce_6
+  - first:
+      213: 8354404120132470849
+    second: SPR_VeyraLandmark_Sconce_7
+  - first:
+      213: 4869250999186589979
+    second: SPR_VeyraLandmark_Sconce_8
+  - first:
+      213: 4847751903884294284
+    second: SPR_VeyraLandmark_Sconce_9
+  - first:
+      213: 8920702227797964540
+    second: SPR_VeyraLandmark_Sconce_10
+  - first:
+      213: -4002141214859642992
+    second: SPR_VeyraLandmark_Sconce_11
+  - first:
+      213: 6377146904653637498
+    second: SPR_VeyraLandmark_Sconce_12
+  - first:
+      213: 2079047803803146119
+    second: SPR_VeyraLandmark_Sconce_13
+  - first:
+      213: -867259138230291564
+    second: SPR_VeyraLandmark_Sconce_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 90
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bf85c0d98c87e60800000000000000
+      internalID: 7960332918219930421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 102
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4e79f378a5c6a90800000000000000
+      internalID: -7319375757449894732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_2
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 90
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ba5f5e0cc25cd40800000000000000
+      internalID: 5603934518335875925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_3
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 79
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6f2ac796cbf49f0800000000000000
+      internalID: -481959473856710918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 69
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f4b4f58d5e54c10800000000000000
+      internalID: 2037287123929485158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_5
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 78
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9380e18d22b6cd2f0800000000000000
+      internalID: -946764024255739847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 57
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a9d8e8a12872350800000000000000
+      internalID: 5991900879812139615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1484e82a84ec0f370800000000000000
+      internalID: 8354404120132470849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_8
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b198bb04cfd039340800000000000000
+      internalID: 4869250999186589979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_9
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 68
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c883f3e0caca64340800000000000000
+      internalID: 4847751903884294284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 57
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6feea8963bccb70800000000000000
+      internalID: 8920702227797964540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_11
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 44
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0973753f4c98578c0800000000000000
+      internalID: -4002141214859642992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 44
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ac5c725d208850800000000000000
+      internalID: 6377146904653637498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 36
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7871eb856f24adc10800000000000000
+      internalID: 2079047803803146119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_VeyraLandmark_Sconce_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4937291a860e6f3f0800000000000000
+      internalID: -867259138230291564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_VeyraLandmark_Sconce_0: 7960332918219930421
+      SPR_VeyraLandmark_Sconce_1: -7319375757449894732
+      SPR_VeyraLandmark_Sconce_10: 8920702227797964540
+      SPR_VeyraLandmark_Sconce_11: -4002141214859642992
+      SPR_VeyraLandmark_Sconce_12: 6377146904653637498
+      SPR_VeyraLandmark_Sconce_13: 2079047803803146119
+      SPR_VeyraLandmark_Sconce_14: -867259138230291564
+      SPR_VeyraLandmark_Sconce_2: 5603934518335875925
+      SPR_VeyraLandmark_Sconce_3: -481959473856710918
+      SPR_VeyraLandmark_Sconce_4: 2037287123929485158
+      SPR_VeyraLandmark_Sconce_5: -946764024255739847
+      SPR_VeyraLandmark_Sconce_6: 5991900879812139615
+      SPR_VeyraLandmark_Sconce_7: 8354404120132470849
+      SPR_VeyraLandmark_Sconce_8: 4869250999186589979
+      SPR_VeyraLandmark_Sconce_9: 4847751903884294284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

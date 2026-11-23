@@ -35,7 +35,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 2.429, y: -2.696, z: 0}
-  m_LocalScale: {x: 0.8, y: 1.2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -87,10 +87,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1225562818
   m_SortingLayer: 3
-  m_SortingOrder: 20
+  m_SortingOrder: 14
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 5f3321ee1c3859f49b9c1c0dfbaa112c, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 18af722fe63b2ec468123960007e81c3, type: 3}
+  m_Color: {r: 0.52, g: 0.78, b: 0.72, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -171,6 +171,7 @@ MonoBehaviour:
   patrolSpeed: 1.6
   patrolHalfRange: 2.5
   startFacingRight: 0
+  sourceFacesRight: 0
   turnDelay: 0.18
   groundLayer:
     serializedVersion: 2
@@ -262,7 +263,7 @@ Animator:
   m_GameObject: {fileID: 7361252607503654655}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: fdcea809ae26fce4c99f894a45bb657d, type: 2}
+  m_Controller: {fileID: 9100000, guid: 68dede52c7f37da4eb61fa09699a57d7, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

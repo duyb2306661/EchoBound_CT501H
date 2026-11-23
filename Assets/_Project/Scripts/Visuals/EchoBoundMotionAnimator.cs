@@ -19,6 +19,8 @@ public sealed class EchoBoundMotionAnimator : MonoBehaviour
     private static readonly int StrikingId = Animator.StringToHash("Striking");
     private static readonly int FallenId = Animator.StringToHash("Fallen");
     private static readonly int HurtId = Animator.StringToHash("Hurt");
+    private static readonly int PhaseTransitionId = Animator.StringToHash("PhaseTransition");
+    private static readonly int GuardReturnId = Animator.StringToHash("GuardReturn");
     private int previousHP;
     private RuntimeAnimatorController parameterController;
     private readonly Dictionary<int, AnimatorControllerParameterType> parameterTypes =
@@ -37,15 +39,15 @@ public sealed class EchoBoundMotionAnimator : MonoBehaviour
 
     private void OnEnable()
     {
-        if (player != null && health != null) health.HealthChanged += OnPlayerHealthChanged;
+        if (health != null) health.HealthChanged += OnHealthChanged;
     }
 
     private void OnDisable()
     {
-        if (player != null && health != null) health.HealthChanged -= OnPlayerHealthChanged;
+        if (health != null) health.HealthChanged -= OnHealthChanged;
     }
 
-    private void OnPlayerHealthChanged(int current, int maximum)
+    private void OnHealthChanged(int current, int maximum)
     {
         if (current < previousHP && SupportsParameter(HurtId, AnimatorControllerParameterType.Trigger))
             characterAnimator.SetTrigger(HurtId);
@@ -65,8 +67,16 @@ public sealed class EchoBoundMotionAnimator : MonoBehaviour
             characterAnimator.SetBool(AirborneId, player != null && Mathf.Abs(velocity.y) > airborneThreshold);
         if (SupportsParameter(StrikingId, AnimatorControllerParameterType.Bool))
             characterAnimator.SetBool(StrikingId, boss != null && boss.CurrentState == BossState.Attack);
+        if (SupportsParameter(PhaseTransitionId, AnimatorControllerParameterType.Bool))
+            characterAnimator.SetBool(PhaseTransitionId, boss != null && boss.CurrentState == BossState.PhaseTransition);
+        if (SupportsParameter(GuardReturnId, AnimatorControllerParameterType.Bool))
+            characterAnimator.SetBool(GuardReturnId, boss != null && boss.CurrentState == BossState.GuardReturn);
         if (SupportsParameter(FallenId, AnimatorControllerParameterType.Bool))
-            characterAnimator.SetBool(FallenId, husk != null && husk.IsIncapacitated);
+        {
+            bool incapacitated = husk != null && husk.IsIncapacitated;
+            if (boss != null) incapacitated |= boss.CurrentState == BossState.Incapacitated;
+            characterAnimator.SetBool(FallenId, incapacitated);
+        }
     }
 
     private bool SupportsParameter(int id, AnimatorControllerParameterType expectedType)

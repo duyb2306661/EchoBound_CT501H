@@ -1,0 +1,9 @@
+Source	License	Upstream	Local files	Adaptation / active use
+Kenney New Platformer Pack 1.1	CC0 1.0	https://kenney.nl/assets/new-platformer-pack	Assets/_Project/Art/External/Kenney/NewPlatformerPack	Stone edge tiles, small props, parallax silhouettes, unified Vỏ Câm animation set, sfx_magic jump cue; recolored, resized, layered and recomposed
+Kenney New Platformer Pack mirror archive	Mirrors upstream CC0 package	https://github.com/bill2432/kenney-2d-mirror	.codex-work/downloads/kenney_new-platformer-pack-1.1.zip	Byte archive used because the official download endpoint presented an interactive challenge; SHA256 553B907F3F0E505AB65F56F245CCAFF3123C8FE3F3A0DFCE9373B996BFC18CC2
+OpenAI built-in image generation	Project-bound original generated artwork	Recorded in GENERATION_PROVENANCE.md	Assets/_Project/Art/Generated/CohesiveV4	Two Veyra backdrops, Heart Bell/Echo Shrine, Aren pose sheet, Bell Keeper pose sheet, three narrative NPC cutouts
+Existing ECHOBOUND VFX	Existing local project asset	Local project provenance	Assets/_Project/Art/Environment/VFX/SPR_BellResonancePulse.png	Low-opacity Bell halo and boss resonance cue; not used as the new source backbone
+
+Active visual root: WorldLayout/EchoBoundWorldArtV4.
+Inactive legacy roots retained for rollback only: VIS_VeyraBackdrop, VIS_VeyraRebuild, WorldArtRoot, LuminousWorldArt.
+The Ansimuz GothicVania, Counterplay/Duelyst and LuizMelo/TinyForest sources are not active backbones in Cohesive V4.

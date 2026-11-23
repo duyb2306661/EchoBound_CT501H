@@ -1,0 +1,3279 @@
+fileFormatVersion: 2
+guid: a503b70b9d7092947afa8783a7b46f1b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5602644020271103980
+    second: f2_3rdgeneral_0
+  - first:
+      213: 5449871384977219651
+    second: f2_3rdgeneral_1
+  - first:
+      213: 2813372211731921930
+    second: f2_3rdgeneral_2
+  - first:
+      213: -810437227740591288
+    second: f2_3rdgeneral_3
+  - first:
+      213: -4209325568187888815
+    second: f2_3rdgeneral_4
+  - first:
+      213: -6032065995370842775
+    second: f2_3rdgeneral_5
+  - first:
+      213: 6154153638260469896
+    second: f2_3rdgeneral_6
+  - first:
+      213: 3882292772196482243
+    second: f2_3rdgeneral_7
+  - first:
+      213: -8425790553069823504
+    second: f2_3rdgeneral_8
+  - first:
+      213: 9088637450288077335
+    second: f2_3rdgeneral_9
+  - first:
+      213: -6667287070285669274
+    second: f2_3rdgeneral_10
+  - first:
+      213: -4149066982382427858
+    second: f2_3rdgeneral_11
+  - first:
+      213: -4170194628583452187
+    second: f2_3rdgeneral_12
+  - first:
+      213: 5167023457460324085
+    second: f2_3rdgeneral_13
+  - first:
+      213: 2146607261511972105
+    second: f2_3rdgeneral_14
+  - first:
+      213: 8571874602586548742
+    second: f2_3rdgeneral_15
+  - first:
+      213: -80133425413717400
+    second: f2_3rdgeneral_16
+  - first:
+      213: -5073834613983540696
+    second: f2_3rdgeneral_17
+  - first:
+      213: -2986885197332360344
+    second: f2_3rdgeneral_18
+  - first:
+      213: 8353331552440013026
+    second: f2_3rdgeneral_19
+  - first:
+      213: 5855311288876498014
+    second: f2_3rdgeneral_20
+  - first:
+      213: -6478024521806545307
+    second: f2_3rdgeneral_21
+  - first:
+      213: -3048623452933781818
+    second: f2_3rdgeneral_22
+  - first:
+      213: 1965423974659365039
+    second: f2_3rdgeneral_23
+  - first:
+      213: 5133523764458470406
+    second: f2_3rdgeneral_24
+  - first:
+      213: 5428387696559455656
+    second: f2_3rdgeneral_25
+  - first:
+      213: -2650860964806757455
+    second: f2_3rdgeneral_26
+  - first:
+      213: 4856210150525249225
+    second: f2_3rdgeneral_27
+  - first:
+      213: 5860163436512716781
+    second: f2_3rdgeneral_28
+  - first:
+      213: -5415105732780382934
+    second: f2_3rdgeneral_29
+  - first:
+      213: 5399056925278687250
+    second: f2_3rdgeneral_30
+  - first:
+      213: -4789420982268127277
+    second: f2_3rdgeneral_31
+  - first:
+      213: -5179503967484990052
+    second: f2_3rdgeneral_32
+  - first:
+      213: 6310053673579964869
+    second: f2_3rdgeneral_33
+  - first:
+      213: -3698543066919789816
+    second: f2_3rdgeneral_34
+  - first:
+      213: -8282936282047904387
+    second: f2_3rdgeneral_35
+  - first:
+      213: 3180371332635317312
+    second: f2_3rdgeneral_36
+  - first:
+      213: -5821514948723406310
+    second: f2_3rdgeneral_37
+  - first:
+      213: 4773781817394186511
+    second: f2_3rdgeneral_38
+  - first:
+      213: 6846759929454721219
+    second: f2_3rdgeneral_39
+  - first:
+      213: 486909716002642863
+    second: f2_3rdgeneral_40
+  - first:
+      213: 8481288917734166212
+    second: f2_3rdgeneral_41
+  - first:
+      213: 8854689341497630121
+    second: f2_3rdgeneral_42
+  - first:
+      213: -3551327657149132980
+    second: f2_3rdgeneral_43
+  - first:
+      213: 2184082626263869101
+    second: f2_3rdgeneral_44
+  - first:
+      213: -2503635868389087277
+    second: f2_3rdgeneral_45
+  - first:
+      213: 4712001029654053274
+    second: f2_3rdgeneral_46
+  - first:
+      213: 8628425006988908004
+    second: f2_3rdgeneral_47
+  - first:
+      213: 2855850484797118611
+    second: f2_3rdgeneral_48
+  - first:
+      213: 5225064616892783060
+    second: f2_3rdgeneral_49
+  - first:
+      213: -3045074636887904614
+    second: f2_3rdgeneral_50
+  - first:
+      213: 7310692362711641389
+    second: f2_3rdgeneral_51
+  - first:
+      213: 7319506244837301363
+    second: f2_3rdgeneral_52
+  - first:
+      213: -6185500537257689389
+    second: f2_3rdgeneral_53
+  - first:
+      213: -5978126730006423620
+    second: f2_3rdgeneral_54
+  - first:
+      213: -7382684722798033340
+    second: f2_3rdgeneral_55
+  - first:
+      213: -9211456166477999893
+    second: f2_3rdgeneral_56
+  - first:
+      213: -2453893619050825046
+    second: f2_3rdgeneral_57
+  - first:
+      213: -1729167559108530059
+    second: f2_3rdgeneral_58
+  - first:
+      213: -4983545033433146196
+    second: f2_3rdgeneral_59
+  - first:
+      213: -4755366245254236017
+    second: f2_3rdgeneral_60
+  - first:
+      213: -5542511248564486773
+    second: f2_3rdgeneral_61
+  - first:
+      213: 5873845623241166830
+    second: f2_3rdgeneral_62
+  - first:
+      213: -7503849389897110049
+    second: f2_3rdgeneral_63
+  - first:
+      213: -8008935753265762253
+    second: f2_3rdgeneral_64
+  - first:
+      213: -2858937349045170955
+    second: f2_3rdgeneral_65
+  - first:
+      213: 8814563779005534793
+    second: f2_3rdgeneral_66
+  - first:
+      213: -8956234131095080162
+    second: f2_3rdgeneral_67
+  - first:
+      213: 4870371811594511380
+    second: f2_3rdgeneral_68
+  - first:
+      213: -3477044499769022140
+    second: f2_3rdgeneral_69
+  - first:
+      213: 7126494557362923614
+    second: f2_3rdgeneral_70
+  - first:
+      213: 3678997609089110716
+    second: f2_3rdgeneral_71
+  - first:
+      213: 8832900977494236417
+    second: f2_3rdgeneral_72
+  - first:
+      213: -8041990366170885848
+    second: f2_3rdgeneral_73
+  - first:
+      213: -8409754307958476258
+    second: f2_3rdgeneral_74
+  - first:
+      213: 3074842511692004362
+    second: f2_3rdgeneral_75
+  - first:
+      213: -1244563136261406880
+    second: f2_3rdgeneral_76
+  - first:
+      213: -1409649495666281421
+    second: f2_3rdgeneral_77
+  - first:
+      213: 3704501625094522807
+    second: f2_3rdgeneral_78
+  - first:
+      213: -4692771777778755677
+    second: f2_3rdgeneral_79
+  - first:
+      213: 3509562829646639423
+    second: f2_3rdgeneral_80
+  - first:
+      213: -6929352406675563642
+    second: f2_3rdgeneral_81
+  - first:
+      213: -7081707306161215674
+    second: f2_3rdgeneral_82
+  - first:
+      213: -2575190250122953540
+    second: f2_3rdgeneral_83
+  - first:
+      213: 4948110138708544029
+    second: f2_3rdgeneral_84
+  - first:
+      213: -7053358156566463021
+    second: f2_3rdgeneral_85
+  - first:
+      213: 3167396115550288384
+    second: f2_3rdgeneral_86
+  - first:
+      213: -716003829690933598
+    second: f2_3rdgeneral_87
+  - first:
+      213: 4534330809706111807
+    second: f2_3rdgeneral_88
+  - first:
+      213: 4814381385954819629
+    second: f2_3rdgeneral_89
+  - first:
+      213: 2432613989151916420
+    second: f2_3rdgeneral_90
+  - first:
+      213: 4666616879061433656
+    second: f2_3rdgeneral_91
+  - first:
+      213: -7754421599310982993
+    second: f2_3rdgeneral_92
+  - first:
+      213: -7319066015167094571
+    second: f2_3rdgeneral_93
+  - first:
+      213: -4509605275319650381
+    second: f2_3rdgeneral_94
+  - first:
+      213: 3491020855039397777
+    second: f2_3rdgeneral_95
+  - first:
+      213: 6558237360051424299
+    second: f2_3rdgeneral_96
+  - first:
+      213: -6072899942347813322
+    second: f2_3rdgeneral_97
+  - first:
+      213: -3668760209497334198
+    second: f2_3rdgeneral_98
+  - first:
+      213: -1981386049310797783
+    second: f2_3rdgeneral_99
+  - first:
+      213: -8358701175801412433
+    second: f2_3rdgeneral_100
+  - first:
+      213: -7583330851933427121
+    second: f2_3rdgeneral_101
+  - first:
+      213: 3346071854534907407
+    second: f2_3rdgeneral_102
+  - first:
+      213: 4502637878599963263
+    second: f2_3rdgeneral_103
+  - first:
+      213: -1312673927724823948
+    second: f2_3rdgeneral_104
+  - first:
+      213: -4436958122344449407
+    second: f2_3rdgeneral_105
+  - first:
+      213: 6959728594818060016
+    second: f2_3rdgeneral_106
+  - first:
+      213: 5541615080563826260
+    second: f2_3rdgeneral_107
+  - first:
+      213: 5684058579892570289
+    second: f2_3rdgeneral_108
+  - first:
+      213: -8355983213878376468
+    second: f2_3rdgeneral_109
+  - first:
+      213: 309914727164923294
+    second: f2_3rdgeneral_110
+  - first:
+      213: -189567323854694544
+    second: f2_3rdgeneral_111
+  - first:
+      213: -7975935288831102288
+    second: f2_3rdgeneral_112
+  - first:
+      213: 142041700159681851
+    second: f2_3rdgeneral_113
+  - first:
+      213: 2220061040336934006
+    second: f2_3rdgeneral_114
+  - first:
+      213: 2144104804839307288
+    second: f2_3rdgeneral_115
+  - first:
+      213: -6785828497670152549
+    second: f2_3rdgeneral_116
+  - first:
+      213: -2767796346984903550
+    second: f2_3rdgeneral_117
+  - first:
+      213: 8304530853585467221
+    second: f2_3rdgeneral_118
+  - first:
+      213: 7216014041752149956
+    second: f2_3rdgeneral_119
+  - first:
+      213: -3955414215041944185
+    second: f2_3rdgeneral_120
+  - first:
+      213: -2825677506482113588
+    second: f2_3rdgeneral_attack_000
+  - first:
+      213: -8095427652482666835
+    second: f2_3rdgeneral_attack_001
+  - first:
+      213: 8171633615784805959
+    second: f2_3rdgeneral_attack_002
+  - first:
+      213: 3242429860359601633
+    second: f2_3rdgeneral_attack_003
+  - first:
+      213: 2584358223682106983
+    second: f2_3rdgeneral_attack_004
+  - first:
+      213: 1066440932641772516
+    second: f2_3rdgeneral_attack_005
+  - first:
+      213: 5513877423723825318
+    second: f2_3rdgeneral_attack_006
+  - first:
+      213: 4883212692910009874
+    second: f2_3rdgeneral_attack_007
+  - first:
+      213: -4949789483840451025
+    second: f2_3rdgeneral_attack_008
+  - first:
+      213: -3820465935774111555
+    second: f2_3rdgeneral_attack_009
+  - first:
+      213: -3186981520215310992
+    second: f2_3rdgeneral_attack_010
+  - first:
+      213: 3282958415058269783
+    second: f2_3rdgeneral_attack_011
+  - first:
+      213: 6425412033841492821
+    second: f2_3rdgeneral_attack_012
+  - first:
+      213: -8640834469751750142
+    second: f2_3rdgeneral_attack_013
+  - first:
+      213: 2235212670731373431
+    second: f2_3rdgeneral_attack_014
+  - first:
+      213: 7897078148844431881
+    second: f2_3rdgeneral_attack_015
+  - first:
+      213: 8135556573860627798
+    second: f2_3rdgeneral_attack_016
+  - first:
+      213: -3979477154033600228
+    second: f2_3rdgeneral_attack_017
+  - first:
+      213: -1786667766997598312
+    second: f2_3rdgeneral_attack_018
+  - first:
+      213: -7027721171660727908
+    second: f2_3rdgeneral_attack_019
+  - first:
+      213: 5218240269641080675
+    second: f2_3rdgeneral_breathing_000
+  - first:
+      213: 8000554105666326150
+    second: f2_3rdgeneral_breathing_001
+  - first:
+      213: 1091807493820829642
+    second: f2_3rdgeneral_breathing_002
+  - first:
+      213: 3214497993814814461
+    second: f2_3rdgeneral_breathing_003
+  - first:
+      213: -3023497854148751776
+    second: f2_3rdgeneral_breathing_004
+  - first:
+      213: 1902680456301164991
+    second: f2_3rdgeneral_breathing_005
+  - first:
+      213: 2986040989275708367
+    second: f2_3rdgeneral_breathing_006
+  - first:
+      213: 4078498261290223704
+    second: f2_3rdgeneral_breathing_007
+  - first:
+      213: 5803928387124065261
+    second: f2_3rdgeneral_breathing_008
+  - first:
+      213: 2429235737916582401
+    second: f2_3rdgeneral_breathing_009
+  - first:
+      213: -6710809475113331154
+    second: f2_3rdgeneral_breathing_010
+  - first:
+      213: -944050805800325844
+    second: f2_3rdgeneral_breathing_011
+  - first:
+      213: -7395430008248203997
+    second: f2_3rdgeneral_breathing_012
+  - first:
+      213: 514919469725818169
+    second: f2_3rdgeneral_breathing_013
+  - first:
+      213: 4381344422411270156
+    second: f2_3rdgeneral_cast_000
+  - first:
+      213: 2901455439614566785
+    second: f2_3rdgeneral_cast_001
+  - first:
+      213: 4221457245511370579
+    second: f2_3rdgeneral_cast_002
+  - first:
+      213: -6056762727788002604
+    second: f2_3rdgeneral_cast_003
+  - first:
+      213: 6587588074267301783
+    second: f2_3rdgeneral_cast_004
+  - first:
+      213: -9087150578145292645
+    second: f2_3rdgeneral_cast_005
+  - first:
+      213: -5622288142888637762
+    second: f2_3rdgeneral_cast_006
+  - first:
+      213: 3016083271495919831
+    second: f2_3rdgeneral_cast_007
+  - first:
+      213: 7059610003765618344
+    second: f2_3rdgeneral_cast_008
+  - first:
+      213: -8077074725888341095
+    second: f2_3rdgeneral_castend_000
+  - first:
+      213: 3237276407675819275
+    second: f2_3rdgeneral_castend_001
+  - first:
+      213: 4375210760366904388
+    second: f2_3rdgeneral_castend_002
+  - first:
+      213: -7026564435140255232
+    second: f2_3rdgeneral_castend_003
+  - first:
+      213: -7074502097467674878
+    second: f2_3rdgeneral_castend_004
+  - first:
+      213: 5798720495797157298
+    second: f2_3rdgeneral_castloop_000
+  - first:
+      213: 6183963504920638248
+    second: f2_3rdgeneral_castloop_001
+  - first:
+      213: -25154944224271290
+    second: f2_3rdgeneral_castloop_002
+  - first:
+      213: -299689836721383663
+    second: f2_3rdgeneral_castloop_003
+  - first:
+      213: -8571185118774297437
+    second: f2_3rdgeneral_castloop_004
+  - first:
+      213: 8874563331165311405
+    second: f2_3rdgeneral_castloop_005
+  - first:
+      213: -3117776044112235061
+    second: f2_3rdgeneral_caststart_000
+  - first:
+      213: -5006695423360650285
+    second: f2_3rdgeneral_caststart_001
+  - first:
+      213: 6068708331279795715
+    second: f2_3rdgeneral_caststart_002
+  - first:
+      213: 9145718027176147572
+    second: f2_3rdgeneral_caststart_003
+  - first:
+      213: -5932823232434178590
+    second: f2_3rdgeneral_caststart_004
+  - first:
+      213: -4552590398465767930
+    second: f2_3rdgeneral_caststart_005
+  - first:
+      213: -4877609808302632241
+    second: f2_3rdgeneral_death_000
+  - first:
+      213: -217690358997992895
+    second: f2_3rdgeneral_death_001
+  - first:
+      213: -1251593767352941459
+    second: f2_3rdgeneral_death_002
+  - first:
+      213: -7158230588504377682
+    second: f2_3rdgeneral_death_003
+  - first:
+      213: 8877774964110734646
+    second: f2_3rdgeneral_death_004
+  - first:
+      213: -5954933289302272172
+    second: f2_3rdgeneral_death_005
+  - first:
+      213: -7826956013591688419
+    second: f2_3rdgeneral_death_006
+  - first:
+      213: 3511624169941703394
+    second: f2_3rdgeneral_death_007
+  - first:
+      213: -6840943341172178416
+    second: f2_3rdgeneral_death_008
+  - first:
+      213: 3993882761449538834
+    second: f2_3rdgeneral_death_009
+  - first:
+      213: -5847045433304552473
+    second: f2_3rdgeneral_death_010
+  - first:
+      213: 5294168454771510957
+    second: f2_3rdgeneral_death_011
+  - first:
+      213: -4528690824877283664
+    second: f2_3rdgeneral_death_012
+  - first:
+      213: -4953510472386034325
+    second: f2_3rdgeneral_death_013
+  - first:
+      213: -3472373455579107265
+    second: f2_3rdgeneral_death_014
+  - first:
+      213: 1583905111439290355
+    second: f2_3rdgeneral_death_015
+  - first:
+      213: -7588587893148871950
+    second: f2_3rdgeneral_death_016
+  - first:
+      213: 3999022818342309789
+    second: f2_3rdgeneral_death_017
+  - first:
+      213: 2910222038916170313
+    second: f2_3rdgeneral_hit_000
+  - first:
+      213: -7006118828564561970
+    second: f2_3rdgeneral_hit_001
+  - first:
+      213: -2277817504074734644
+    second: f2_3rdgeneral_hit_002
+  - first:
+      213: -1305005487940521936
+    second: f2_3rdgeneral_idle_000
+  - first:
+      213: -5328811591174787692
+    second: f2_3rdgeneral_idle_001
+  - first:
+      213: 5515435665209031221
+    second: f2_3rdgeneral_idle_002
+  - first:
+      213: -813911620625637700
+    second: f2_3rdgeneral_idle_003
+  - first:
+      213: 5926934270355984804
+    second: f2_3rdgeneral_idle_004
+  - first:
+      213: -6059604641493948711
+    second: f2_3rdgeneral_idle_005
+  - first:
+      213: 6443381759712559261
+    second: f2_3rdgeneral_idle_006
+  - first:
+      213: 6563237793020109018
+    second: f2_3rdgeneral_idle_007
+  - first:
+      213: -6884118027322832867
+    second: f2_3rdgeneral_idle_008
+  - first:
+      213: -3054449732882258836
+    second: f2_3rdgeneral_idle_009
+  - first:
+      213: 8607891168016168261
+    second: f2_3rdgeneral_idle_010
+  - first:
+      213: 4418265090469943411
+    second: f2_3rdgeneral_idle_011
+  - first:
+      213: 3402796716813904990
+    second: f2_3rdgeneral_idle_012
+  - first:
+      213: -6738256774998990600
+    second: f2_3rdgeneral_idle_013
+  - first:
+      213: 7949810165832785528
+    second: f2_3rdgeneral_run_000
+  - first:
+      213: 3695208248416995761
+    second: f2_3rdgeneral_run_001
+  - first:
+      213: 5435206603161736786
+    second: f2_3rdgeneral_run_002
+  - first:
+      213: -8548879133489416825
+    second: f2_3rdgeneral_run_003
+  - first:
+      213: 7433101964072587394
+    second: f2_3rdgeneral_run_004
+  - first:
+      213: -7769579255911106122
+    second: f2_3rdgeneral_run_005
+  - first:
+      213: -9017151932389779140
+    second: f2_3rdgeneral_run_006
+  - first:
+      213: 5518439139027889637
+    second: f2_3rdgeneral_run_007
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc37258674d29c8d0800000000000000
+      internalID: -2825677506482113588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_001
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae65e4017347af80800000000000000
+      internalID: -8095427652482666835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_002
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7468e777a79776170800000000000000
+      internalID: 8171633615784805959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_003
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed7ad367cc6ffc20800000000000000
+      internalID: 3242429860359601633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_004
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7667ee6ac1c7dd320800000000000000
+      internalID: 2584358223682106983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_005
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e39c04c062ccce00800000000000000
+      internalID: 1066440932641772516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_006
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8ca189d4a358c40800000000000000
+      internalID: 5513877423723825318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_007
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e64936218a4c340800000000000000
+      internalID: 4883212692910009874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_008
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ec9b680b0de4bb0800000000000000
+      internalID: -4949789483840451025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_009
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db824bd197afafac0800000000000000
+      internalID: -3820465935774111555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_010
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07df4d5513195c3d0800000000000000
+      internalID: -3186981520215310992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_011
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7567dedd8496f8d20800000000000000
+      internalID: 3282958415058269783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_012
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55374a49336ab2950800000000000000
+      internalID: 6425412033841492821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_013
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2020f73b4d6951880800000000000000
+      internalID: -8640834469751750142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_014
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b4564d412150f10800000000000000
+      internalID: 2235212670731373431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_015
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a2f516cbe089d60800000000000000
+      internalID: 7897078148844431881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_016
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6558e03999d47e070800000000000000
+      internalID: 8135556573860627798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_017
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c197b02dc9e06c8c0800000000000000
+      internalID: -3979477154033600228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_018
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fb770d12b7437e0800000000000000
+      internalID: -1786667766997598312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_attack_019
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c999bae24d4887e90800000000000000
+      internalID: -7027721171660727908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f5898b0e9ea6840800000000000000
+      internalID: 5218240269641080675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec882029da70f60800000000000000
+      internalID: 8000554105666326150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfcc488121e62f00800000000000000
+      internalID: 1091807493820829642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfea98ce4e03c9c20800000000000000
+      internalID: 3214497993814814461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ece4888b06a06d0800000000000000
+      internalID: -3023497854148751776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9b8ee4bcda76a10800000000000000
+      internalID: 1902680456301164991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbd882857c807920800000000000000
+      internalID: 2986040989275708367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85880415f8cb99830800000000000000
+      internalID: 4078498261290223704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3f5581e12bb8050800000000000000
+      internalID: 5803928387124065261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aa332780166b120800000000000000
+      internalID: 2429235737916582401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e265b88765a6ed2a0800000000000000
+      internalID: -6710809475113331154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2da95e3bce06e2f0800000000000000
+      internalID: -944050805800325844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3250a1517972e5990800000000000000
+      internalID: -7395430008248203997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d90f0978c552700800000000000000
+      internalID: 514919469725818169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_000
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c087670f989adcc30800000000000000
+      internalID: 4381344422411270156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_001
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181e9d9895a044820800000000000000
+      internalID: 2901455439614566785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_002
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3574431aff0a59a30800000000000000
+      internalID: 4221457245511370579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_003
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2ce51a36e02fba0800000000000000
+      internalID: -6056762727788002604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_004
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7975d457370db6b50800000000000000
+      internalID: 6587588074267301783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_005
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e0a29e1b4f3e180800000000000000
+      internalID: -9087150578145292645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_006
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba6b32e8be99f1b0800000000000000
+      internalID: -5622288142888637762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_007
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8238a61c74bd920800000000000000
+      internalID: 3016083271495919831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_cast_008
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a66e3f15e5c8f160800000000000000
+      internalID: 7059610003765618344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castend_000
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bc32bb45778ef80800000000000000
+      internalID: -8077074725888341095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castend_001
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05154fadbd1dec20800000000000000
+      internalID: 3237276407675819275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castend_002
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444d225710fd7bc30800000000000000
+      internalID: 4375210760366904388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castend_003
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0026214efd0ac7e90800000000000000
+      internalID: -7026564435140255232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castend_004
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20feead13d152dd90800000000000000
+      internalID: -7074502097467674878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd34c76191397050800000000000000
+      internalID: 5798720495797157298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_001
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82336ce2b0ad1d550800000000000000
+      internalID: 6183963504920638248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_002
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644ea2526b1a6aff0800000000000000
+      internalID: -25154944224271290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_003
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1175d6b6ea947dbf0800000000000000
+      internalID: -299689836721383663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_004
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acf75beb880d0980800000000000000
+      internalID: -8571185118774297437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_castloop_005
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1d0da8458c82b70800000000000000
+      internalID: 8874563331165311405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5b771e43f6bb4d0800000000000000
+      internalID: -3117776044112235061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_001
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3b3000a05a48ab0800000000000000
+      internalID: -5006695423360650285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_002
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306c26be212683450800000000000000
+      internalID: 6068708331279795715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_003
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a78b1f61e1cee70800000000000000
+      internalID: 9145718027176147572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_004
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5739b14b06aada0800000000000000
+      internalID: -5932823232434178590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_caststart_005
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606089b3723f1d0c0800000000000000
+      internalID: -4552590398465767930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc21927d8bf3f4cb0800000000000000
+      internalID: -4877609808302632241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_001
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ab5e895cb9afcf0800000000000000
+      internalID: -217690358997992895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_002
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64c5dd891271aee0800000000000000
+      internalID: -1251593767352941459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_003
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea67cd7a43bd8ac90800000000000000
+      internalID: -7158230588504377682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_004
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6353dab1b41343b70800000000000000
+      internalID: 8877774964110734646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_005
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4575df559b3db5da0800000000000000
+      internalID: -5954933289302272172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_006
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b824189f0116390800000000000000
+      internalID: -7826956013591688419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_007
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea1d02c39bcbb030800000000000000
+      internalID: 3511624169941703394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_008
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012cbdca6461011a0800000000000000
+      internalID: -6840943341172178416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_009
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21581c6063f1d6730800000000000000
+      internalID: 3993882761449538834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_010
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebef4a482f1bdea0800000000000000
+      internalID: -5847045433304552473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_011
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae0cbfe82aa87940800000000000000
+      internalID: 5294168454771510957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_012
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b66e9550bbd621c0800000000000000
+      internalID: -4528690824877283664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_013
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65c04e5878914bb0800000000000000
+      internalID: -4953510472386034325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_014
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3036b45db6afcfc0800000000000000
+      internalID: -3472373455579107265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_015
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffa3459e492bf510800000000000000
+      internalID: 1583905111439290355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_016
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2180a648befa690800000000000000
+      internalID: -7588587893148871950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_death_017
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f89f7c0126f7730800000000000000
+      internalID: 3999022818342309789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_hit_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9428c1f768f236820800000000000000
+      internalID: 2910222038916170313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_hit_001
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfbb31ab0445ce90800000000000000
+      internalID: -7006118828564561970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_hit_002
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc365766c019360e0800000000000000
+      internalID: -2277817504074734644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_000
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030be554c60b3ede0800000000000000
+      internalID: -1305005487940521936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_001
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dea0157124c06b0800000000000000
+      internalID: -5328811591174787692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_002
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53afd46f383ca8c40800000000000000
+      internalID: 5515435665209031221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_003
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbedb0e71b764b4f0800000000000000
+      internalID: -813911620625637700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_004
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a158af0153b04250800000000000000
+      internalID: 5926934270355984804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_005
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6e1780fa5f7eba0800000000000000
+      internalID: -6059604641493948711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_006
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9006eb629d7b6950800000000000000
+      internalID: 6443381759712559261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_007
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0e16dcffd451b50800000000000000
+      internalID: 6563237793020109018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_008
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184f85b023b670a0800000000000000
+      internalID: -6884118027322832867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_009
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64244fa62a6c95d0800000000000000
+      internalID: -3054449732882258836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_010
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54573d6296f557770800000000000000
+      internalID: 8607891168016168261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_011
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37858f8d0b4d05d30800000000000000
+      internalID: 4418265090469943411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_012
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cee8cc599293f20800000000000000
+      internalID: 3402796716813904990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_idle_013
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0e0d8f927ec72a0800000000000000
+      internalID: -6738256774998990600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e9046d936635e60800000000000000
+      internalID: 7949810165832785528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b90df9e254084330800000000000000
+      internalID: 3695208248416995761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256105ecb9bbd6b40800000000000000
+      internalID: 5435206603161736786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7853d94d8b74c5980800000000000000
+      internalID: -8548879133489416825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2801ec3aadea72760800000000000000
+      internalID: 7433101964072587394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9bc2de4d8ec2490800000000000000
+      internalID: -7769579255911106122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c391e28a714acd280800000000000000
+      internalID: -9017151932389779140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f2_3rdgeneral_run_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edae54b82f659c40800000000000000
+      internalID: 5518439139027889637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f2_3rdgeneral_0: -5602644020271103980
+      f2_3rdgeneral_1: 5449871384977219651
+      f2_3rdgeneral_10: -6667287070285669274
+      f2_3rdgeneral_100: -8358701175801412433
+      f2_3rdgeneral_101: -7583330851933427121
+      f2_3rdgeneral_102: 3346071854534907407
+      f2_3rdgeneral_103: 4502637878599963263
+      f2_3rdgeneral_104: -1312673927724823948
+      f2_3rdgeneral_105: -4436958122344449407
+      f2_3rdgeneral_106: 6959728594818060016
+      f2_3rdgeneral_107: 5541615080563826260
+      f2_3rdgeneral_108: 5684058579892570289
+      f2_3rdgeneral_109: -8355983213878376468
+      f2_3rdgeneral_11: -4149066982382427858
+      f2_3rdgeneral_110: 309914727164923294
+      f2_3rdgeneral_111: -189567323854694544
+      f2_3rdgeneral_112: -7975935288831102288
+      f2_3rdgeneral_113: 142041700159681851
+      f2_3rdgeneral_114: 2220061040336934006
+      f2_3rdgeneral_115: 2144104804839307288
+      f2_3rdgeneral_116: -6785828497670152549
+      f2_3rdgeneral_117: -2767796346984903550
+      f2_3rdgeneral_118: 8304530853585467221
+      f2_3rdgeneral_119: 7216014041752149956
+      f2_3rdgeneral_12: -4170194628583452187
+      f2_3rdgeneral_120: -3955414215041944185
+      f2_3rdgeneral_13: 5167023457460324085
+      f2_3rdgeneral_14: 2146607261511972105
+      f2_3rdgeneral_15: 8571874602586548742
+      f2_3rdgeneral_16: -80133425413717400
+      f2_3rdgeneral_17: -5073834613983540696
+      f2_3rdgeneral_18: -2986885197332360344
+      f2_3rdgeneral_19: 8353331552440013026
+      f2_3rdgeneral_2: 2813372211731921930
+      f2_3rdgeneral_20: 5855311288876498014
+      f2_3rdgeneral_21: -6478024521806545307
+      f2_3rdgeneral_22: -3048623452933781818
+      f2_3rdgeneral_23: 1965423974659365039
+      f2_3rdgeneral_24: 5133523764458470406
+      f2_3rdgeneral_25: 5428387696559455656
+      f2_3rdgeneral_26: -2650860964806757455
+      f2_3rdgeneral_27: 4856210150525249225
+      f2_3rdgeneral_28: 5860163436512716781
+      f2_3rdgeneral_29: -5415105732780382934
+      f2_3rdgeneral_3: -810437227740591288
+      f2_3rdgeneral_30: 5399056925278687250
+      f2_3rdgeneral_31: -4789420982268127277
+      f2_3rdgeneral_32: -5179503967484990052
+      f2_3rdgeneral_33: 6310053673579964869
+      f2_3rdgeneral_34: -3698543066919789816
+      f2_3rdgeneral_35: -8282936282047904387
+      f2_3rdgeneral_36: 3180371332635317312
+      f2_3rdgeneral_37: -5821514948723406310
+      f2_3rdgeneral_38: 4773781817394186511
+      f2_3rdgeneral_39: 6846759929454721219
+      f2_3rdgeneral_4: -4209325568187888815
+      f2_3rdgeneral_40: 486909716002642863
+      f2_3rdgeneral_41: 8481288917734166212
+      f2_3rdgeneral_42: 8854689341497630121
+      f2_3rdgeneral_43: -3551327657149132980
+      f2_3rdgeneral_44: 2184082626263869101
+      f2_3rdgeneral_45: -2503635868389087277
+      f2_3rdgeneral_46: 4712001029654053274
+      f2_3rdgeneral_47: 8628425006988908004
+      f2_3rdgeneral_48: 2855850484797118611
+      f2_3rdgeneral_49: 5225064616892783060
+      f2_3rdgeneral_5: -6032065995370842775
+      f2_3rdgeneral_50: -3045074636887904614
+      f2_3rdgeneral_51: 7310692362711641389
+      f2_3rdgeneral_52: 7319506244837301363
+      f2_3rdgeneral_53: -6185500537257689389
+      f2_3rdgeneral_54: -5978126730006423620
+      f2_3rdgeneral_55: -7382684722798033340
+      f2_3rdgeneral_56: -9211456166477999893
+      f2_3rdgeneral_57: -2453893619050825046
+      f2_3rdgeneral_58: -1729167559108530059
+      f2_3rdgeneral_59: -4983545033433146196
+      f2_3rdgeneral_6: 6154153638260469896
+      f2_3rdgeneral_60: -4755366245254236017
+      f2_3rdgeneral_61: -5542511248564486773
+      f2_3rdgeneral_62: 5873845623241166830
+      f2_3rdgeneral_63: -7503849389897110049
+      f2_3rdgeneral_64: -8008935753265762253
+      f2_3rdgeneral_65: -2858937349045170955
+      f2_3rdgeneral_66: 8814563779005534793
+      f2_3rdgeneral_67: -8956234131095080162
+      f2_3rdgeneral_68: 4870371811594511380
+      f2_3rdgeneral_69: -3477044499769022140
+      f2_3rdgeneral_7: 3882292772196482243
+      f2_3rdgeneral_70: 7126494557362923614
+      f2_3rdgeneral_71: 3678997609089110716
+      f2_3rdgeneral_72: 8832900977494236417
+      f2_3rdgeneral_73: -8041990366170885848
+      f2_3rdgeneral_74: -8409754307958476258
+      f2_3rdgeneral_75: 3074842511692004362
+      f2_3rdgeneral_76: -1244563136261406880
+      f2_3rdgeneral_77: -1409649495666281421
+      f2_3rdgeneral_78: 3704501625094522807
+      f2_3rdgeneral_79: -4692771777778755677
+      f2_3rdgeneral_8: -8425790553069823504
+      f2_3rdgeneral_80: 3509562829646639423
+      f2_3rdgeneral_81: -6929352406675563642
+      f2_3rdgeneral_82: -7081707306161215674
+      f2_3rdgeneral_83: -2575190250122953540
+      f2_3rdgeneral_84: 4948110138708544029
+      f2_3rdgeneral_85: -7053358156566463021
+      f2_3rdgeneral_86: 3167396115550288384
+      f2_3rdgeneral_87: -716003829690933598
+      f2_3rdgeneral_88: 4534330809706111807
+      f2_3rdgeneral_89: 4814381385954819629
+      f2_3rdgeneral_9: 9088637450288077335
+      f2_3rdgeneral_90: 2432613989151916420
+      f2_3rdgeneral_91: 4666616879061433656
+      f2_3rdgeneral_92: -7754421599310982993
+      f2_3rdgeneral_93: -7319066015167094571
+      f2_3rdgeneral_94: -4509605275319650381
+      f2_3rdgeneral_95: 3491020855039397777
+      f2_3rdgeneral_96: 6558237360051424299
+      f2_3rdgeneral_97: -6072899942347813322
+      f2_3rdgeneral_98: -3668760209497334198
+      f2_3rdgeneral_99: -1981386049310797783
+      f2_3rdgeneral_attack_000: -2825677506482113588
+      f2_3rdgeneral_attack_001: -8095427652482666835
+      f2_3rdgeneral_attack_002: 8171633615784805959
+      f2_3rdgeneral_attack_003: 3242429860359601633
+      f2_3rdgeneral_attack_004: 2584358223682106983
+      f2_3rdgeneral_attack_005: 1066440932641772516
+      f2_3rdgeneral_attack_006: 5513877423723825318
+      f2_3rdgeneral_attack_007: 4883212692910009874
+      f2_3rdgeneral_attack_008: -4949789483840451025
+      f2_3rdgeneral_attack_009: -3820465935774111555
+      f2_3rdgeneral_attack_010: -3186981520215310992
+      f2_3rdgeneral_attack_011: 3282958415058269783
+      f2_3rdgeneral_attack_012: 6425412033841492821
+      f2_3rdgeneral_attack_013: -8640834469751750142
+      f2_3rdgeneral_attack_014: 2235212670731373431
+      f2_3rdgeneral_attack_015: 7897078148844431881
+      f2_3rdgeneral_attack_016: 8135556573860627798
+      f2_3rdgeneral_attack_017: -3979477154033600228
+      f2_3rdgeneral_attack_018: -1786667766997598312
+      f2_3rdgeneral_attack_019: -7027721171660727908
+      f2_3rdgeneral_breathing_000: 5218240269641080675
+      f2_3rdgeneral_breathing_001: 8000554105666326150
+      f2_3rdgeneral_breathing_002: 1091807493820829642
+      f2_3rdgeneral_breathing_003: 3214497993814814461
+      f2_3rdgeneral_breathing_004: -3023497854148751776
+      f2_3rdgeneral_breathing_005: 1902680456301164991
+      f2_3rdgeneral_breathing_006: 2986040989275708367
+      f2_3rdgeneral_breathing_007: 4078498261290223704
+      f2_3rdgeneral_breathing_008: 5803928387124065261
+      f2_3rdgeneral_breathing_009: 2429235737916582401
+      f2_3rdgeneral_breathing_010: -6710809475113331154
+      f2_3rdgeneral_breathing_011: -944050805800325844
+      f2_3rdgeneral_breathing_012: -7395430008248203997
+      f2_3rdgeneral_breathing_013: 514919469725818169
+      f2_3rdgeneral_cast_000: 4381344422411270156
+      f2_3rdgeneral_cast_001: 2901455439614566785
+      f2_3rdgeneral_cast_002: 4221457245511370579
+      f2_3rdgeneral_cast_003: -6056762727788002604
+      f2_3rdgeneral_cast_004: 6587588074267301783
+      f2_3rdgeneral_cast_005: -9087150578145292645
+      f2_3rdgeneral_cast_006: -5622288142888637762
+      f2_3rdgeneral_cast_007: 3016083271495919831
+      f2_3rdgeneral_cast_008: 7059610003765618344
+      f2_3rdgeneral_castend_000: -8077074725888341095
+      f2_3rdgeneral_castend_001: 3237276407675819275
+      f2_3rdgeneral_castend_002: 4375210760366904388
+      f2_3rdgeneral_castend_003: -7026564435140255232
+      f2_3rdgeneral_castend_004: -7074502097467674878
+      f2_3rdgeneral_castloop_000: 5798720495797157298
+      f2_3rdgeneral_castloop_001: 6183963504920638248
+      f2_3rdgeneral_castloop_002: -25154944224271290
+      f2_3rdgeneral_castloop_003: -299689836721383663
+      f2_3rdgeneral_castloop_004: -8571185118774297437
+      f2_3rdgeneral_castloop_005: 8874563331165311405
+      f2_3rdgeneral_caststart_000: -3117776044112235061
+      f2_3rdgeneral_caststart_001: -5006695423360650285
+      f2_3rdgeneral_caststart_002: 6068708331279795715
+      f2_3rdgeneral_caststart_003: 9145718027176147572
+      f2_3rdgeneral_caststart_004: -5932823232434178590
+      f2_3rdgeneral_caststart_005: -4552590398465767930
+      f2_3rdgeneral_death_000: -4877609808302632241
+      f2_3rdgeneral_death_001: -217690358997992895
+      f2_3rdgeneral_death_002: -1251593767352941459
+      f2_3rdgeneral_death_003: -7158230588504377682
+      f2_3rdgeneral_death_004: 8877774964110734646
+      f2_3rdgeneral_death_005: -5954933289302272172
+      f2_3rdgeneral_death_006: -7826956013591688419
+      f2_3rdgeneral_death_007: 3511624169941703394
+      f2_3rdgeneral_death_008: -6840943341172178416
+      f2_3rdgeneral_death_009: 3993882761449538834
+      f2_3rdgeneral_death_010: -5847045433304552473
+      f2_3rdgeneral_death_011: 5294168454771510957
+      f2_3rdgeneral_death_012: -4528690824877283664
+      f2_3rdgeneral_death_013: -4953510472386034325
+      f2_3rdgeneral_death_014: -3472373455579107265
+      f2_3rdgeneral_death_015: 1583905111439290355
+      f2_3rdgeneral_death_016: -7588587893148871950
+      f2_3rdgeneral_death_017: 3999022818342309789
+      f2_3rdgeneral_hit_000: 2910222038916170313
+      f2_3rdgeneral_hit_001: -7006118828564561970
+      f2_3rdgeneral_hit_002: -2277817504074734644
+      f2_3rdgeneral_idle_000: -1305005487940521936
+      f2_3rdgeneral_idle_001: -5328811591174787692
+      f2_3rdgeneral_idle_002: 5515435665209031221
+      f2_3rdgeneral_idle_003: -813911620625637700
+      f2_3rdgeneral_idle_004: 5926934270355984804
+      f2_3rdgeneral_idle_005: -6059604641493948711
+      f2_3rdgeneral_idle_006: 6443381759712559261
+      f2_3rdgeneral_idle_007: 6563237793020109018
+      f2_3rdgeneral_idle_008: -6884118027322832867
+      f2_3rdgeneral_idle_009: -3054449732882258836
+      f2_3rdgeneral_idle_010: 8607891168016168261
+      f2_3rdgeneral_idle_011: 4418265090469943411
+      f2_3rdgeneral_idle_012: 3402796716813904990
+      f2_3rdgeneral_idle_013: -6738256774998990600
+      f2_3rdgeneral_run_000: 7949810165832785528
+      f2_3rdgeneral_run_001: 3695208248416995761
+      f2_3rdgeneral_run_002: 5435206603161736786
+      f2_3rdgeneral_run_003: -8548879133489416825
+      f2_3rdgeneral_run_004: 7433101964072587394
+      f2_3rdgeneral_run_005: -7769579255911106122
+      f2_3rdgeneral_run_006: -9017151932389779140
+      f2_3rdgeneral_run_007: 5518439139027889637
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

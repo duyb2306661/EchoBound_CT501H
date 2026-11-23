@@ -1,0 +1,1707 @@
+fileFormatVersion: 2
+guid: 890224ada15549545b47799efa4a852a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -807516212130570507
+    second: f4_crawler_0
+  - first:
+      213: -5629087146171751660
+    second: f4_crawler_1
+  - first:
+      213: 1234061735831589801
+    second: f4_crawler_2
+  - first:
+      213: -8477958397067894333
+    second: f4_crawler_3
+  - first:
+      213: -8796854873815474445
+    second: f4_crawler_4
+  - first:
+      213: -4463448827932532475
+    second: f4_crawler_5
+  - first:
+      213: -743050277622785732
+    second: f4_crawler_6
+  - first:
+      213: -8734253217022495294
+    second: f4_crawler_7
+  - first:
+      213: 5853483907501951842
+    second: f4_crawler_8
+  - first:
+      213: 5105653993030041528
+    second: f4_crawler_9
+  - first:
+      213: 5828296719274940848
+    second: f4_crawler_10
+  - first:
+      213: 8711914565855916257
+    second: f4_crawler_11
+  - first:
+      213: 2979424750630610680
+    second: f4_crawler_12
+  - first:
+      213: -7581696697768941884
+    second: f4_crawler_13
+  - first:
+      213: -2619430080368190861
+    second: f4_crawler_14
+  - first:
+      213: -3252894726999538829
+    second: f4_crawler_15
+  - first:
+      213: -2309291145280919331
+    second: f4_crawler_16
+  - first:
+      213: -139559931664322168
+    second: f4_crawler_17
+  - first:
+      213: 5370727644784105577
+    second: f4_crawler_18
+  - first:
+      213: -5338799337072223378
+    second: f4_crawler_19
+  - first:
+      213: 2261220972230417580
+    second: f4_crawler_20
+  - first:
+      213: -8987544896852816725
+    second: f4_crawler_21
+  - first:
+      213: -5387858084813774881
+    second: f4_crawler_22
+  - first:
+      213: 362073566546954022
+    second: f4_crawler_23
+  - first:
+      213: 6390773991371525290
+    second: f4_crawler_24
+  - first:
+      213: -7149701251879531994
+    second: f4_crawler_25
+  - first:
+      213: 5193951559784849595
+    second: f4_crawler_26
+  - first:
+      213: -8529149824737935326
+    second: f4_crawler_27
+  - first:
+      213: 8453782915695627170
+    second: f4_crawler_28
+  - first:
+      213: -5810293132192068296
+    second: f4_crawler_29
+  - first:
+      213: -8724137834530397219
+    second: f4_crawler_30
+  - first:
+      213: -6479435040534026380
+    second: f4_crawler_31
+  - first:
+      213: -7304797120810660356
+    second: f4_crawler_32
+  - first:
+      213: 8420259187104942831
+    second: f4_crawler_33
+  - first:
+      213: -4245724998002613129
+    second: f4_crawler_34
+  - first:
+      213: -5794467676328953256
+    second: f4_crawler_35
+  - first:
+      213: 7188278449611477853
+    second: f4_crawler_36
+  - first:
+      213: -2516189885823308275
+    second: f4_crawler_37
+  - first:
+      213: -8714651152928673548
+    second: f4_crawler_38
+  - first:
+      213: 1751087738477955516
+    second: f4_crawler_39
+  - first:
+      213: 5566550036080929921
+    second: f4_crawler_40
+  - first:
+      213: 7638229112558119729
+    second: f4_crawler_41
+  - first:
+      213: 49487053029704196
+    second: f4_crawler_42
+  - first:
+      213: -5031755145022724978
+    second: f4_crawler_43
+  - first:
+      213: 8285063292586793958
+    second: f4_crawler_44
+  - first:
+      213: 8932697145153746850
+    second: f4_crawler_45
+  - first:
+      213: -7275859072341715931
+    second: f4_crawler_46
+  - first:
+      213: -8134052198964509928
+    second: f4_crawler_47
+  - first:
+      213: 9204670676648160658
+    second: f4_crawler_48
+  - first:
+      213: -1416828637824623733
+    second: f4_crawler_49
+  - first:
+      213: 1630183907154754377
+    second: f4_crawler_50
+  - first:
+      213: 8851282543818804163
+    second: f4_crawler_51
+  - first:
+      213: -4759885736300751445
+    second: f4_crawler_52
+  - first:
+      213: -6820906628207110657
+    second: f4_crawler_attack_000
+  - first:
+      213: -3745035719196197512
+    second: f4_crawler_attack_001
+  - first:
+      213: 5700652329624013238
+    second: f4_crawler_attack_002
+  - first:
+      213: 3684243886829616206
+    second: f4_crawler_attack_003
+  - first:
+      213: 1250381020575854016
+    second: f4_crawler_attack_004
+  - first:
+      213: -4578188811706785197
+    second: f4_crawler_attack_005
+  - first:
+      213: 7905403118183875890
+    second: f4_crawler_attack_006
+  - first:
+      213: 7721679984559632657
+    second: f4_crawler_attack_007
+  - first:
+      213: -4779872205641495530
+    second: f4_crawler_attack_008
+  - first:
+      213: -5314573259462392542
+    second: f4_crawler_attack_009
+  - first:
+      213: -659938496837451572
+    second: f4_crawler_breathing_000
+  - first:
+      213: 4522741414546816028
+    second: f4_crawler_breathing_001
+  - first:
+      213: 1237121121130292752
+    second: f4_crawler_breathing_002
+  - first:
+      213: -3367063167484706635
+    second: f4_crawler_breathing_003
+  - first:
+      213: 7103721300534093787
+    second: f4_crawler_breathing_004
+  - first:
+      213: 279753580969095346
+    second: f4_crawler_breathing_005
+  - first:
+      213: -2227645754694118493
+    second: f4_crawler_breathing_006
+  - first:
+      213: 8410300957065110434
+    second: f4_crawler_breathing_007
+  - first:
+      213: 4050798283010882671
+    second: f4_crawler_breathing_008
+  - first:
+      213: 441410590813936050
+    second: f4_crawler_breathing_009
+  - first:
+      213: -2028851913218971431
+    second: f4_crawler_breathing_010
+  - first:
+      213: -1007187004171135135
+    second: f4_crawler_breathing_011
+  - first:
+      213: -3897030855155242340
+    second: f4_crawler_breathing_012
+  - first:
+      213: -2939903873892691323
+    second: f4_crawler_breathing_013
+  - first:
+      213: 8791372505684456334
+    second: f4_crawler_damage_000
+  - first:
+      213: 5167396369457253919
+    second: f4_crawler_damage_001
+  - first:
+      213: -7257125553734397597
+    second: f4_crawler_damage_002
+  - first:
+      213: -8713779395367026291
+    second: f4_crawler_death_000
+  - first:
+      213: 9171273421378540397
+    second: f4_crawler_death_001
+  - first:
+      213: -1200215062191361735
+    second: f4_crawler_death_002
+  - first:
+      213: 5526716347176142343
+    second: f4_crawler_death_003
+  - first:
+      213: 4061859591292103341
+    second: f4_crawler_death_004
+  - first:
+      213: 8183450345436710147
+    second: f4_crawler_death_005
+  - first:
+      213: -3529087182759954366
+    second: f4_crawler_death_006
+  - first:
+      213: 7360063677388546579
+    second: f4_crawler_death_007
+  - first:
+      213: -6415314165313955001
+    second: f4_crawler_idle_000
+  - first:
+      213: 494229951175832854
+    second: f4_crawler_idle_001
+  - first:
+      213: 1404580818177015072
+    second: f4_crawler_idle_002
+  - first:
+      213: -7212184195393136255
+    second: f4_crawler_idle_003
+  - first:
+      213: 4807696038073295629
+    second: f4_crawler_idle_004
+  - first:
+      213: 8573373955074582794
+    second: f4_crawler_idle_005
+  - first:
+      213: -2391991689809150236
+    second: f4_crawler_idle_006
+  - first:
+      213: -9191466738152330560
+    second: f4_crawler_idle_007
+  - first:
+      213: 7462948226564264655
+    second: f4_crawler_idle_008
+  - first:
+      213: 7181099876929646695
+    second: f4_crawler_idle_009
+  - first:
+      213: 4025098130108484445
+    second: f4_crawler_idle_010
+  - first:
+      213: -7445473383468705565
+    second: f4_crawler_idle_011
+  - first:
+      213: -1923658808171553908
+    second: f4_crawler_run_000
+  - first:
+      213: 2056440811316535569
+    second: f4_crawler_run_001
+  - first:
+      213: -1526379947928553186
+    second: f4_crawler_run_002
+  - first:
+      213: 4901884010496963611
+    second: f4_crawler_run_003
+  - first:
+      213: 5301141720524147388
+    second: f4_crawler_run_004
+  - first:
+      213: -2792482996686393152
+    second: f4_crawler_run_005
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f4_crawler_attack_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff59b937f854751a0800000000000000
+      internalID: -6820906628207110657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_001
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d392efad5f60cc0800000000000000
+      internalID: -3745035719196197512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_002
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b90e372719cc1f40800000000000000
+      internalID: 5700652329624013238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_003
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c326c8b40112330800000000000000
+      internalID: 3684243886829616206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_004
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd6055d9ee3a5110800000000000000
+      internalID: 1250381020575854016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_005
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352ac8338810770c0800000000000000
+      internalID: -4578188811706785197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_006
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2358d995042a5bd60800000000000000
+      internalID: 7905403118183875890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_007
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111bbe4e80be82b60800000000000000
+      internalID: 7721679984559632657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_008
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cc9f6cd8b7aadb0800000000000000
+      internalID: -4779872205641495530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_attack_009
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22544f047c7de36b0800000000000000
+      internalID: -5314573259462392542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc006620f6d67d6f0800000000000000
+      internalID: -659938496837451572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cb201aa5104ce30800000000000000
+      internalID: 4522741414546816028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016aa19ea132b2110800000000000000
+      internalID: 1237121121130292752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0c5cd73e9c541d0800000000000000
+      internalID: -3367063167484706635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7e5bdb2ec759260800000000000000
+      internalID: 7103721300534093787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b07e425662e1e300800000000000000
+      internalID: 279753580969095346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3dc0a1dffc511e0800000000000000
+      internalID: -2227645754694118493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a36ef7292467b470800000000000000
+      internalID: 8410300957065110434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c30ab8393573830800000000000000
+      internalID: 4050798283010882671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b95f89f794302600800000000000000
+      internalID: 441410590813936050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d826ba2fe118d3e0800000000000000
+      internalID: -2028851913218971431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1675df981c0c502f0800000000000000
+      internalID: -1007187004171135135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a2cb7a517fae9c0800000000000000
+      internalID: -3897030855155242340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d4d2c00d5337d0800000000000000
+      internalID: -2939903873892691323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_damage_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83357917ba310a70800000000000000
+      internalID: 8791372505684456334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_damage_001
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e8427be9746b740800000000000000
+      internalID: 5167396369457253919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_damage_002
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361504f32c2894b90800000000000000
+      internalID: -7257125553734397597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81c708becf621780800000000000000
+      internalID: -8713779395367026291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_001
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63df33d598e64f70800000000000000
+      internalID: 9171273421378540397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_002
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931b20c82caf75fe0800000000000000
+      internalID: -1200215062191361735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_003
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70647c76c37d2bc40800000000000000
+      internalID: 5526716347176142343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_004
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaaa7217cf9e5830800000000000000
+      internalID: 4061859591292103341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_005
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3058dcc3bb4719170800000000000000
+      internalID: 8183450345436710147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_006
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248753ab7e9260fc0800000000000000
+      internalID: -3529087182759954366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_death_007
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312eff65be2342660800000000000000
+      internalID: 7360063677388546579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_000
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b1ee5a1c938f6a0800000000000000
+      internalID: -6415314165313955001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_001
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615b135a58bdbd600800000000000000
+      internalID: 494229951175832854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_002
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02db4c5ffc21e7310800000000000000
+      internalID: 1404580818177015072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_003
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189d7e2afac29eb90800000000000000
+      internalID: -7212184195393136255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_004
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d036969031e58b240800000000000000
+      internalID: 4807696038073295629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_005
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a096ece303ebaf670800000000000000
+      internalID: 8573373955074582794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee3d3f3b30fdced0800000000000000
+      internalID: -2391991689809150236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caac9b33b9517080800000000000000
+      internalID: -9191466738152330560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc29e752fd7b19760800000000000000
+      internalID: 7462948226564264655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7603efc7a4468a360800000000000000
+      internalID: 7181099876929646695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b84376c650cd730800000000000000
+      internalID: 4025098130108484445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_idle_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8d8b1d76d5ca890800000000000000
+      internalID: -7445473383468705565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b12e5818acd45e0800000000000000
+      internalID: -1923658808171553908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111632cb502f98c10800000000000000
+      internalID: 2056440811316535569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e197073468531dae0800000000000000
+      internalID: -1526379947928553186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b6d7498df60440800000000000000
+      internalID: 4901884010496963611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba48d3ee40719940800000000000000
+      internalID: 5301141720524147388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f4_crawler_run_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0703d728b1f39d0800000000000000
+      internalID: -2792482996686393152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f4_crawler_0: -807516212130570507
+      f4_crawler_1: -5629087146171751660
+      f4_crawler_10: 5828296719274940848
+      f4_crawler_11: 8711914565855916257
+      f4_crawler_12: 2979424750630610680
+      f4_crawler_13: -7581696697768941884
+      f4_crawler_14: -2619430080368190861
+      f4_crawler_15: -3252894726999538829
+      f4_crawler_16: -2309291145280919331
+      f4_crawler_17: -139559931664322168
+      f4_crawler_18: 5370727644784105577
+      f4_crawler_19: -5338799337072223378
+      f4_crawler_2: 1234061735831589801
+      f4_crawler_20: 2261220972230417580
+      f4_crawler_21: -8987544896852816725
+      f4_crawler_22: -5387858084813774881
+      f4_crawler_23: 362073566546954022
+      f4_crawler_24: 6390773991371525290
+      f4_crawler_25: -7149701251879531994
+      f4_crawler_26: 5193951559784849595
+      f4_crawler_27: -8529149824737935326
+      f4_crawler_28: 8453782915695627170
+      f4_crawler_29: -5810293132192068296
+      f4_crawler_3: -8477958397067894333
+      f4_crawler_30: -8724137834530397219
+      f4_crawler_31: -6479435040534026380
+      f4_crawler_32: -7304797120810660356
+      f4_crawler_33: 8420259187104942831
+      f4_crawler_34: -4245724998002613129
+      f4_crawler_35: -5794467676328953256
+      f4_crawler_36: 7188278449611477853
+      f4_crawler_37: -2516189885823308275
+      f4_crawler_38: -8714651152928673548
+      f4_crawler_39: 1751087738477955516
+      f4_crawler_4: -8796854873815474445
+      f4_crawler_40: 5566550036080929921
+      f4_crawler_41: 7638229112558119729
+      f4_crawler_42: 49487053029704196
+      f4_crawler_43: -5031755145022724978
+      f4_crawler_44: 8285063292586793958
+      f4_crawler_45: 8932697145153746850
+      f4_crawler_46: -7275859072341715931
+      f4_crawler_47: -8134052198964509928
+      f4_crawler_48: 9204670676648160658
+      f4_crawler_49: -1416828637824623733
+      f4_crawler_5: -4463448827932532475
+      f4_crawler_50: 1630183907154754377
+      f4_crawler_51: 8851282543818804163
+      f4_crawler_52: -4759885736300751445
+      f4_crawler_6: -743050277622785732
+      f4_crawler_7: -8734253217022495294
+      f4_crawler_8: 5853483907501951842
+      f4_crawler_9: 5105653993030041528
+      f4_crawler_attack_000: -6820906628207110657
+      f4_crawler_attack_001: -3745035719196197512
+      f4_crawler_attack_002: 5700652329624013238
+      f4_crawler_attack_003: 3684243886829616206
+      f4_crawler_attack_004: 1250381020575854016
+      f4_crawler_attack_005: -4578188811706785197
+      f4_crawler_attack_006: 7905403118183875890
+      f4_crawler_attack_007: 7721679984559632657
+      f4_crawler_attack_008: -4779872205641495530
+      f4_crawler_attack_009: -5314573259462392542
+      f4_crawler_breathing_000: -659938496837451572
+      f4_crawler_breathing_001: 4522741414546816028
+      f4_crawler_breathing_002: 1237121121130292752
+      f4_crawler_breathing_003: -3367063167484706635
+      f4_crawler_breathing_004: 7103721300534093787
+      f4_crawler_breathing_005: 279753580969095346
+      f4_crawler_breathing_006: -2227645754694118493
+      f4_crawler_breathing_007: 8410300957065110434
+      f4_crawler_breathing_008: 4050798283010882671
+      f4_crawler_breathing_009: 441410590813936050
+      f4_crawler_breathing_010: -2028851913218971431
+      f4_crawler_breathing_011: -1007187004171135135
+      f4_crawler_breathing_012: -3897030855155242340
+      f4_crawler_breathing_013: -2939903873892691323
+      f4_crawler_damage_000: 8791372505684456334
+      f4_crawler_damage_001: 5167396369457253919
+      f4_crawler_damage_002: -7257125553734397597
+      f4_crawler_death_000: -8713779395367026291
+      f4_crawler_death_001: 9171273421378540397
+      f4_crawler_death_002: -1200215062191361735
+      f4_crawler_death_003: 5526716347176142343
+      f4_crawler_death_004: 4061859591292103341
+      f4_crawler_death_005: 8183450345436710147
+      f4_crawler_death_006: -3529087182759954366
+      f4_crawler_death_007: 7360063677388546579
+      f4_crawler_idle_000: -6415314165313955001
+      f4_crawler_idle_001: 494229951175832854
+      f4_crawler_idle_002: 1404580818177015072
+      f4_crawler_idle_003: -7212184195393136255
+      f4_crawler_idle_004: 4807696038073295629
+      f4_crawler_idle_005: 8573373955074582794
+      f4_crawler_idle_006: -2391991689809150236
+      f4_crawler_idle_007: -9191466738152330560
+      f4_crawler_idle_008: 7462948226564264655
+      f4_crawler_idle_009: 7181099876929646695
+      f4_crawler_idle_010: 4025098130108484445
+      f4_crawler_idle_011: -7445473383468705565
+      f4_crawler_run_000: -1923658808171553908
+      f4_crawler_run_001: 2056440811316535569
+      f4_crawler_run_002: -1526379947928553186
+      f4_crawler_run_003: 4901884010496963611
+      f4_crawler_run_004: 5301141720524147388
+      f4_crawler_run_005: -2792482996686393152
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

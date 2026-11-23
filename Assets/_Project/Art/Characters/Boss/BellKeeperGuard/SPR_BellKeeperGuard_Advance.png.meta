@@ -1,0 +1,633 @@
+fileFormatVersion: 2
+guid: acf7e075c54478a4987ef0f7aeee24ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 414088518173029399
+    second: SPR_BellKeeperGuard_Advance_0
+  - first:
+      213: -1342589921394833079
+    second: SPR_BellKeeperGuard_Advance_1
+  - first:
+      213: 1077472391680631104
+    second: SPR_BellKeeperGuard_Advance_2
+  - first:
+      213: 3226138748509440977
+    second: SPR_BellKeeperGuard_Advance_3
+  - first:
+      213: 1338188893606613586
+    second: SPR_BellKeeperGuard_Advance_4
+  - first:
+      213: 7288908946140050048
+    second: SPR_BellKeeperGuard_Advance_5
+  - first:
+      213: -6951802730925206605
+    second: SPR_BellKeeperGuard_Advance_6
+  - first:
+      213: 3474062160483126812
+    second: SPR_BellKeeperGuard_Advance_7
+  - first:
+      213: -126139021227052971
+    second: SPR_BellKeeperGuard_Advance_8
+  - first:
+      213: 7596457277036341410
+    second: SPR_BellKeeperGuard_Advance_9
+  - first:
+      213: -5758949819221811351
+    second: SPR_BellKeeperGuard_Advance_10
+  - first:
+      213: 5768052182294593305
+    second: SPR_BellKeeperGuard_Advance_11
+  - first:
+      213: 4363292216534641394
+    second: BellKeeperAdvance_01
+  - first:
+      213: -3917134026338675085
+    second: BellKeeperAdvance_02
+  - first:
+      213: -8231385242216508886
+    second: BellKeeperAdvance_03
+  - first:
+      213: 8306936169871788995
+    second: BellKeeperAdvance_04
+  - first:
+      213: -5037363057723621735
+    second: BellKeeperAdvance_05
+  - first:
+      213: 4807654240007628319
+    second: BellKeeperAdvance_06
+  - first:
+      213: 6520062136179897664
+    second: BellKeeperAdvance_07
+  - first:
+      213: 4796510611961664813
+    second: BellKeeperAdvance_08
+  - first:
+      213: -5110246984227128761
+    second: BellKeeperAdvance_09
+  - first:
+      213: 4155712279069179466
+    second: BellKeeperAdvance_10
+  - first:
+      213: -5334458669647495056
+    second: BellKeeperAdvance_11
+  - first:
+      213: -3443866006393180297
+    second: BellKeeperAdvance_12
+  - first:
+      213: -7421828828907341404
+    second: BellKeeperAdvance_13
+  - first:
+      213: 7094242396514430075
+    second: BellKeeperAdvance_14
+  - first:
+      213: 2717508086661441706
+    second: BellKeeperAdvance_15
+  - first:
+      213: -3730682281866038785
+    second: BellKeeperAdvance_16
+  - first:
+      213: -2357949602416871194
+    second: BellKeeperAdvance_17
+  - first:
+      213: 9041983335373107566
+    second: BellKeeperAdvance_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BellKeeperAdvance_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa26c937278d8c30800000000000000
+      internalID: 4363292216534641394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_02
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376dc7e5b5b83a9c0800000000000000
+      internalID: -3917134026338675085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_03
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22da44ebbe34cd80800000000000000
+      internalID: -8231385242216508886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_04
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb4d093f6a284370800000000000000
+      internalID: 8306936169871788995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_05
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e35b3fcf0b71ab0800000000000000
+      internalID: -5037363057723621735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_06
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f162e8a2f0838b240800000000000000
+      internalID: 4807654240007628319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_07
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0453a74d7f9eb7a50800000000000000
+      internalID: 6520062136179897664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_08
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25dd531df0a09240800000000000000
+      internalID: 4796510611961664813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_09
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a71ae6171c419b0800000000000000
+      internalID: -5110246984227128761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_10
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eb5a6cc4e0ca930800000000000000
+      internalID: 4155712279069179466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07088a66a1238f5b0800000000000000
+      internalID: -5334458669647495056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_12
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f24e21d1ee430d0800000000000000
+      internalID: -3443866006393180297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9793da00e500990800000000000000
+      internalID: -7421828828907341404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_14
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c22ca6fdfc37260800000000000000
+      internalID: 7094242396514430075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_15
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8e4b3f43786b520800000000000000
+      internalID: 2717508086661441706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_16
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1f78b0b34f93cc0800000000000000
+      internalID: -3730682281866038785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_17
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e83bad5451e64fd0800000000000000
+      internalID: -2357949602416871194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BellKeeperAdvance_18
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 0
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e617ae1efe39b7d70800000000000000
+      internalID: 9041983335373107566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BellKeeperAdvance_01: 4363292216534641394
+      BellKeeperAdvance_02: -3917134026338675085
+      BellKeeperAdvance_03: -8231385242216508886
+      BellKeeperAdvance_04: 8306936169871788995
+      BellKeeperAdvance_05: -5037363057723621735
+      BellKeeperAdvance_06: 4807654240007628319
+      BellKeeperAdvance_07: 6520062136179897664
+      BellKeeperAdvance_08: 4796510611961664813
+      BellKeeperAdvance_09: -5110246984227128761
+      BellKeeperAdvance_10: 4155712279069179466
+      BellKeeperAdvance_11: -5334458669647495056
+      BellKeeperAdvance_12: -3443866006393180297
+      BellKeeperAdvance_13: -7421828828907341404
+      BellKeeperAdvance_14: 7094242396514430075
+      BellKeeperAdvance_15: 2717508086661441706
+      BellKeeperAdvance_16: -3730682281866038785
+      BellKeeperAdvance_17: -2357949602416871194
+      BellKeeperAdvance_18: 9041983335373107566
+      SPR_BellKeeperGuard_Advance_0: 414088518173029399
+      SPR_BellKeeperGuard_Advance_1: -1342589921394833079
+      SPR_BellKeeperGuard_Advance_10: -5758949819221811351
+      SPR_BellKeeperGuard_Advance_11: 5768052182294593305
+      SPR_BellKeeperGuard_Advance_2: 1077472391680631104
+      SPR_BellKeeperGuard_Advance_3: 3226138748509440977
+      SPR_BellKeeperGuard_Advance_4: 1338188893606613586
+      SPR_BellKeeperGuard_Advance_5: 7288908946140050048
+      SPR_BellKeeperGuard_Advance_6: -6951802730925206605
+      SPR_BellKeeperGuard_Advance_7: 3474062160483126812
+      SPR_BellKeeperGuard_Advance_8: -126139021227052971
+      SPR_BellKeeperGuard_Advance_9: 7596457277036341410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

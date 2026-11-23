@@ -1,0 +1,2243 @@
+fileFormatVersion: 2
+guid: a81449f0d0537aa4fb241124a2a29dab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9215924944430380508
+    second: neutral_owlshadescholar_0
+  - first:
+      213: -5583778553284716647
+    second: neutral_owlshadescholar_1
+  - first:
+      213: 5381473264070123887
+    second: neutral_owlshadescholar_2
+  - first:
+      213: -5109696270712825060
+    second: neutral_owlshadescholar_3
+  - first:
+      213: -8419383071569595561
+    second: neutral_owlshadescholar_4
+  - first:
+      213: 2686334067791540735
+    second: neutral_owlshadescholar_5
+  - first:
+      213: -1963434664276729846
+    second: neutral_owlshadescholar_6
+  - first:
+      213: -4330159921180012950
+    second: neutral_owlshadescholar_7
+  - first:
+      213: -5128817398619587554
+    second: neutral_owlshadescholar_8
+  - first:
+      213: 894254282366843936
+    second: neutral_owlshadescholar_9
+  - first:
+      213: -2646291757479118472
+    second: neutral_owlshadescholar_10
+  - first:
+      213: 3287108553752181244
+    second: neutral_owlshadescholar_11
+  - first:
+      213: -410561962365872647
+    second: neutral_owlshadescholar_12
+  - first:
+      213: 4717191738358158666
+    second: neutral_owlshadescholar_13
+  - first:
+      213: -5969280423926389354
+    second: neutral_owlshadescholar_14
+  - first:
+      213: 8768458571929105701
+    second: neutral_owlshadescholar_15
+  - first:
+      213: -336047543970277273
+    second: neutral_owlshadescholar_16
+  - first:
+      213: -692358158894727080
+    second: neutral_owlshadescholar_17
+  - first:
+      213: -7075180807929817299
+    second: neutral_owlshadescholar_18
+  - first:
+      213: 7316922162876625252
+    second: neutral_owlshadescholar_19
+  - first:
+      213: 8064030233758609651
+    second: neutral_owlshadescholar_20
+  - first:
+      213: -7264194515103830942
+    second: neutral_owlshadescholar_21
+  - first:
+      213: -7868328562645562895
+    second: neutral_owlshadescholar_22
+  - first:
+      213: 4864726200198132337
+    second: neutral_owlshadescholar_23
+  - first:
+      213: 7132167980643911680
+    second: neutral_owlshadescholar_24
+  - first:
+      213: -3059391963700197340
+    second: neutral_owlshadescholar_25
+  - first:
+      213: -8607725380824709391
+    second: neutral_owlshadescholar_26
+  - first:
+      213: -7242089398218468788
+    second: neutral_owlshadescholar_27
+  - first:
+      213: 5337593587613042491
+    second: neutral_owlshadescholar_28
+  - first:
+      213: -8668242589279922874
+    second: neutral_owlshadescholar_29
+  - first:
+      213: -2992159180710004166
+    second: neutral_owlshadescholar_30
+  - first:
+      213: 2304284719832849584
+    second: neutral_owlshadescholar_31
+  - first:
+      213: 7352991783799535403
+    second: neutral_owlshadescholar_32
+  - first:
+      213: -6657684457722314289
+    second: neutral_owlshadescholar_33
+  - first:
+      213: -3966652222385252386
+    second: neutral_owlshadescholar_34
+  - first:
+      213: 7629512028525583619
+    second: neutral_owlshadescholar_35
+  - first:
+      213: -4609957659220089735
+    second: neutral_owlshadescholar_36
+  - first:
+      213: -7532614670382344485
+    second: neutral_owlshadescholar_37
+  - first:
+      213: 618064081590673145
+    second: neutral_owlshadescholar_38
+  - first:
+      213: -1198026442283011581
+    second: neutral_owlshadescholar_39
+  - first:
+      213: -7994838710238373984
+    second: neutral_owlshadescholar_40
+  - first:
+      213: 4648205388362206303
+    second: neutral_owlshadescholar_41
+  - first:
+      213: 7604773755516283777
+    second: neutral_owlshadescholar_42
+  - first:
+      213: 120131732057727164
+    second: neutral_owlshadescholar_43
+  - first:
+      213: 1304546100016382377
+    second: neutral_owlshadescholar_44
+  - first:
+      213: -1118502887286771715
+    second: neutral_owlshadescholar_45
+  - first:
+      213: -7657074214397656389
+    second: neutral_owlshadescholar_46
+  - first:
+      213: 8468798476554623172
+    second: neutral_owlshadescholar_47
+  - first:
+      213: 5691913107107757680
+    second: neutral_owlshadescholar_48
+  - first:
+      213: 3463067513155075276
+    second: neutral_owlshadescholar_49
+  - first:
+      213: 6947926539053894552
+    second: neutral_owlshadescholar_50
+  - first:
+      213: -8259278313282889287
+    second: neutral_owlshadescholar_51
+  - first:
+      213: 4209956667781309240
+    second: neutral_owlshadescholar_52
+  - first:
+      213: -5870259564003280820
+    second: neutral_owlshadescholar_53
+  - first:
+      213: -1254452531876288772
+    second: neutral_owlshadescholar_54
+  - first:
+      213: 1899022573676111193
+    second: neutral_owlshadescholar_55
+  - first:
+      213: -9120859738542476801
+    second: neutral_owlshadescholar_56
+  - first:
+      213: -3459777084938755254
+    second: neutral_owlshadescholar_57
+  - first:
+      213: -4519491457704109023
+    second: neutral_owlshadescholar_58
+  - first:
+      213: -6264165250360403827
+    second: neutral_owlshadescholar_59
+  - first:
+      213: 852015809578256472
+    second: neutral_owlshadescholar_60
+  - first:
+      213: 885555053231270261
+    second: neutral_owlshadescholar_61
+  - first:
+      213: -6338148818871879348
+    second: neutral_owlshadescholar_62
+  - first:
+      213: 1871076697196896093
+    second: neutral_owlshadescholar_63
+  - first:
+      213: 2743949681312053210
+    second: neutral_owlshadescholar_64
+  - first:
+      213: 6216063873626573703
+    second: neutral_owlshadescholar_65
+  - first:
+      213: 3264521637143171634
+    second: neutral_owlshadescholar_66
+  - first:
+      213: -8824256147442936715
+    second: neutral_owlshadescholar_67
+  - first:
+      213: -3253002362819669856
+    second: neutral_owlshadescholar_68
+  - first:
+      213: -3396748156888439338
+    second: neutral_owlshadescholar_69
+  - first:
+      213: 1009113031139174913
+    second: neutral_owlshadescholar_70
+  - first:
+      213: 6912320156801413583
+    second: neutral_owlshadescholar_71
+  - first:
+      213: 2318595961007187040
+    second: neutral_owlshadescholar_72
+  - first:
+      213: -2901154576890451906
+    second: neutral_owlshadescholar_73
+  - first:
+      213: -6377839290832545357
+    second: neutral_owlshadescholar_74
+  - first:
+      213: 3134267978199695880
+    second: neutral_owlshadescholar_75
+  - first:
+      213: -5151700204407016644
+    second: neutral_owlshadescholar_76
+  - first:
+      213: -897129919640649133
+    second: neutral_owlshadescholar_77
+  - first:
+      213: -784795222508348907
+    second: neutral_owlshadescholar_78
+  - first:
+      213: 1942115450302543750
+    second: neutral_owlshadescholar_79
+  - first:
+      213: 6021621934412683497
+    second: neutral_owlshadescholar_80
+  - first:
+      213: -7410034006534374482
+    second: neutral_owlshadescholar_81
+  - first:
+      213: 2785865056700033357
+    second: neutral_owlshadescholar_82
+  - first:
+      213: -3387510006447612302
+    second: neutral_owlshadescholar_attack_000
+  - first:
+      213: 1745443546084670712
+    second: neutral_owlshadescholar_attack_001
+  - first:
+      213: -9198306088655414587
+    second: neutral_owlshadescholar_attack_002
+  - first:
+      213: 9197567547424569
+    second: neutral_owlshadescholar_attack_003
+  - first:
+      213: 3638356350216201773
+    second: neutral_owlshadescholar_attack_004
+  - first:
+      213: -4637488460632258115
+    second: neutral_owlshadescholar_attack_005
+  - first:
+      213: -8312225183870135277
+    second: neutral_owlshadescholar_attack_006
+  - first:
+      213: 2301808275389989610
+    second: neutral_owlshadescholar_attack_007
+  - first:
+      213: -839564161639421325
+    second: neutral_owlshadescholar_attack_008
+  - first:
+      213: -3680545626795666181
+    second: neutral_owlshadescholar_attack_009
+  - first:
+      213: 861461758528938885
+    second: neutral_owlshadescholar_attack_010
+  - first:
+      213: -479878435401032324
+    second: neutral_owlshadescholar_attack_011
+  - first:
+      213: 2060449939226522108
+    second: neutral_owlshadescholar_attack_012
+  - first:
+      213: -1313587863399661794
+    second: neutral_owlshadescholar_attack_013
+  - first:
+      213: 5730935802880271484
+    second: neutral_owlshadescholar_breathing_000
+  - first:
+      213: 8104624805024877106
+    second: neutral_owlshadescholar_breathing_001
+  - first:
+      213: 1125727821436580953
+    second: neutral_owlshadescholar_breathing_002
+  - first:
+      213: 1817280424528699429
+    second: neutral_owlshadescholar_breathing_003
+  - first:
+      213: -6517259802599271441
+    second: neutral_owlshadescholar_breathing_004
+  - first:
+      213: -1420937715190799205
+    second: neutral_owlshadescholar_breathing_005
+  - first:
+      213: 3301927144464135493
+    second: neutral_owlshadescholar_breathing_006
+  - first:
+      213: -1454209850237583422
+    second: neutral_owlshadescholar_breathing_007
+  - first:
+      213: -8897401421180462452
+    second: neutral_owlshadescholar_breathing_008
+  - first:
+      213: 70949209092504425
+    second: neutral_owlshadescholar_breathing_009
+  - first:
+      213: -8378214230512173273
+    second: neutral_owlshadescholar_breathing_010
+  - first:
+      213: 6316684276009804257
+    second: neutral_owlshadescholar_breathing_011
+  - first:
+      213: -1496308190170669520
+    second: neutral_owlshadescholar_breathing_012
+  - first:
+      213: -3033214982872442659
+    second: neutral_owlshadescholar_breathing_013
+  - first:
+      213: 392687822453304736
+    second: neutral_owlshadescholar_death_000
+  - first:
+      213: -1038910974695771719
+    second: neutral_owlshadescholar_death_001
+  - first:
+      213: -7154476276477231240
+    second: neutral_owlshadescholar_death_002
+  - first:
+      213: -1557921590512695124
+    second: neutral_owlshadescholar_death_003
+  - first:
+      213: -426416132572995958
+    second: neutral_owlshadescholar_death_004
+  - first:
+      213: 3275532688540628390
+    second: neutral_owlshadescholar_death_005
+  - first:
+      213: 3605974791359330897
+    second: neutral_owlshadescholar_death_006
+  - first:
+      213: -7628651530382330166
+    second: neutral_owlshadescholar_death_007
+  - first:
+      213: 850313940948519116
+    second: neutral_owlshadescholar_death_008
+  - first:
+      213: 163971127264844988
+    second: neutral_owlshadescholar_death_009
+  - first:
+      213: -2732205832817003687
+    second: neutral_owlshadescholar_death_010
+  - first:
+      213: 1935827838547558156
+    second: neutral_owlshadescholar_death_011
+  - first:
+      213: 771621888498104044
+    second: neutral_owlshadescholar_death_012
+  - first:
+      213: -1871606780492700406
+    second: neutral_owlshadescholar_death_013
+  - first:
+      213: -7638692088123937002
+    second: neutral_owlshadescholar_death_014
+  - first:
+      213: 6028348245779683797
+    second: neutral_owlshadescholar_hit_000
+  - first:
+      213: 8390494579119710947
+    second: neutral_owlshadescholar_hit_001
+  - first:
+      213: 6052295931209740613
+    second: neutral_owlshadescholar_hit_002
+  - first:
+      213: 313007912682582169
+    second: neutral_owlshadescholar_idle_000
+  - first:
+      213: 1784412377549651246
+    second: neutral_owlshadescholar_idle_001
+  - first:
+      213: 3830733388831139529
+    second: neutral_owlshadescholar_idle_002
+  - first:
+      213: -6329674963468037325
+    second: neutral_owlshadescholar_idle_003
+  - first:
+      213: -1704351452341633992
+    second: neutral_owlshadescholar_idle_004
+  - first:
+      213: -8653349260711430880
+    second: neutral_owlshadescholar_idle_005
+  - first:
+      213: -2787831698814414272
+    second: neutral_owlshadescholar_idle_006
+  - first:
+      213: -834156590652128721
+    second: neutral_owlshadescholar_idle_007
+  - first:
+      213: 6408298293117866470
+    second: neutral_owlshadescholar_idle_008
+  - first:
+      213: -7401398501626226394
+    second: neutral_owlshadescholar_idle_009
+  - first:
+      213: 3496833975467575229
+    second: neutral_owlshadescholar_idle_010
+  - first:
+      213: 6257503093027779933
+    second: neutral_owlshadescholar_idle_011
+  - first:
+      213: 4920667605056608173
+    second: neutral_owlshadescholar_idle_012
+  - first:
+      213: 7171694367907389351
+    second: neutral_owlshadescholar_idle_013
+  - first:
+      213: -8815076159354659146
+    second: neutral_owlshadescholar_idle_014
+  - first:
+      213: 2580972510240396910
+    second: neutral_owlshadescholar_run_000
+  - first:
+      213: -1297016002530724636
+    second: neutral_owlshadescholar_run_001
+  - first:
+      213: -3720090964965757550
+    second: neutral_owlshadescholar_run_002
+  - first:
+      213: 6940842067395341211
+    second: neutral_owlshadescholar_run_003
+  - first:
+      213: 4668692073053162855
+    second: neutral_owlshadescholar_run_004
+  - first:
+      213: 7564697608160154352
+    second: neutral_owlshadescholar_run_005
+  - first:
+      213: -8024322113902746746
+    second: neutral_owlshadescholar_run_006
+  - first:
+      213: -8189656314679878161
+    second: neutral_owlshadescholar_run_007
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_000
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27edb90d8952df0d0800000000000000
+      internalID: -3387510006447612302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_001
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcffdb48af093810800000000000000
+      internalID: 1745443546084670712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_002
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca916ad85d095080800000000000000
+      internalID: -9198306088655414587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_003
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f3672932da02000800000000000000
+      internalID: 9197567547424569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_004
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d266cecd2d90e7230800000000000000
+      internalID: 3638356350216201773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_005
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db98a06c0d454afb0800000000000000
+      internalID: -4637488460632258115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_006
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3145d5e3c3b05ac80800000000000000
+      internalID: -8312225183870135277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_007
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2cca35e6aa1ff10800000000000000
+      internalID: 2301808275389989610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_008
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a655bd7d44954f0800000000000000
+      internalID: -839564161639421325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_009
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf41a37b0431cecc0800000000000000
+      internalID: -3680545626795666181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_010
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58363b8b7e684fb00800000000000000
+      internalID: 861461758528938885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_011
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d1d820b112759f0800000000000000
+      internalID: -479878435401032324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_012
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf172119d40389c10800000000000000
+      internalID: 2060449939226522108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_attack_013
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f7cc44cc235cde0800000000000000
+      internalID: -1313587863399661794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c742f39bfbf588f40800000000000000
+      internalID: 5730935802880271484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ac35de159697070800000000000000
+      internalID: 8104624805024877106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954708e3d736f9f00800000000000000
+      internalID: 1125727821436580953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520ed41fae6483910800000000000000
+      internalID: 1817280424528699429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3532d4dba0e85a0800000000000000
+      internalID: -6517259802599271441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94e81e2da0d74ce0800000000000000
+      internalID: -1420937715190799205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54531085e3dc2dd20800000000000000
+      internalID: 3301927144464135493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cff6bf88db91dbe0800000000000000
+      internalID: -1454209850237583422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a9b724c84168480800000000000000
+      internalID: -8897401421180462452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bbd050eef0cf000800000000000000
+      internalID: 70949209092504425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ff23a0c8a9abb80800000000000000
+      internalID: -8378214230512173273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e12cddb1ee59a750800000000000000
+      internalID: 6316684276009804257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e9e5af0ab0c3be0800000000000000
+      internalID: -1496308190170669520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8de723b0bd7e5d0800000000000000
+      internalID: -3033214982872442659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_000
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad63f47e7b137500800000000000000
+      internalID: 392687822453304736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_001
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1f00019fb0591f0800000000000000
+      internalID: -1038910974695771719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_002
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f7d9a8bb136bc90800000000000000
+      internalID: -7154476276477231240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_003
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca844915196216ae0800000000000000
+      internalID: -1557921590512695124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_004
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e9d7369c0151af0800000000000000
+      internalID: -426416132572995958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_005
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5f4ae20a7057d20800000000000000
+      internalID: 3275532688540628390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_006
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a7cfba7fefa0230800000000000000
+      internalID: 3605974791359330897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_007
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac63258f9d5912690800000000000000
+      internalID: -7628651530382330166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_008
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc88ccd260ceccb00800000000000000
+      internalID: 850313940948519116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_009
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc9a0a1fda864200800000000000000
+      internalID: 163971127264844988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_010
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95331b95541451ad0800000000000000
+      internalID: -2732205832817003687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_011
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f70f6a9217dda10800000000000000
+      internalID: 1935827838547558156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_012
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce678d4f40a55ba00800000000000000
+      internalID: 771621888498104044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_013
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a052581ac87b606e0800000000000000
+      internalID: -1871606780492700406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_death_014
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f29c2740aedf590800000000000000
+      internalID: -7638692088123937002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_hit_000
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d91c0c3acef8a350800000000000000
+      internalID: 6028348245779683797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_hit_001
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2654e6d56017470800000000000000
+      internalID: 8390494579119710947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_hit_002
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5417c4f35131ef350800000000000000
+      internalID: 6052295931209740613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_000
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990f457c907085400800000000000000
+      internalID: 313007912682582169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_001
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d38a86a9183c810800000000000000
+      internalID: 1784412377549651246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_002
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6228698bf792530800000000000000
+      internalID: 3830733388831139529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_003
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333ddc2282a7828a0800000000000000
+      internalID: -6329674963468037325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_004
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c71c6526de858e0800000000000000
+      internalID: -1704351452341633992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_005
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025f7edd1b029e780800000000000000
+      internalID: -8653349260711430880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_006
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042d79a27d1af49d0800000000000000
+      internalID: -2787831698814414272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f220127100b7c64f0800000000000000
+      internalID: -834156590652128721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e158005859dee850800000000000000
+      internalID: 6408298293117866470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629d57de643f84990800000000000000
+      internalID: -7401398501626226394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7034249ff378030800000000000000
+      internalID: 3496833975467575229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5534d0d8ed17d650800000000000000
+      internalID: 6257503093027779933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7db21bd19b94440800000000000000
+      internalID: 4920667605056608173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af1ac4c70af68360800000000000000
+      internalID: 7171694367907389351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_idle_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be96a5ffee8aa580800000000000000
+      internalID: -8815076159354659146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_000
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 17
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e665defc2d471d320800000000000000
+      internalID: 2580972510240396910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_001
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 143
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b82d41d2100ee0800000000000000
+      internalID: -1297016002530724636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_002
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 269
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d631d2af49f5cc0800000000000000
+      internalID: -3720090964965757550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_003
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 395
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bef2d0613d25060800000000000000
+      internalID: 6940842067395341211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_004
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 521
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d040464b68ac040800000000000000
+      internalID: 4668692073053162855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_005
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 647
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f212a725643bf860800000000000000
+      internalID: 7564697608160154352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_006
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 773
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683e3855d81e3a090800000000000000
+      internalID: -8024322113902746746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_owlshadescholar_run_007
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 899
+        width: 125
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed98f2f8fe785e80800000000000000
+      internalID: -8189656314679878161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neutral_owlshadescholar_0: 9215924944430380508
+      neutral_owlshadescholar_1: -5583778553284716647
+      neutral_owlshadescholar_10: -2646291757479118472
+      neutral_owlshadescholar_11: 3287108553752181244
+      neutral_owlshadescholar_12: -410561962365872647
+      neutral_owlshadescholar_13: 4717191738358158666
+      neutral_owlshadescholar_14: -5969280423926389354
+      neutral_owlshadescholar_15: 8768458571929105701
+      neutral_owlshadescholar_16: -336047543970277273
+      neutral_owlshadescholar_17: -692358158894727080
+      neutral_owlshadescholar_18: -7075180807929817299
+      neutral_owlshadescholar_19: 7316922162876625252
+      neutral_owlshadescholar_2: 5381473264070123887
+      neutral_owlshadescholar_20: 8064030233758609651
+      neutral_owlshadescholar_21: -7264194515103830942
+      neutral_owlshadescholar_22: -7868328562645562895
+      neutral_owlshadescholar_23: 4864726200198132337
+      neutral_owlshadescholar_24: 7132167980643911680
+      neutral_owlshadescholar_25: -3059391963700197340
+      neutral_owlshadescholar_26: -8607725380824709391
+      neutral_owlshadescholar_27: -7242089398218468788
+      neutral_owlshadescholar_28: 5337593587613042491
+      neutral_owlshadescholar_29: -8668242589279922874
+      neutral_owlshadescholar_3: -5109696270712825060
+      neutral_owlshadescholar_30: -2992159180710004166
+      neutral_owlshadescholar_31: 2304284719832849584
+      neutral_owlshadescholar_32: 7352991783799535403
+      neutral_owlshadescholar_33: -6657684457722314289
+      neutral_owlshadescholar_34: -3966652222385252386
+      neutral_owlshadescholar_35: 7629512028525583619
+      neutral_owlshadescholar_36: -4609957659220089735
+      neutral_owlshadescholar_37: -7532614670382344485
+      neutral_owlshadescholar_38: 618064081590673145
+      neutral_owlshadescholar_39: -1198026442283011581
+      neutral_owlshadescholar_4: -8419383071569595561
+      neutral_owlshadescholar_40: -7994838710238373984
+      neutral_owlshadescholar_41: 4648205388362206303
+      neutral_owlshadescholar_42: 7604773755516283777
+      neutral_owlshadescholar_43: 120131732057727164
+      neutral_owlshadescholar_44: 1304546100016382377
+      neutral_owlshadescholar_45: -1118502887286771715
+      neutral_owlshadescholar_46: -7657074214397656389
+      neutral_owlshadescholar_47: 8468798476554623172
+      neutral_owlshadescholar_48: 5691913107107757680
+      neutral_owlshadescholar_49: 3463067513155075276
+      neutral_owlshadescholar_5: 2686334067791540735
+      neutral_owlshadescholar_50: 6947926539053894552
+      neutral_owlshadescholar_51: -8259278313282889287
+      neutral_owlshadescholar_52: 4209956667781309240
+      neutral_owlshadescholar_53: -5870259564003280820
+      neutral_owlshadescholar_54: -1254452531876288772
+      neutral_owlshadescholar_55: 1899022573676111193
+      neutral_owlshadescholar_56: -9120859738542476801
+      neutral_owlshadescholar_57: -3459777084938755254
+      neutral_owlshadescholar_58: -4519491457704109023
+      neutral_owlshadescholar_59: -6264165250360403827
+      neutral_owlshadescholar_6: -1963434664276729846
+      neutral_owlshadescholar_60: 852015809578256472
+      neutral_owlshadescholar_61: 885555053231270261
+      neutral_owlshadescholar_62: -6338148818871879348
+      neutral_owlshadescholar_63: 1871076697196896093
+      neutral_owlshadescholar_64: 2743949681312053210
+      neutral_owlshadescholar_65: 6216063873626573703
+      neutral_owlshadescholar_66: 3264521637143171634
+      neutral_owlshadescholar_67: -8824256147442936715
+      neutral_owlshadescholar_68: -3253002362819669856
+      neutral_owlshadescholar_69: -3396748156888439338
+      neutral_owlshadescholar_7: -4330159921180012950
+      neutral_owlshadescholar_70: 1009113031139174913
+      neutral_owlshadescholar_71: 6912320156801413583
+      neutral_owlshadescholar_72: 2318595961007187040
+      neutral_owlshadescholar_73: -2901154576890451906
+      neutral_owlshadescholar_74: -6377839290832545357
+      neutral_owlshadescholar_75: 3134267978199695880
+      neutral_owlshadescholar_76: -5151700204407016644
+      neutral_owlshadescholar_77: -897129919640649133
+      neutral_owlshadescholar_78: -784795222508348907
+      neutral_owlshadescholar_79: 1942115450302543750
+      neutral_owlshadescholar_8: -5128817398619587554
+      neutral_owlshadescholar_80: 6021621934412683497
+      neutral_owlshadescholar_81: -7410034006534374482
+      neutral_owlshadescholar_82: 2785865056700033357
+      neutral_owlshadescholar_9: 894254282366843936
+      neutral_owlshadescholar_attack_000: -3387510006447612302
+      neutral_owlshadescholar_attack_001: 1745443546084670712
+      neutral_owlshadescholar_attack_002: -9198306088655414587
+      neutral_owlshadescholar_attack_003: 9197567547424569
+      neutral_owlshadescholar_attack_004: 3638356350216201773
+      neutral_owlshadescholar_attack_005: -4637488460632258115
+      neutral_owlshadescholar_attack_006: -8312225183870135277
+      neutral_owlshadescholar_attack_007: 2301808275389989610
+      neutral_owlshadescholar_attack_008: -839564161639421325
+      neutral_owlshadescholar_attack_009: -3680545626795666181
+      neutral_owlshadescholar_attack_010: 861461758528938885
+      neutral_owlshadescholar_attack_011: -479878435401032324
+      neutral_owlshadescholar_attack_012: 2060449939226522108
+      neutral_owlshadescholar_attack_013: -1313587863399661794
+      neutral_owlshadescholar_breathing_000: 5730935802880271484
+      neutral_owlshadescholar_breathing_001: 8104624805024877106
+      neutral_owlshadescholar_breathing_002: 1125727821436580953
+      neutral_owlshadescholar_breathing_003: 1817280424528699429
+      neutral_owlshadescholar_breathing_004: -6517259802599271441
+      neutral_owlshadescholar_breathing_005: -1420937715190799205
+      neutral_owlshadescholar_breathing_006: 3301927144464135493
+      neutral_owlshadescholar_breathing_007: -1454209850237583422
+      neutral_owlshadescholar_breathing_008: -8897401421180462452
+      neutral_owlshadescholar_breathing_009: 70949209092504425
+      neutral_owlshadescholar_breathing_010: -8378214230512173273
+      neutral_owlshadescholar_breathing_011: 6316684276009804257
+      neutral_owlshadescholar_breathing_012: -1496308190170669520
+      neutral_owlshadescholar_breathing_013: -3033214982872442659
+      neutral_owlshadescholar_death_000: 392687822453304736
+      neutral_owlshadescholar_death_001: -1038910974695771719
+      neutral_owlshadescholar_death_002: -7154476276477231240
+      neutral_owlshadescholar_death_003: -1557921590512695124
+      neutral_owlshadescholar_death_004: -426416132572995958
+      neutral_owlshadescholar_death_005: 3275532688540628390
+      neutral_owlshadescholar_death_006: 3605974791359330897
+      neutral_owlshadescholar_death_007: -7628651530382330166
+      neutral_owlshadescholar_death_008: 850313940948519116
+      neutral_owlshadescholar_death_009: 163971127264844988
+      neutral_owlshadescholar_death_010: -2732205832817003687
+      neutral_owlshadescholar_death_011: 1935827838547558156
+      neutral_owlshadescholar_death_012: 771621888498104044
+      neutral_owlshadescholar_death_013: -1871606780492700406
+      neutral_owlshadescholar_death_014: -7638692088123937002
+      neutral_owlshadescholar_hit_000: 6028348245779683797
+      neutral_owlshadescholar_hit_001: 8390494579119710947
+      neutral_owlshadescholar_hit_002: 6052295931209740613
+      neutral_owlshadescholar_idle_000: 313007912682582169
+      neutral_owlshadescholar_idle_001: 1784412377549651246
+      neutral_owlshadescholar_idle_002: 3830733388831139529
+      neutral_owlshadescholar_idle_003: -6329674963468037325
+      neutral_owlshadescholar_idle_004: -1704351452341633992
+      neutral_owlshadescholar_idle_005: -8653349260711430880
+      neutral_owlshadescholar_idle_006: -2787831698814414272
+      neutral_owlshadescholar_idle_007: -834156590652128721
+      neutral_owlshadescholar_idle_008: 6408298293117866470
+      neutral_owlshadescholar_idle_009: -7401398501626226394
+      neutral_owlshadescholar_idle_010: 3496833975467575229
+      neutral_owlshadescholar_idle_011: 6257503093027779933
+      neutral_owlshadescholar_idle_012: 4920667605056608173
+      neutral_owlshadescholar_idle_013: 7171694367907389351
+      neutral_owlshadescholar_idle_014: -8815076159354659146
+      neutral_owlshadescholar_run_000: 2580972510240396910
+      neutral_owlshadescholar_run_001: -1297016002530724636
+      neutral_owlshadescholar_run_002: -3720090964965757550
+      neutral_owlshadescholar_run_003: 6940842067395341211
+      neutral_owlshadescholar_run_004: 4668692073053162855
+      neutral_owlshadescholar_run_005: 7564697608160154352
+      neutral_owlshadescholar_run_006: -8024322113902746746
+      neutral_owlshadescholar_run_007: -8189656314679878161
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

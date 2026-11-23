@@ -1,0 +1,7 @@
+{
+  "name": "EchoBound.ArtQA.Editor",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

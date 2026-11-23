@@ -10,6 +10,8 @@ public sealed class SilentHuskCrawlerPatrol : MonoBehaviour
     [SerializeField, Min(0.1f)] private float patrolSpeed = 1.6f;
     [SerializeField, Min(0.5f)] private float patrolHalfRange = 2.6f;
     [SerializeField] private bool startFacingRight = true;
+    [SerializeField, Tooltip("True only when the unflipped source sheet faces right.")]
+    private bool sourceFacesRight;
     [SerializeField, Min(0f)] private float turnDelay = 0.18f;
 
     [Header("Ground Detection")]
@@ -201,7 +203,7 @@ public sealed class SilentHuskCrawlerPatrol : MonoBehaviour
     private void ApplyFacing()
     {
         if (spriteRenderer != null)
-            spriteRenderer.flipX = !facingRight;
+            spriteRenderer.flipX = SpriteFacingPolicy.ShouldFlip(facingRight, sourceFacesRight);
     }
 
     private void OnDisable()

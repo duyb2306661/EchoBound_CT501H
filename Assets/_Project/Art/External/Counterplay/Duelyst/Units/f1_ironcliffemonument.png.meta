@@ -1,0 +1,2289 @@
+fileFormatVersion: 2
+guid: 79ee023c127d5ab4eb9964ad86f9ce88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3669243727515112102
+    second: f1_ironcliffemonument_0
+  - first:
+      213: -7697794861237168070
+    second: f1_ironcliffemonument_1
+  - first:
+      213: 6993761177884459935
+    second: f1_ironcliffemonument_2
+  - first:
+      213: 531919399015213999
+    second: f1_ironcliffemonument_3
+  - first:
+      213: -7607187529419961911
+    second: f1_ironcliffemonument_4
+  - first:
+      213: 8503027680512736624
+    second: f1_ironcliffemonument_5
+  - first:
+      213: 3582621578021426149
+    second: f1_ironcliffemonument_6
+  - first:
+      213: 4879208645355655261
+    second: f1_ironcliffemonument_7
+  - first:
+      213: -1820161406762714625
+    second: f1_ironcliffemonument_8
+  - first:
+      213: -4148518177192324981
+    second: f1_ironcliffemonument_9
+  - first:
+      213: -2908213207100744068
+    second: f1_ironcliffemonument_10
+  - first:
+      213: 975684697583307398
+    second: f1_ironcliffemonument_11
+  - first:
+      213: -9037378449120129490
+    second: f1_ironcliffemonument_12
+  - first:
+      213: -1188813783700883352
+    second: f1_ironcliffemonument_13
+  - first:
+      213: 2850134832337709355
+    second: f1_ironcliffemonument_14
+  - first:
+      213: 834699948785448625
+    second: f1_ironcliffemonument_15
+  - first:
+      213: 8518195426631137756
+    second: f1_ironcliffemonument_16
+  - first:
+      213: 285734557367697777
+    second: f1_ironcliffemonument_17
+  - first:
+      213: -3406476286567941433
+    second: f1_ironcliffemonument_18
+  - first:
+      213: 8942259692520075461
+    second: f1_ironcliffemonument_19
+  - first:
+      213: 6789501539898559685
+    second: f1_ironcliffemonument_20
+  - first:
+      213: -8341552590269601783
+    second: f1_ironcliffemonument_21
+  - first:
+      213: -1741350910012054960
+    second: f1_ironcliffemonument_22
+  - first:
+      213: -5575079546068392221
+    second: f1_ironcliffemonument_23
+  - first:
+      213: 7463009110511448444
+    second: f1_ironcliffemonument_24
+  - first:
+      213: -5052698223179964581
+    second: f1_ironcliffemonument_25
+  - first:
+      213: -502035903154943298
+    second: f1_ironcliffemonument_26
+  - first:
+      213: 5937688101745949446
+    second: f1_ironcliffemonument_27
+  - first:
+      213: 4931746077973242032
+    second: f1_ironcliffemonument_28
+  - first:
+      213: 1119907441940067688
+    second: f1_ironcliffemonument_29
+  - first:
+      213: 8633915424862640583
+    second: f1_ironcliffemonument_30
+  - first:
+      213: 454262089703556176
+    second: f1_ironcliffemonument_31
+  - first:
+      213: 1996224718450117705
+    second: f1_ironcliffemonument_32
+  - first:
+      213: -2120233517356934857
+    second: f1_ironcliffemonument_33
+  - first:
+      213: 2366427975261485916
+    second: f1_ironcliffemonument_34
+  - first:
+      213: 2506513326000024609
+    second: f1_ironcliffemonument_35
+  - first:
+      213: -7853008235027209807
+    second: f1_ironcliffemonument_36
+  - first:
+      213: 900211850221750032
+    second: f1_ironcliffemonument_37
+  - first:
+      213: 8444575415260571213
+    second: f1_ironcliffemonument_38
+  - first:
+      213: 8764284392502103844
+    second: f1_ironcliffemonument_39
+  - first:
+      213: -1245269664560079697
+    second: f1_ironcliffemonument_40
+  - first:
+      213: -4805700758439727903
+    second: f1_ironcliffemonument_41
+  - first:
+      213: -1353996223909482181
+    second: f1_ironcliffemonument_42
+  - first:
+      213: 3358002678803535175
+    second: f1_ironcliffemonument_43
+  - first:
+      213: -7378913895570308421
+    second: f1_ironcliffemonument_44
+  - first:
+      213: 2334806613173252392
+    second: f1_ironcliffemonument_45
+  - first:
+      213: -7622279360201510557
+    second: f1_ironcliffemonument_46
+  - first:
+      213: 3198639236023695056
+    second: f1_ironcliffemonument_47
+  - first:
+      213: 820801700010265113
+    second: f1_ironcliffemonument_48
+  - first:
+      213: 8365825623469061889
+    second: f1_ironcliffemonument_49
+  - first:
+      213: 862693140367031063
+    second: f1_ironcliffemonument_50
+  - first:
+      213: -357580473029310002
+    second: f1_ironcliffemonument_51
+  - first:
+      213: 108645637292987148
+    second: f1_ironcliffemonument_52
+  - first:
+      213: 5066414423963322645
+    second: f1_ironcliffemonument_53
+  - first:
+      213: 5689945664622522501
+    second: f1_ironcliffemonument_54
+  - first:
+      213: 2824169202335093342
+    second: f1_ironcliffemonument_55
+  - first:
+      213: 8805993958851287844
+    second: f1_ironcliffemonument_56
+  - first:
+      213: 6907074624237285250
+    second: f1_ironcliffemonument_57
+  - first:
+      213: -4534415331468963980
+    second: f1_ironcliffemonument_58
+  - first:
+      213: 7391185333818894707
+    second: f1_ironcliffemonument_59
+  - first:
+      213: 3210070004547372339
+    second: f1_ironcliffemonument_60
+  - first:
+      213: -7867806728544834819
+    second: f1_ironcliffemonument_61
+  - first:
+      213: 302690048065114780
+    second: f1_ironcliffemonument_62
+  - first:
+      213: 7201375571384323694
+    second: f1_ironcliffemonument_63
+  - first:
+      213: 4792470840629811352
+    second: f1_ironcliffemonument_64
+  - first:
+      213: -6596750923373417037
+    second: f1_ironcliffemonument_65
+  - first:
+      213: -6624934573571616403
+    second: f1_ironcliffemonument_66
+  - first:
+      213: -2610529007124539935
+    second: f1_ironcliffemonument_67
+  - first:
+      213: 4819296302028689746
+    second: f1_ironcliffemonument_68
+  - first:
+      213: -8944054658683321686
+    second: f1_ironcliffemonument_69
+  - first:
+      213: 3545216863248397623
+    second: f1_ironcliffemonument_70
+  - first:
+      213: -5462228514371527931
+    second: f1_ironcliffemonument_71
+  - first:
+      213: 4216572882203837929
+    second: f1_ironcliffemonument_72
+  - first:
+      213: -6913226121992602145
+    second: f1_ironcliffemonument_73
+  - first:
+      213: 3782910279003561430
+    second: f1_ironcliffemonument_74
+  - first:
+      213: 8974883274193779991
+    second: f1_ironcliffemonument_75
+  - first:
+      213: -203527685625191613
+    second: f1_ironcliffemonument_76
+  - first:
+      213: 2848943519889761242
+    second: f1_ironcliffemonument_77
+  - first:
+      213: 6836257567770511458
+    second: f1_ironcliffemonument_78
+  - first:
+      213: 3031148365441013481
+    second: f1_ironcliffemonument_79
+  - first:
+      213: 7925788531168716567
+    second: f1_ironcliffemonument_80
+  - first:
+      213: 3469278635547135758
+    second: f1_ironcliffemonument_81
+  - first:
+      213: -2916929956638929009
+    second: f1_ironcliffemonument_82
+  - first:
+      213: 2038101377614487922
+    second: f1_ironcliffemonument_83
+  - first:
+      213: -177127631891786459
+    second: f1_ironcliffemonument_84
+  - first:
+      213: 1518694802272544083
+    second: f1_ironcliffemonument_85
+  - first:
+      213: -1447200263285549979
+    second: f1_ironcliffemonument_86
+  - first:
+      213: 4439579121037233080
+    second: f1_ironcliffemonument_87
+  - first:
+      213: -4654569893306418389
+    second: f1_ironcliffemonument_88
+  - first:
+      213: 3231608728330374738
+    second: f1_ironcliffemonument_89
+  - first:
+      213: -6523443880367867950
+    second: f1_ironcliffemonument_90
+  - first:
+      213: -7269081082253444245
+    second: f1_ironcliffemonument_91
+  - first:
+      213: 6858909980378008570
+    second: f1_ironcliffemonument_92
+  - first:
+      213: 947032245835110313
+    second: f1_ironcliffemonument_93
+  - first:
+      213: 8895808619053329898
+    second: f1_ironcliffemonument_94
+  - first:
+      213: 4966731353619942987
+    second: f1_ironcliffemonument_95
+  - first:
+      213: 7325325679221099854
+    second: f1_ironcliffemonument_96
+  - first:
+      213: -3653418858575423391
+    second: f1_ironcliffemonument_97
+  - first:
+      213: -6504088821073288652
+    second: f1_ironcliffemonument_98
+  - first:
+      213: 6123617158708238098
+    second: f1_ironcliffemonument_99
+  - first:
+      213: -2446804641672743256
+    second: f1_ironcliffemonument_100
+  - first:
+      213: -8668209108700568783
+    second: f1_ironcliffemonument_101
+  - first:
+      213: -1794050963811232683
+    second: f1_ironcliffemonument_102
+  - first:
+      213: -4704423206551206596
+    second: f1_ironcliffemonument_103
+  - first:
+      213: -2967170497493712053
+    second: f1_ironcliffemonument_104
+  - first:
+      213: 3090555227549792077
+    second: f1_ironcliffemonument_105
+  - first:
+      213: 3363072065872925654
+    second: f1_ironcliffemonument_106
+  - first:
+      213: -3660924919198630280
+    second: f1_ironcliffemonument_107
+  - first:
+      213: 8526262470901655052
+    second: f1_ironcliffemonument_108
+  - first:
+      213: -7774966800774649953
+    second: f1_ironcliffemonument_109
+  - first:
+      213: -1767573271558569220
+    second: f1_ironcliffemonument_110
+  - first:
+      213: 8777441517542773925
+    second: f1_ironcliffemonument_111
+  - first:
+      213: -4696595053731543057
+    second: f1_ironcliffemonument_112
+  - first:
+      213: -395595359596105173
+    second: f1_ironcliffemonument_113
+  - first:
+      213: -1786186389054687148
+    second: f1_ironcliffemonument_attack_000
+  - first:
+      213: 5460902104393930345
+    second: f1_ironcliffemonument_attack_001
+  - first:
+      213: -6994911318601166794
+    second: f1_ironcliffemonument_attack_002
+  - first:
+      213: 9044848625819016905
+    second: f1_ironcliffemonument_attack_003
+  - first:
+      213: -3689370280063259446
+    second: f1_ironcliffemonument_attack_004
+  - first:
+      213: 3139479234579418799
+    second: f1_ironcliffemonument_attack_005
+  - first:
+      213: -6832372949781985573
+    second: f1_ironcliffemonument_attack_006
+  - first:
+      213: 7448208765670600094
+    second: f1_ironcliffemonument_attack_007
+  - first:
+      213: -5405521825921166708
+    second: f1_ironcliffemonument_attack_008
+  - first:
+      213: 356936406564519297
+    second: f1_ironcliffemonument_attack_009
+  - first:
+      213: -6358593867515150960
+    second: f1_ironcliffemonument_attack_010
+  - first:
+      213: 8209274121195854310
+    second: f1_ironcliffemonument_attack_011
+  - first:
+      213: 6700106947558325511
+    second: f1_ironcliffemonument_attack_012
+  - first:
+      213: 4609373119592542927
+    second: f1_ironcliffemonument_attack_013
+  - first:
+      213: 1230667264908860900
+    second: f1_ironcliffemonument_attack_014
+  - first:
+      213: -4887012347722106337
+    second: f1_ironcliffemonument_attack_015
+  - first:
+      213: 4274217164348238251
+    second: f1_ironcliffemonument_attack_016
+  - first:
+      213: 5566880688220751151
+    second: f1_ironcliffemonument_attack_017
+  - first:
+      213: 7997993644088857922
+    second: f1_ironcliffemonument_attack_018
+  - first:
+      213: -7151408109798384512
+    second: f1_ironcliffemonument_attack_019
+  - first:
+      213: 3775953198686555093
+    second: f1_ironcliffemonument_breathing_000
+  - first:
+      213: -6015104315850827594
+    second: f1_ironcliffemonument_breathing_001
+  - first:
+      213: -7412137351867960929
+    second: f1_ironcliffemonument_breathing_002
+  - first:
+      213: -3804548315352962007
+    second: f1_ironcliffemonument_breathing_003
+  - first:
+      213: 8056039469804759551
+    second: f1_ironcliffemonument_breathing_004
+  - first:
+      213: -1657082565701379586
+    second: f1_ironcliffemonument_breathing_005
+  - first:
+      213: -7652658946607184489
+    second: f1_ironcliffemonument_breathing_006
+  - first:
+      213: 2217978668036823632
+    second: f1_ironcliffemonument_breathing_007
+  - first:
+      213: 1718223722636626724
+    second: f1_ironcliffemonument_breathing_008
+  - first:
+      213: 6351512775850732879
+    second: f1_ironcliffemonument_breathing_009
+  - first:
+      213: 8445620138972618450
+    second: f1_ironcliffemonument_breathing_010
+  - first:
+      213: -3658713648491075858
+    second: f1_ironcliffemonument_breathing_011
+  - first:
+      213: -3487842087267185314
+    second: f1_ironcliffemonument_breathing_012
+  - first:
+      213: 8933407194333594577
+    second: f1_ironcliffemonument_breathing_013
+  - first:
+      213: -8417684404856275282
+    second: f1_ironcliffemonument_breathing_014
+  - first:
+      213: -2788397810438698366
+    second: f1_ironcliffemonument_breathing_015
+  - first:
+      213: 6709840103369831430
+    second: f1_ironcliffemonument_death_000
+  - first:
+      213: 5261678335577512574
+    second: f1_ironcliffemonument_death_001
+  - first:
+      213: 8503172845275154470
+    second: f1_ironcliffemonument_death_002
+  - first:
+      213: -7656875176331949384
+    second: f1_ironcliffemonument_death_003
+  - first:
+      213: -3713686681028242114
+    second: f1_ironcliffemonument_death_004
+  - first:
+      213: 8252186019581618535
+    second: f1_ironcliffemonument_death_005
+  - first:
+      213: -3696821535104213999
+    second: f1_ironcliffemonument_death_006
+  - first:
+      213: 2205052759758355452
+    second: f1_ironcliffemonument_death_007
+  - first:
+      213: 8440293800135676782
+    second: f1_ironcliffemonument_death_008
+  - first:
+      213: 6883176041490766325
+    second: f1_ironcliffemonument_death_009
+  - first:
+      213: -3634730183019919217
+    second: f1_ironcliffemonument_death_010
+  - first:
+      213: 6238812874660591775
+    second: f1_ironcliffemonument_hit_000
+  - first:
+      213: 453642057766311993
+    second: f1_ironcliffemonument_hit_001
+  - first:
+      213: -860393746476225485
+    second: f1_ironcliffemonument_hit_002
+  - first:
+      213: 259883013554442089
+    second: f1_ironcliffemonument_idle_000
+  - first:
+      213: 1588530587507841973
+    second: f1_ironcliffemonument_idle_001
+  - first:
+      213: 1048695902167642572
+    second: f1_ironcliffemonument_idle_002
+  - first:
+      213: 8891658511647209060
+    second: f1_ironcliffemonument_idle_003
+  - first:
+      213: -5124866543182254689
+    second: f1_ironcliffemonument_idle_004
+  - first:
+      213: -2009866747151450023
+    second: f1_ironcliffemonument_idle_005
+  - first:
+      213: 1333370728037724864
+    second: f1_ironcliffemonument_idle_006
+  - first:
+      213: 8916472826463394513
+    second: f1_ironcliffemonument_idle_007
+  - first:
+      213: 5557612668207238985
+    second: f1_ironcliffemonument_idle_008
+  - first:
+      213: -4677232330596081503
+    second: f1_ironcliffemonument_idle_009
+  - first:
+      213: -7636374207790219703
+    second: f1_ironcliffemonument_idle_010
+  - first:
+      213: -8961309047175609052
+    second: f1_ironcliffemonument_idle_011
+  - first:
+      213: 4419028231284442781
+    second: f1_ironcliffemonument_idle_012
+  - first:
+      213: 1302947735833947436
+    second: f1_ironcliffemonument_idle_013
+  - first:
+      213: -3737249454115952766
+    second: f1_ironcliffemonument_idle_014
+  - first:
+      213: -1611175540149392649
+    second: f1_ironcliffemonument_idle_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_000
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458f1c951f03637e0800000000000000
+      internalID: -1786186389054687148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_001
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9665595e78509cb40800000000000000
+      internalID: 5460902104393930345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_002
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6301b6367351dee90800000000000000
+      internalID: -6994911318601166794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_003
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce5f1d47e1c58d70800000000000000
+      internalID: 9044848625819016905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_004
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc22f30749bcccc0800000000000000
+      internalID: -3689370280063259446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_005
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae42dceabba19b20800000000000000
+      internalID: 3139479234579418799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_006
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6c14b60098e21a0800000000000000
+      internalID: -6832372949781985573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_007
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d2fbaf86a5d5760800000000000000
+      internalID: 7448208765670600094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_008
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82195cf98abbf4b0800000000000000
+      internalID: -5405521825921166708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_009
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dbea845c714f400800000000000000
+      internalID: 356936406564519297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_010
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d38c7119cb1c7a0800000000000000
+      internalID: -6358593867515150960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_011
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e99fa191533de170800000000000000
+      internalID: 8209274121195854310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_012
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d375625cf8bfc50800000000000000
+      internalID: 6700106947558325511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_013
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc23c864e68c7ff30800000000000000
+      internalID: 4609373119592542927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_014
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed18996b55341110800000000000000
+      internalID: 1230667264908860900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_015
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a73198928dd2cb0800000000000000
+      internalID: -4887012347722106337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_016
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9aadd7dd1115b30800000000000000
+      internalID: 4274217164348238251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_017
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f254168cd78814d40800000000000000
+      internalID: 5566880688220751151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_018
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2459fb718d49efe60800000000000000
+      internalID: 7997993644088857922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_attack_019
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c9e93c63811cc90800000000000000
+      internalID: -7151408109798384512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db4638ad61e66430800000000000000
+      internalID: 3775953198686555093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8dace7e7e068ca0800000000000000
+      internalID: -6015104315850827594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f917183895cc22990800000000000000
+      internalID: -7412137351867960929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c639ce677833bc0800000000000000
+      internalID: -3804548315352962007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff92d3e073dcccf60800000000000000
+      internalID: 8056039469804759551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef950e3af2cd009e0800000000000000
+      internalID: -1657082565701379586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795834ccb3b4cc590800000000000000
+      internalID: -7652658946607184489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a9ab3e8d7d7ce10800000000000000
+      internalID: 2217978668036823632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bc7684f5b58d710800000000000000
+      internalID: 1718223722636626724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d20f6c73b152850800000000000000
+      internalID: 6351512775850732879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de195305ced43570800000000000000
+      internalID: 8445620138972618450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e0d64253a93dc0800000000000000
+      internalID: -3658713648491075858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d48cbd912b89fc0800000000000000
+      internalID: -3487842087267185314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d34c241386d9fb70800000000000000
+      internalID: 8933407194333594577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_014
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae3231f1a06e2b80800000000000000
+      internalID: -8417684404856275282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_breathing_015
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a035807fe9d49d0800000000000000
+      internalID: -2788397810438698366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_000
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604770516042e1d50800000000000000
+      internalID: 6709840103369831430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_001
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a5772919c350940800000000000000
+      internalID: 5261678335577512574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_002
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6288f5aa6a6510670800000000000000
+      internalID: 8503172845275154470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_003
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba4a3158905db590800000000000000
+      internalID: -7656875176331949384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_004
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35563ab3a5567cc0800000000000000
+      internalID: -3713686681028242114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_005
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7696b9d7677a58270800000000000000
+      internalID: 8252186019581618535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_006
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c5912866042bcc0800000000000000
+      internalID: -3696821535104213999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_007
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb34685dcbe99e10800000000000000
+      internalID: 2205052759758355452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_008
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63d40d1e72f12570800000000000000
+      internalID: 8440293800135676782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_009
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9598f1424f58f50800000000000000
+      internalID: 6883176041490766325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_death_010
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8805baf728de8dc0800000000000000
+      internalID: -3634730183019919217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_hit_000
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98374e3147b49650800000000000000
+      internalID: 6238812874660591775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_hit_001
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938965c4c09ab4600800000000000000
+      internalID: 453642057766311993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_hit_002
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c215632744f04f0800000000000000
+      internalID: -860393746476225485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_000
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f0212593a4b9300800000000000000
+      internalID: 259883013554442089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_001
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb5f3727289b0610800000000000000
+      internalID: 1588530587507841973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_002
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc13c16ed57bd8e00800000000000000
+      internalID: 1048695902167642572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_003
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4667fca6e44856b70800000000000000
+      internalID: 8891658511647209060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_004
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d665c1801d0e8b0800000000000000
+      internalID: -5124866543182254689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_005
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9500b2a97d48b14e0800000000000000
+      internalID: -2009866747151450023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2b796dc95118210800000000000000
+      internalID: 1333370728037724864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da16ce4bccadbb70800000000000000
+      internalID: 8916472826463394513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f04b7b64b902d40800000000000000
+      internalID: 5557612668207238985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 318
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a029d2f9f1271fb0800000000000000
+      internalID: -4677232330596081503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 419
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e75b40e16260690800000000000000
+      internalID: -7636374207790219703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4258a9096e803a380800000000000000
+      internalID: -8961309047175609052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 621
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96c12a63ca835d30800000000000000
+      internalID: 4419028231284442781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 722
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d284bff00051210800000000000000
+      internalID: 1302947735833947436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 823
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287656a1c6f922cc0800000000000000
+      internalID: -3737249454115952766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f1_ironcliffemonument_idle_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fae892f164f3a9e0800000000000000
+      internalID: -1611175540149392649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f1_ironcliffemonument_0: -3669243727515112102
+      f1_ironcliffemonument_1: -7697794861237168070
+      f1_ironcliffemonument_10: -2908213207100744068
+      f1_ironcliffemonument_100: -2446804641672743256
+      f1_ironcliffemonument_101: -8668209108700568783
+      f1_ironcliffemonument_102: -1794050963811232683
+      f1_ironcliffemonument_103: -4704423206551206596
+      f1_ironcliffemonument_104: -2967170497493712053
+      f1_ironcliffemonument_105: 3090555227549792077
+      f1_ironcliffemonument_106: 3363072065872925654
+      f1_ironcliffemonument_107: -3660924919198630280
+      f1_ironcliffemonument_108: 8526262470901655052
+      f1_ironcliffemonument_109: -7774966800774649953
+      f1_ironcliffemonument_11: 975684697583307398
+      f1_ironcliffemonument_110: -1767573271558569220
+      f1_ironcliffemonument_111: 8777441517542773925
+      f1_ironcliffemonument_112: -4696595053731543057
+      f1_ironcliffemonument_113: -395595359596105173
+      f1_ironcliffemonument_12: -9037378449120129490
+      f1_ironcliffemonument_13: -1188813783700883352
+      f1_ironcliffemonument_14: 2850134832337709355
+      f1_ironcliffemonument_15: 834699948785448625
+      f1_ironcliffemonument_16: 8518195426631137756
+      f1_ironcliffemonument_17: 285734557367697777
+      f1_ironcliffemonument_18: -3406476286567941433
+      f1_ironcliffemonument_19: 8942259692520075461
+      f1_ironcliffemonument_2: 6993761177884459935
+      f1_ironcliffemonument_20: 6789501539898559685
+      f1_ironcliffemonument_21: -8341552590269601783
+      f1_ironcliffemonument_22: -1741350910012054960
+      f1_ironcliffemonument_23: -5575079546068392221
+      f1_ironcliffemonument_24: 7463009110511448444
+      f1_ironcliffemonument_25: -5052698223179964581
+      f1_ironcliffemonument_26: -502035903154943298
+      f1_ironcliffemonument_27: 5937688101745949446
+      f1_ironcliffemonument_28: 4931746077973242032
+      f1_ironcliffemonument_29: 1119907441940067688
+      f1_ironcliffemonument_3: 531919399015213999
+      f1_ironcliffemonument_30: 8633915424862640583
+      f1_ironcliffemonument_31: 454262089703556176
+      f1_ironcliffemonument_32: 1996224718450117705
+      f1_ironcliffemonument_33: -2120233517356934857
+      f1_ironcliffemonument_34: 2366427975261485916
+      f1_ironcliffemonument_35: 2506513326000024609
+      f1_ironcliffemonument_36: -7853008235027209807
+      f1_ironcliffemonument_37: 900211850221750032
+      f1_ironcliffemonument_38: 8444575415260571213
+      f1_ironcliffemonument_39: 8764284392502103844
+      f1_ironcliffemonument_4: -7607187529419961911
+      f1_ironcliffemonument_40: -1245269664560079697
+      f1_ironcliffemonument_41: -4805700758439727903
+      f1_ironcliffemonument_42: -1353996223909482181
+      f1_ironcliffemonument_43: 3358002678803535175
+      f1_ironcliffemonument_44: -7378913895570308421
+      f1_ironcliffemonument_45: 2334806613173252392
+      f1_ironcliffemonument_46: -7622279360201510557
+      f1_ironcliffemonument_47: 3198639236023695056
+      f1_ironcliffemonument_48: 820801700010265113
+      f1_ironcliffemonument_49: 8365825623469061889
+      f1_ironcliffemonument_5: 8503027680512736624
+      f1_ironcliffemonument_50: 862693140367031063
+      f1_ironcliffemonument_51: -357580473029310002
+      f1_ironcliffemonument_52: 108645637292987148
+      f1_ironcliffemonument_53: 5066414423963322645
+      f1_ironcliffemonument_54: 5689945664622522501
+      f1_ironcliffemonument_55: 2824169202335093342
+      f1_ironcliffemonument_56: 8805993958851287844
+      f1_ironcliffemonument_57: 6907074624237285250
+      f1_ironcliffemonument_58: -4534415331468963980
+      f1_ironcliffemonument_59: 7391185333818894707
+      f1_ironcliffemonument_6: 3582621578021426149
+      f1_ironcliffemonument_60: 3210070004547372339
+      f1_ironcliffemonument_61: -7867806728544834819
+      f1_ironcliffemonument_62: 302690048065114780
+      f1_ironcliffemonument_63: 7201375571384323694
+      f1_ironcliffemonument_64: 4792470840629811352
+      f1_ironcliffemonument_65: -6596750923373417037
+      f1_ironcliffemonument_66: -6624934573571616403
+      f1_ironcliffemonument_67: -2610529007124539935
+      f1_ironcliffemonument_68: 4819296302028689746
+      f1_ironcliffemonument_69: -8944054658683321686
+      f1_ironcliffemonument_7: 4879208645355655261
+      f1_ironcliffemonument_70: 3545216863248397623
+      f1_ironcliffemonument_71: -5462228514371527931
+      f1_ironcliffemonument_72: 4216572882203837929
+      f1_ironcliffemonument_73: -6913226121992602145
+      f1_ironcliffemonument_74: 3782910279003561430
+      f1_ironcliffemonument_75: 8974883274193779991
+      f1_ironcliffemonument_76: -203527685625191613
+      f1_ironcliffemonument_77: 2848943519889761242
+      f1_ironcliffemonument_78: 6836257567770511458
+      f1_ironcliffemonument_79: 3031148365441013481
+      f1_ironcliffemonument_8: -1820161406762714625
+      f1_ironcliffemonument_80: 7925788531168716567
+      f1_ironcliffemonument_81: 3469278635547135758
+      f1_ironcliffemonument_82: -2916929956638929009
+      f1_ironcliffemonument_83: 2038101377614487922
+      f1_ironcliffemonument_84: -177127631891786459
+      f1_ironcliffemonument_85: 1518694802272544083
+      f1_ironcliffemonument_86: -1447200263285549979
+      f1_ironcliffemonument_87: 4439579121037233080
+      f1_ironcliffemonument_88: -4654569893306418389
+      f1_ironcliffemonument_89: 3231608728330374738
+      f1_ironcliffemonument_9: -4148518177192324981
+      f1_ironcliffemonument_90: -6523443880367867950
+      f1_ironcliffemonument_91: -7269081082253444245
+      f1_ironcliffemonument_92: 6858909980378008570
+      f1_ironcliffemonument_93: 947032245835110313
+      f1_ironcliffemonument_94: 8895808619053329898
+      f1_ironcliffemonument_95: 4966731353619942987
+      f1_ironcliffemonument_96: 7325325679221099854
+      f1_ironcliffemonument_97: -3653418858575423391
+      f1_ironcliffemonument_98: -6504088821073288652
+      f1_ironcliffemonument_99: 6123617158708238098
+      f1_ironcliffemonument_attack_000: -1786186389054687148
+      f1_ironcliffemonument_attack_001: 5460902104393930345
+      f1_ironcliffemonument_attack_002: -6994911318601166794
+      f1_ironcliffemonument_attack_003: 9044848625819016905
+      f1_ironcliffemonument_attack_004: -3689370280063259446
+      f1_ironcliffemonument_attack_005: 3139479234579418799
+      f1_ironcliffemonument_attack_006: -6832372949781985573
+      f1_ironcliffemonument_attack_007: 7448208765670600094
+      f1_ironcliffemonument_attack_008: -5405521825921166708
+      f1_ironcliffemonument_attack_009: 356936406564519297
+      f1_ironcliffemonument_attack_010: -6358593867515150960
+      f1_ironcliffemonument_attack_011: 8209274121195854310
+      f1_ironcliffemonument_attack_012: 6700106947558325511
+      f1_ironcliffemonument_attack_013: 4609373119592542927
+      f1_ironcliffemonument_attack_014: 1230667264908860900
+      f1_ironcliffemonument_attack_015: -4887012347722106337
+      f1_ironcliffemonument_attack_016: 4274217164348238251
+      f1_ironcliffemonument_attack_017: 5566880688220751151
+      f1_ironcliffemonument_attack_018: 7997993644088857922
+      f1_ironcliffemonument_attack_019: -7151408109798384512
+      f1_ironcliffemonument_breathing_000: 3775953198686555093
+      f1_ironcliffemonument_breathing_001: -6015104315850827594
+      f1_ironcliffemonument_breathing_002: -7412137351867960929
+      f1_ironcliffemonument_breathing_003: -3804548315352962007
+      f1_ironcliffemonument_breathing_004: 8056039469804759551
+      f1_ironcliffemonument_breathing_005: -1657082565701379586
+      f1_ironcliffemonument_breathing_006: -7652658946607184489
+      f1_ironcliffemonument_breathing_007: 2217978668036823632
+      f1_ironcliffemonument_breathing_008: 1718223722636626724
+      f1_ironcliffemonument_breathing_009: 6351512775850732879
+      f1_ironcliffemonument_breathing_010: 8445620138972618450
+      f1_ironcliffemonument_breathing_011: -3658713648491075858
+      f1_ironcliffemonument_breathing_012: -3487842087267185314
+      f1_ironcliffemonument_breathing_013: 8933407194333594577
+      f1_ironcliffemonument_breathing_014: -8417684404856275282
+      f1_ironcliffemonument_breathing_015: -2788397810438698366
+      f1_ironcliffemonument_death_000: 6709840103369831430
+      f1_ironcliffemonument_death_001: 5261678335577512574
+      f1_ironcliffemonument_death_002: 8503172845275154470
+      f1_ironcliffemonument_death_003: -7656875176331949384
+      f1_ironcliffemonument_death_004: -3713686681028242114
+      f1_ironcliffemonument_death_005: 8252186019581618535
+      f1_ironcliffemonument_death_006: -3696821535104213999
+      f1_ironcliffemonument_death_007: 2205052759758355452
+      f1_ironcliffemonument_death_008: 8440293800135676782
+      f1_ironcliffemonument_death_009: 6883176041490766325
+      f1_ironcliffemonument_death_010: -3634730183019919217
+      f1_ironcliffemonument_hit_000: 6238812874660591775
+      f1_ironcliffemonument_hit_001: 453642057766311993
+      f1_ironcliffemonument_hit_002: -860393746476225485
+      f1_ironcliffemonument_idle_000: 259883013554442089
+      f1_ironcliffemonument_idle_001: 1588530587507841973
+      f1_ironcliffemonument_idle_002: 1048695902167642572
+      f1_ironcliffemonument_idle_003: 8891658511647209060
+      f1_ironcliffemonument_idle_004: -5124866543182254689
+      f1_ironcliffemonument_idle_005: -2009866747151450023
+      f1_ironcliffemonument_idle_006: 1333370728037724864
+      f1_ironcliffemonument_idle_007: 8916472826463394513
+      f1_ironcliffemonument_idle_008: 5557612668207238985
+      f1_ironcliffemonument_idle_009: -4677232330596081503
+      f1_ironcliffemonument_idle_010: -7636374207790219703
+      f1_ironcliffemonument_idle_011: -8961309047175609052
+      f1_ironcliffemonument_idle_012: 4419028231284442781
+      f1_ironcliffemonument_idle_013: 1302947735833947436
+      f1_ironcliffemonument_idle_014: -3737249454115952766
+      f1_ironcliffemonument_idle_015: -1611175540149392649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

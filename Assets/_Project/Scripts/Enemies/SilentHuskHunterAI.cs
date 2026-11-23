@@ -25,6 +25,8 @@ public sealed class SilentHuskHunterAI : MonoBehaviour
     [SerializeField, Min(0.5f)] private float patrolHalfRange = 2.0f;
     [SerializeField, Min(1f)] private float chaseLeashRadius = 5.0f;
     [SerializeField] private bool startFacingRight = true;
+    [SerializeField, Tooltip("True only when the unflipped source sheet faces right.")]
+    private bool sourceFacesRight = true;
     [SerializeField, Min(0f)] private float turnPauseDuration = 0.14f;
 
     [Header("Perception")]
@@ -395,7 +397,7 @@ public sealed class SilentHuskHunterAI : MonoBehaviour
     private void ApplyFacing()
     {
         if (spriteRenderer != null)
-            spriteRenderer.flipX = !facingRight;
+            spriteRenderer.flipX = SpriteFacingPolicy.ShouldFlip(facingRight, sourceFacesRight);
     }
 
     private void ReturnToPatrol()

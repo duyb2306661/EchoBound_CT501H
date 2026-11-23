@@ -1,0 +1,3599 @@
+fileFormatVersion: 2
+guid: 7b92c89c0b823c34b9e3a806c0745ec9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5089850159912663542
+    second: f6_ghostseraphim_0
+  - first:
+      213: 8747314207920598715
+    second: f6_ghostseraphim_1
+  - first:
+      213: -1974499680389454749
+    second: f6_ghostseraphim_2
+  - first:
+      213: 4450489836770899096
+    second: f6_ghostseraphim_3
+  - first:
+      213: 2415849222793185553
+    second: f6_ghostseraphim_4
+  - first:
+      213: -7500470634281977443
+    second: f6_ghostseraphim_5
+  - first:
+      213: -2095452985886392086
+    second: f6_ghostseraphim_6
+  - first:
+      213: 4441145008101622900
+    second: f6_ghostseraphim_7
+  - first:
+      213: -521801887253120161
+    second: f6_ghostseraphim_8
+  - first:
+      213: 7465267285353047213
+    second: f6_ghostseraphim_9
+  - first:
+      213: -3288795876403272331
+    second: f6_ghostseraphim_10
+  - first:
+      213: -1112864090239849960
+    second: f6_ghostseraphim_11
+  - first:
+      213: 3806139181268926377
+    second: f6_ghostseraphim_12
+  - first:
+      213: -3808562372565280064
+    second: f6_ghostseraphim_13
+  - first:
+      213: -3357181560482448893
+    second: f6_ghostseraphim_14
+  - first:
+      213: -4897976956376408518
+    second: f6_ghostseraphim_15
+  - first:
+      213: 4145119502672832740
+    second: f6_ghostseraphim_16
+  - first:
+      213: -49541562780914840
+    second: f6_ghostseraphim_17
+  - first:
+      213: -3945437154738096194
+    second: f6_ghostseraphim_18
+  - first:
+      213: 6902234943387298327
+    second: f6_ghostseraphim_19
+  - first:
+      213: -6145070336180961463
+    second: f6_ghostseraphim_20
+  - first:
+      213: 2275863824903639329
+    second: f6_ghostseraphim_21
+  - first:
+      213: 9039102795555440381
+    second: f6_ghostseraphim_22
+  - first:
+      213: -7938888866673156423
+    second: f6_ghostseraphim_23
+  - first:
+      213: 2244191327563676571
+    second: f6_ghostseraphim_24
+  - first:
+      213: 7937596866640006408
+    second: f6_ghostseraphim_25
+  - first:
+      213: 7705523557105735933
+    second: f6_ghostseraphim_26
+  - first:
+      213: 2727687067855147443
+    second: f6_ghostseraphim_27
+  - first:
+      213: -6115045449139959268
+    second: f6_ghostseraphim_28
+  - first:
+      213: 5349982794577207116
+    second: f6_ghostseraphim_29
+  - first:
+      213: 6900916313015138117
+    second: f6_ghostseraphim_30
+  - first:
+      213: 2032133201495294082
+    second: f6_ghostseraphim_31
+  - first:
+      213: 5731692055369345127
+    second: f6_ghostseraphim_32
+  - first:
+      213: 3628561225119242850
+    second: f6_ghostseraphim_33
+  - first:
+      213: 2043099495736110127
+    second: f6_ghostseraphim_34
+  - first:
+      213: 3656283987647963226
+    second: f6_ghostseraphim_35
+  - first:
+      213: -7429779479458580247
+    second: f6_ghostseraphim_36
+  - first:
+      213: -1103559593726219550
+    second: f6_ghostseraphim_37
+  - first:
+      213: 792933783602693060
+    second: f6_ghostseraphim_38
+  - first:
+      213: -5204982759582934973
+    second: f6_ghostseraphim_39
+  - first:
+      213: -1186362809531339536
+    second: f6_ghostseraphim_40
+  - first:
+      213: 7355677616703779492
+    second: f6_ghostseraphim_41
+  - first:
+      213: -8016124031540579998
+    second: f6_ghostseraphim_42
+  - first:
+      213: 9067495271197690335
+    second: f6_ghostseraphim_43
+  - first:
+      213: 1999109109138085877
+    second: f6_ghostseraphim_44
+  - first:
+      213: -6745895129998772022
+    second: f6_ghostseraphim_45
+  - first:
+      213: -6831355724825535852
+    second: f6_ghostseraphim_46
+  - first:
+      213: 149906109022477410
+    second: f6_ghostseraphim_47
+  - first:
+      213: 6477360349294665076
+    second: f6_ghostseraphim_48
+  - first:
+      213: -744380455385578051
+    second: f6_ghostseraphim_49
+  - first:
+      213: -2377013394578875129
+    second: f6_ghostseraphim_50
+  - first:
+      213: -5736623601337888000
+    second: f6_ghostseraphim_51
+  - first:
+      213: 7857270521711172119
+    second: f6_ghostseraphim_52
+  - first:
+      213: -4320724557942896275
+    second: f6_ghostseraphim_53
+  - first:
+      213: -3926564920130301058
+    second: f6_ghostseraphim_54
+  - first:
+      213: -2143280999307262726
+    second: f6_ghostseraphim_55
+  - first:
+      213: -6823424902764035889
+    second: f6_ghostseraphim_56
+  - first:
+      213: -1574902916669852937
+    second: f6_ghostseraphim_57
+  - first:
+      213: 193154977995182376
+    second: f6_ghostseraphim_58
+  - first:
+      213: 4266852305112793919
+    second: f6_ghostseraphim_59
+  - first:
+      213: 5932734704560498491
+    second: f6_ghostseraphim_60
+  - first:
+      213: 7408094320599315469
+    second: f6_ghostseraphim_61
+  - first:
+      213: -5531042695850419444
+    second: f6_ghostseraphim_62
+  - first:
+      213: 1106275609781407533
+    second: f6_ghostseraphim_63
+  - first:
+      213: 1397806563430716441
+    second: f6_ghostseraphim_64
+  - first:
+      213: -7788743843013006691
+    second: f6_ghostseraphim_65
+  - first:
+      213: 5558753587628253704
+    second: f6_ghostseraphim_66
+  - first:
+      213: 8843215384825592565
+    second: f6_ghostseraphim_67
+  - first:
+      213: -7994821846522137399
+    second: f6_ghostseraphim_68
+  - first:
+      213: 2260364882215294760
+    second: f6_ghostseraphim_69
+  - first:
+      213: -989313258768800017
+    second: f6_ghostseraphim_70
+  - first:
+      213: 8987469112310096707
+    second: f6_ghostseraphim_71
+  - first:
+      213: 2985879700648726308
+    second: f6_ghostseraphim_72
+  - first:
+      213: -1665033080417473846
+    second: f6_ghostseraphim_73
+  - first:
+      213: -3683732769143567066
+    second: f6_ghostseraphim_74
+  - first:
+      213: 715856123308696984
+    second: f6_ghostseraphim_75
+  - first:
+      213: 6837757597111885704
+    second: f6_ghostseraphim_76
+  - first:
+      213: -1345996007734460724
+    second: f6_ghostseraphim_77
+  - first:
+      213: 8854333741445040635
+    second: f6_ghostseraphim_78
+  - first:
+      213: -3262060902951883205
+    second: f6_ghostseraphim_79
+  - first:
+      213: 5226356599176043301
+    second: f6_ghostseraphim_80
+  - first:
+      213: -7553115145565135026
+    second: f6_ghostseraphim_81
+  - first:
+      213: 3235879164092378807
+    second: f6_ghostseraphim_82
+  - first:
+      213: -258963233401163429
+    second: f6_ghostseraphim_83
+  - first:
+      213: -4093552310136483781
+    second: f6_ghostseraphim_84
+  - first:
+      213: 3830174023302172721
+    second: f6_ghostseraphim_85
+  - first:
+      213: 6133970288976733226
+    second: f6_ghostseraphim_86
+  - first:
+      213: 6013469926921534273
+    second: f6_ghostseraphim_87
+  - first:
+      213: 1407096499617242876
+    second: f6_ghostseraphim_88
+  - first:
+      213: 7299009899229378893
+    second: f6_ghostseraphim_89
+  - first:
+      213: -5621891428903633899
+    second: f6_ghostseraphim_90
+  - first:
+      213: 903830023603557697
+    second: f6_ghostseraphim_91
+  - first:
+      213: 5153503944233118811
+    second: f6_ghostseraphim_92
+  - first:
+      213: 462710888418821861
+    second: f6_ghostseraphim_93
+  - first:
+      213: -2464635673462002296
+    second: f6_ghostseraphim_94
+  - first:
+      213: -656558024065771052
+    second: f6_ghostseraphim_95
+  - first:
+      213: -982717921479943394
+    second: f6_ghostseraphim_96
+  - first:
+      213: 5106931817182150102
+    second: f6_ghostseraphim_97
+  - first:
+      213: -3591438655956187581
+    second: f6_ghostseraphim_98
+  - first:
+      213: 5669132628053306849
+    second: f6_ghostseraphim_99
+  - first:
+      213: 3406424990445066721
+    second: f6_ghostseraphim_100
+  - first:
+      213: -6128762451637964224
+    second: f6_ghostseraphim_101
+  - first:
+      213: -7383468142599661685
+    second: f6_ghostseraphim_102
+  - first:
+      213: -2789015785170688515
+    second: f6_ghostseraphim_103
+  - first:
+      213: -2935741605615182191
+    second: f6_ghostseraphim_104
+  - first:
+      213: -343289321159379760
+    second: f6_ghostseraphim_105
+  - first:
+      213: -4208891268210571341
+    second: f6_ghostseraphim_106
+  - first:
+      213: -1593695062424692636
+    second: f6_ghostseraphim_107
+  - first:
+      213: -8272873452916071820
+    second: f6_ghostseraphim_108
+  - first:
+      213: -1702871766917013276
+    second: f6_ghostseraphim_109
+  - first:
+      213: 5627519996801478252
+    second: f6_ghostseraphim_110
+  - first:
+      213: -2837337665199959475
+    second: f6_ghostseraphim_111
+  - first:
+      213: 1555156078202469653
+    second: f6_ghostseraphim_112
+  - first:
+      213: 5596444773039852957
+    second: f6_ghostseraphim_113
+  - first:
+      213: -667804097634481067
+    second: f6_ghostseraphim_114
+  - first:
+      213: -6546822533757739851
+    second: f6_ghostseraphim_115
+  - first:
+      213: 5874626434962124735
+    second: f6_ghostseraphim_116
+  - first:
+      213: -5038729778508631706
+    second: f6_ghostseraphim_117
+  - first:
+      213: -3485036349120049789
+    second: f6_ghostseraphim_118
+  - first:
+      213: -6819928132790806112
+    second: f6_ghostseraphim_119
+  - first:
+      213: -491134669211670624
+    second: f6_ghostseraphim_120
+  - first:
+      213: 699684537045031255
+    second: f6_ghostseraphim_121
+  - first:
+      213: -661852837492985885
+    second: f6_ghostseraphim_122
+  - first:
+      213: 7890314018320196715
+    second: f6_ghostseraphim_123
+  - first:
+      213: 8739494489774197137
+    second: f6_ghostseraphim_124
+  - first:
+      213: 1499438137562537730
+    second: f6_ghostseraphim_125
+  - first:
+      213: -2166789209606401873
+    second: f6_ghostseraphim_126
+  - first:
+      213: 8775448004325915965
+    second: f6_ghostseraphim_127
+  - first:
+      213: 8978525826901919809
+    second: f6_ghostseraphim_128
+  - first:
+      213: 7861624469710797334
+    second: f6_ghostseraphim_129
+  - first:
+      213: 5426314835679416087
+    second: f6_ghostseraphim_130
+  - first:
+      213: -609462656932685318
+    second: f6_ghostseraphim_131
+  - first:
+      213: 252826300199997170
+    second: f6_ghostseraphim_132
+  - first:
+      213: 1270126102600197653
+    second: f6_ghostseraphim_133
+  - first:
+      213: 865145778750890643
+    second: f6_ghostseraphim_134
+  - first:
+      213: -8993749573098451664
+    second: f6_ghostseraphim_135
+  - first:
+      213: -8606399822919267184
+    second: f6_ghostseraphim_136
+  - first:
+      213: 771339483308710213
+    second: f6_ghostseraphim_137
+  - first:
+      213: 640829819347666817
+    second: f6_ghostseraphim_138
+  - first:
+      213: 3746797227702144800
+    second: f6_ghostseraphim_139
+  - first:
+      213: -3228193113810110531
+    second: f6_ghostseraphim_140
+  - first:
+      213: 3894771746765840324
+    second: f6_ghostseraphim_141
+  - first:
+      213: 6667402044351650589
+    second: f6_ghostseraphim_142
+  - first:
+      213: 5813851674831386565
+    second: f6_ghostseraphim_143
+  - first:
+      213: 50625307418356094
+    second: f6_ghostseraphim_144
+  - first:
+      213: -6818874941907773786
+    second: f6_ghostseraphim_145
+  - first:
+      213: 1158022902101986580
+    second: f6_ghostseraphim_146
+  - first:
+      213: -8346948032606219783
+    second: f6_ghostseraphim_147
+  - first:
+      213: 3516136435009633317
+    second: f6_ghostseraphim_148
+  - first:
+      213: 9081919932408370554
+    second: f6_ghostseraphim_149
+  - first:
+      213: -9105686959276833983
+    second: f6_ghostseraphim_150
+  - first:
+      213: -5737334300731285781
+    second: f6_ghostseraphim_151
+  - first:
+      213: 7341963855581194097
+    second: f6_ghostseraphim_152
+  - first:
+      213: -2363266483081845778
+    second: f6_ghostseraphim_153
+  - first:
+      213: 8984843208293388108
+    second: f6_ghostseraphim_154
+  - first:
+      213: 340923459522405924
+    second: f6_ghostseraphim_155
+  - first:
+      213: -978449199099469861
+    second: f6_ghostseraphim_156
+  - first:
+      213: -5464626043227968553
+    second: f6_ghostseraphim_157
+  - first:
+      213: 4907743583168018948
+    second: f6_ghostseraphim_158
+  - first:
+      213: -8824284683131850300
+    second: f6_ghostseraphim_159
+  - first:
+      213: 8388765915898657151
+    second: f6_ghostseraphim_160
+  - first:
+      213: 431369102214629318
+    second: f6_ghostseraphim_161
+  - first:
+      213: 7558427038977088813
+    second: f6_ghostseraphim_162
+  - first:
+      213: -5681760247846094925
+    second: f6_ghostseraphim_163
+  - first:
+      213: -1995779247803616560
+    second: f6_ghostseraphim_164
+  - first:
+      213: 817753718800188075
+    second: f6_ghostseraphim_165
+  - first:
+      213: -6248729184244910316
+    second: f6_ghostseraphim_166
+  - first:
+      213: -4578757324955195854
+    second: f6_ghostseraphim_167
+  - first:
+      213: -4540330052653097689
+    second: f6_ghostseraphim_168
+  - first:
+      213: 3687890767361065033
+    second: f6_ghostseraphim_169
+  - first:
+      213: -3158132932894379869
+    second: f6_ghostseraphim_170
+  - first:
+      213: 2242125959847890493
+    second: f6_ghostseraphim_171
+  - first:
+      213: -6103084586304558384
+    second: f6_ghostseraphim_172
+  - first:
+      213: 2264405871300585895
+    second: f6_ghostseraphim_173
+  - first:
+      213: -7389633411672756650
+    second: f6_ghostseraphim_174
+  - first:
+      213: -6121610995866915577
+    second: f6_ghostseraphim_175
+  - first:
+      213: -6288731267422663311
+    second: f6_ghostseraphim_176
+  - first:
+      213: 724601141902709771
+    second: f6_ghostseraphim_177
+  - first:
+      213: 6684603829304707850
+    second: f6_ghostseraphim_178
+  - first:
+      213: 7167821867700404512
+    second: f6_ghostseraphim_179
+  - first:
+      213: -8228544761351713448
+    second: f6_ghostseraphim_180
+  - first:
+      213: 4819184874880132553
+    second: f6_ghostseraphim_181
+  - first:
+      213: -4784475711246638001
+    second: f6_ghostseraphim_182
+  - first:
+      213: -3419863408096904418
+    second: f6_ghostseraphim_183
+  - first:
+      213: -9067066166718533844
+    second: f6_ghostseraphim_184
+  - first:
+      213: -4323291611499103071
+    second: f6_ghostseraphim_185
+  - first:
+      213: -5208932085626899972
+    second: f6_ghostseraphim_186
+  - first:
+      213: 3323758635821879338
+    second: f6_ghostseraphim_187
+  - first:
+      213: -265879374349451688
+    second: f6_ghostseraphim_188
+  - first:
+      213: -4352816029145109428
+    second: f6_ghostseraphim_189
+  - first:
+      213: 6513161260181402070
+    second: f6_ghostseraphim_190
+  - first:
+      213: 6988045375274642989
+    second: f6_ghostseraphim_191
+  - first:
+      213: -5638077029335458202
+    second: f6_ghostseraphim_192
+  - first:
+      213: -4951885599218977992
+    second: f6_ghostseraphim_193
+  - first:
+      213: 2451610580861536924
+    second: f6_ghostseraphim_194
+  - first:
+      213: 4950638833058260320
+    second: f6_ghostseraphim_195
+  - first:
+      213: -3476344061254194076
+    second: f6_ghostseraphim_196
+  - first:
+      213: -6965267980825816041
+    second: f6_ghostseraphim_197
+  - first:
+      213: 8867038919313878853
+    second: f6_ghostseraphim_198
+  - first:
+      213: -4784983332215088671
+    second: f6_ghostseraphim_199
+  - first:
+      213: 8173477149295170760
+    second: f6_ghostseraphim_200
+  - first:
+      213: 4572195275156839823
+    second: f6_ghostseraphim_201
+  - first:
+      213: -2088324929054875245
+    second: f6_ghostseraphim_202
+  - first:
+      213: 2981291864294122107
+    second: f6_ghostseraphim_203
+  - first:
+      213: -8009351119525132035
+    second: f6_ghostseraphim_204
+  - first:
+      213: -1613132947170758256
+    second: f6_ghostseraphim_205
+  - first:
+      213: -7340674158684261186
+    second: f6_ghostseraphim_206
+  - first:
+      213: 2918569758669765890
+    second: f6_ghostseraphim_207
+  - first:
+      213: -7725172757383482071
+    second: f6_ghostseraphim_208
+  - first:
+      213: -2967657539003366898
+    second: f6_ghostseraphim_209
+  - first:
+      213: -547071564805618431
+    second: f6_ghostseraphim_210
+  - first:
+      213: 5152513145945383869
+    second: f6_ghostseraphim_211
+  - first:
+      213: -4258419177305354633
+    second: f6_ghostseraphim_212
+  - first:
+      213: 5657507068828122817
+    second: f6_ghostseraphim_213
+  - first:
+      213: 4348582088950620945
+    second: f6_ghostseraphim_214
+  - first:
+      213: 2225196545211277936
+    second: f6_ghostseraphim_215
+  - first:
+      213: -8756447856357254221
+    second: f6_ghostseraphim_216
+  - first:
+      213: -278227959694152138
+    second: f6_ghostseraphim_217
+  - first:
+      213: 4996940880003009895
+    second: f6_ghostseraphim_218
+  - first:
+      213: -1151607530443437968
+    second: f6_ghostseraphim_219
+  - first:
+      213: 3222506817931788009
+    second: f6_ghostseraphim_220
+  - first:
+      213: 8819242645519378766
+    second: f6_ghostseraphim_221
+  - first:
+      213: 7418503920361882652
+    second: f6_ghostseraphim_222
+  - first:
+      213: -6459529188662943185
+    second: f6_ghostseraphim_223
+  - first:
+      213: -6643342132119742720
+    second: f6_ghostseraphim_224
+  - first:
+      213: 182353360487126666
+    second: f6_ghostseraphim_225
+  - first:
+      213: -5086522803918379467
+    second: f6_ghostseraphim_226
+  - first:
+      213: 4819161163399905078
+    second: f6_ghostseraphim_attack_000
+  - first:
+      213: -2880577292970663956
+    second: f6_ghostseraphim_attack_001
+  - first:
+      213: -7286515685901900409
+    second: f6_ghostseraphim_attack_002
+  - first:
+      213: 3626842951459311030
+    second: f6_ghostseraphim_attack_003
+  - first:
+      213: 3278099362496479374
+    second: f6_ghostseraphim_attack_004
+  - first:
+      213: -5864739951825141493
+    second: f6_ghostseraphim_attack_005
+  - first:
+      213: 5506825873804402474
+    second: f6_ghostseraphim_attack_006
+  - first:
+      213: -3815284712633621892
+    second: f6_ghostseraphim_attack_007
+  - first:
+      213: -7393269119945183944
+    second: f6_ghostseraphim_attack_008
+  - first:
+      213: 5305922286629898116
+    second: f6_ghostseraphim_attack_009
+  - first:
+      213: 3756824633403292812
+    second: f6_ghostseraphim_attack_010
+  - first:
+      213: 4154759134783418407
+    second: f6_ghostseraphim_attack_011
+  - first:
+      213: 4585756338837965715
+    second: f6_ghostseraphim_attack_012
+  - first:
+      213: -8662828527878586161
+    second: f6_ghostseraphim_attack_013
+  - first:
+      213: 440864151033922299
+    second: f6_ghostseraphim_attack_014
+  - first:
+      213: 6595582056844237787
+    second: f6_ghostseraphim_attack_015
+  - first:
+      213: 8007457867609610626
+    second: f6_ghostseraphim_attack_016
+  - first:
+      213: 2315751737487196929
+    second: f6_ghostseraphim_attack_017
+  - first:
+      213: -8264678537285738363
+    second: f6_ghostseraphim_attack_018
+  - first:
+      213: 7776392084923307988
+    second: f6_ghostseraphim_attack_019
+  - first:
+      213: -4836619315174852233
+    second: f6_ghostseraphim_attack_020
+  - first:
+      213: -7968863869595588887
+    second: f6_ghostseraphim_attack_021
+  - first:
+      213: 8626429678361994401
+    second: f6_ghostseraphim_attack_022
+  - first:
+      213: -2556848623349913565
+    second: f6_ghostseraphim_attack_023
+  - first:
+      213: 8578764841856180026
+    second: f6_ghostseraphim_attack_024
+  - first:
+      213: 7251034546980770129
+    second: f6_ghostseraphim_attack_025
+  - first:
+      213: -7317058945697712154
+    second: f6_ghostseraphim_attack_026
+  - first:
+      213: 5768847146594788283
+    second: f6_ghostseraphim_attack_027
+  - first:
+      213: -3121112224692636634
+    second: f6_ghostseraphim_attack_028
+  - first:
+      213: 1637206794265214219
+    second: f6_ghostseraphim_attack_029
+  - first:
+      213: 2165632745558227006
+    second: f6_ghostseraphim_attack_030
+  - first:
+      213: -832847108904665024
+    second: f6_ghostseraphim_attack_031
+  - first:
+      213: 7015691503046326164
+    second: f6_ghostseraphim_attack_032
+  - first:
+      213: -2020949778534074946
+    second: f6_ghostseraphim_attack_033
+  - first:
+      213: 816416747673902717
+    second: f6_ghostseraphim_attack_034
+  - first:
+      213: 7247015079255282257
+    second: f6_ghostseraphim_attack_035
+  - first:
+      213: -3682934480819914448
+    second: f6_ghostseraphim_attack_036
+  - first:
+      213: 8938645051584461302
+    second: f6_ghostseraphim_attack_037
+  - first:
+      213: 7532059491807353793
+    second: f6_ghostseraphim_attack_038
+  - first:
+      213: 8456147098382214919
+    second: f6_ghostseraphim_attack_039
+  - first:
+      213: 5908898322024702693
+    second: f6_ghostseraphim_breathing_000
+  - first:
+      213: -8374641431118173478
+    second: f6_ghostseraphim_breathing_001
+  - first:
+      213: 4398550744143482350
+    second: f6_ghostseraphim_breathing_002
+  - first:
+      213: 2415890405313083768
+    second: f6_ghostseraphim_breathing_003
+  - first:
+      213: -4997339725134938296
+    second: f6_ghostseraphim_breathing_004
+  - first:
+      213: 6370733425110842076
+    second: f6_ghostseraphim_breathing_005
+  - first:
+      213: 7878232907661483082
+    second: f6_ghostseraphim_breathing_006
+  - first:
+      213: -8663777976197067000
+    second: f6_ghostseraphim_breathing_007
+  - first:
+      213: -3950242308836661541
+    second: f6_ghostseraphim_breathing_008
+  - first:
+      213: -2299237636603638011
+    second: f6_ghostseraphim_breathing_009
+  - first:
+      213: 2111248606169031854
+    second: f6_ghostseraphim_breathing_010
+  - first:
+      213: 3645858906429674954
+    second: f6_ghostseraphim_breathing_011
+  - first:
+      213: 6053558402956742723
+    second: f6_ghostseraphim_breathing_012
+  - first:
+      213: 2910451393551814242
+    second: f6_ghostseraphim_breathing_013
+  - first:
+      213: -7566010059817091573
+    second: f6_ghostseraphim_death_000
+  - first:
+      213: 3055908676324011327
+    second: f6_ghostseraphim_death_001
+  - first:
+      213: -1951075474016912583
+    second: f6_ghostseraphim_death_002
+  - first:
+      213: 7784087456518786009
+    second: f6_ghostseraphim_death_003
+  - first:
+      213: 7988690076612479211
+    second: f6_ghostseraphim_death_004
+  - first:
+      213: -7200598306323491594
+    second: f6_ghostseraphim_death_005
+  - first:
+      213: 6099265857839552746
+    second: f6_ghostseraphim_death_006
+  - first:
+      213: -48134472775439986
+    second: f6_ghostseraphim_death_007
+  - first:
+      213: 4269900507228848234
+    second: f6_ghostseraphim_death_008
+  - first:
+      213: 6842988163716545958
+    second: f6_ghostseraphim_death_009
+  - first:
+      213: -8006761952421864518
+    second: f6_ghostseraphim_death_010
+  - first:
+      213: 4960330639677727330
+    second: f6_ghostseraphim_death_011
+  - first:
+      213: -7569369539118376815
+    second: f6_ghostseraphim_death_012
+  - first:
+      213: 859905370151620206
+    second: f6_ghostseraphim_death_013
+  - first:
+      213: 9084801104678286547
+    second: f6_ghostseraphim_death_014
+  - first:
+      213: -5613278858411579400
+    second: f6_ghostseraphim_death_015
+  - first:
+      213: -5563319609326685363
+    second: f6_ghostseraphim_death_016
+  - first:
+      213: -7616699719986623260
+    second: f6_ghostseraphim_death_017
+  - first:
+      213: 1840052318026500168
+    second: f6_ghostseraphim_death_018
+  - first:
+      213: 1313887513753166153
+    second: f6_ghostseraphim_death_019
+  - first:
+      213: -8452137849332778931
+    second: f6_ghostseraphim_death_020
+  - first:
+      213: 2641458456245738996
+    second: f6_ghostseraphim_death_021
+  - first:
+      213: 2430579492268943728
+    second: f6_ghostseraphim_death_022
+  - first:
+      213: 5622455520048345112
+    second: f6_ghostseraphim_death_023
+  - first:
+      213: -2920270355733756479
+    second: f6_ghostseraphim_death_024
+  - first:
+      213: -8873801338097200933
+    second: f6_ghostseraphim_hit_000
+  - first:
+      213: -7782026560450779873
+    second: f6_ghostseraphim_hit_001
+  - first:
+      213: 2783851848320894495
+    second: f6_ghostseraphim_hit_002
+  - first:
+      213: -5020288501598449951
+    second: f6_ghostseraphim_idle_000
+  - first:
+      213: 8190236172635995996
+    second: f6_ghostseraphim_idle_001
+  - first:
+      213: 2138629348683327328
+    second: f6_ghostseraphim_idle_002
+  - first:
+      213: -7279753620164402660
+    second: f6_ghostseraphim_idle_003
+  - first:
+      213: 931185423168209315
+    second: f6_ghostseraphim_idle_004
+  - first:
+      213: 4742968821665137091
+    second: f6_ghostseraphim_idle_005
+  - first:
+      213: 2105550174297752758
+    second: f6_ghostseraphim_idle_006
+  - first:
+      213: 7437493651744377883
+    second: f6_ghostseraphim_idle_007
+  - first:
+      213: -1617745181580606040
+    second: f6_ghostseraphim_idle_008
+  - first:
+      213: 5249653069897760988
+    second: f6_ghostseraphim_idle_009
+  - first:
+      213: -1427811234558850977
+    second: f6_ghostseraphim_run_000
+  - first:
+      213: -691710608568949031
+    second: f6_ghostseraphim_run_001
+  - first:
+      213: 4703869146562058425
+    second: f6_ghostseraphim_run_002
+  - first:
+      213: 3982974879828041352
+    second: f6_ghostseraphim_run_003
+  - first:
+      213: -2243169610631092391
+    second: f6_ghostseraphim_run_004
+  - first:
+      213: -1248425947722581795
+    second: f6_ghostseraphim_run_005
+  - first:
+      213: 6747567659886474451
+    second: f6_ghostseraphim_run_006
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_000
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f3fcb8b8911e240800000000000000
+      internalID: 4819161163399905078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_001
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef5d68c6322608d0800000000000000
+      internalID: -2880577292970663956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_002
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785618bd69811ea90800000000000000
+      internalID: -7286515685901900409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_003
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd8cd1d272255230800000000000000
+      internalID: 3626842951459311030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_004
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80890880062e7d20800000000000000
+      internalID: 3278099362496479374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_005
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01cb6726124c9ea0800000000000000
+      internalID: -5864739951825141493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_006
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f9a00b4fc2c6c40800000000000000
+      internalID: 5506825873804402474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_007
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72ae72a4c26d0bc0800000000000000
+      internalID: -3815284712633621892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_008
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d6dc818e4d56990800000000000000
+      internalID: -7393269119945183944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_009
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487476c253c62a940800000000000000
+      internalID: 5305922286629898116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_010
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cb07d791ce22430800000000000000
+      internalID: 3756824633403292812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_011
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72033149b6ba8a930800000000000000
+      internalID: 4154759134783418407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_012
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bcee20811e3af30800000000000000
+      internalID: 4585756338837965715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_013
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc04dadf95377c780800000000000000
+      internalID: -8662828527878586161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_014
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2c49c0c934e1600800000000000000
+      internalID: 440864151033922299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_015
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb14219fe6388b50800000000000000
+      internalID: 6595582056844237787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_016
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28917c85184302f60800000000000000
+      internalID: 8007457867609610626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_017
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1030be49fe3332020800000000000000
+      internalID: 2315751737487196929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_018
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580e94298a6fd4d80800000000000000
+      internalID: -8264678537285738363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_019
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d75300766b4beb60800000000000000
+      internalID: 7776392084923307988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_020
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779b53dbb50e0ecb0800000000000000
+      internalID: -4836619315174852233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_021
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e66f4d0888e86190800000000000000
+      internalID: -7968863869595588887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_022
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a467a2761c37b770800000000000000
+      internalID: 8626429678361994401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_023
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32828cc49bf348cd0800000000000000
+      internalID: -2556848623349913565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_024
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f9272eb25ed0770800000000000000
+      internalID: 8578764841856180026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_025
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151dfdab089d0a460800000000000000
+      internalID: 7251034546980770129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_026
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7f71508a5947a90800000000000000
+      internalID: -7317058945697712154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_027
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3ee484aef0f0050800000000000000
+      internalID: 5768847146594788283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_028
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624f01fc7f49fa4d0800000000000000
+      internalID: -3121112224692636634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_029
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0db804b7e688b610800000000000000
+      internalID: 1637206794265214219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_030
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38b3f0128fdd0e10800000000000000
+      internalID: 2165632745558227006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_031
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040c68197f12174f0800000000000000
+      internalID: -832847108904665024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_032
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4977dc4504ebc5160800000000000000
+      internalID: 7015691503046326164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_033
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5729542e424f3e0800000000000000
+      internalID: -2020949778534074946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_034
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e58c9d4be745b00800000000000000
+      internalID: 816416747673902717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_035
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15219e871d1929460800000000000000
+      internalID: 7247015079255282257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_036
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039f0bb4a9693ecc0800000000000000
+      internalID: -3682934480819914448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_037
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9bef0c0527c0c70800000000000000
+      internalID: 8938645051584461302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_038
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb59448330478860800000000000000
+      internalID: 7532059491807353793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_attack_039
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707a58fbbf44a5570800000000000000
+      internalID: 8456147098382214919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e22f2a97bf900250800000000000000
+      internalID: 5908898322024702693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adaaee83dfb47cb80800000000000000
+      internalID: -8374641431118173478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedc337e89aca0d30800000000000000
+      internalID: 4398550744143482350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879f5f01687f68120800000000000000
+      internalID: 2415890405313083768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f326d3ff1e5aab0800000000000000
+      internalID: -4997339725134938296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda707aeb44696850800000000000000
+      internalID: 6370733425110842076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c94feb61b155d60800000000000000
+      internalID: 7878232907661483082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fcbe355d314c780800000000000000
+      internalID: -8663777976197067000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd66215ac8bed29c0800000000000000
+      internalID: -3950242308836661541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f08082d877710e0800000000000000
+      internalID: -2299237636603638011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea46e33eb69ac4d10800000000000000
+      internalID: 2111248606169031854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac55feadb51b89230800000000000000
+      internalID: 3645858906429674954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340515b5b4f820450800000000000000
+      internalID: 6053558402956742723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e42b84f10046820800000000000000
+      internalID: 2910451393551814242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_000
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ef191efe1200790800000000000000
+      internalID: -7566010059817091573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_001
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3da35e00c4c86a20800000000000000
+      internalID: 3055908676324011327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_002
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bbe3191336ce4e0800000000000000
+      internalID: -1951075474016912583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_003
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db4062cc42a60c60800000000000000
+      internalID: 7784087456518786009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_004
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8cc2d7c478dde60800000000000000
+      internalID: 7988690076612479211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_005
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f41f45adf5521c90800000000000000
+      internalID: -7200598306323491594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_006
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8d13f7bf1f4a450800000000000000
+      internalID: 6099265857839552746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_007
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89e4c8b3fdf45ff0800000000000000
+      internalID: -48134472775439986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_008
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60c2af63ebb14b30800000000000000
+      internalID: 4269900507228848234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_009
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adf68caa7d27fe50800000000000000
+      internalID: 6842988163716545958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_010
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb18c80d6442e090800000000000000
+      internalID: -8006761952421864518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_011
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2622a729f62a6d440800000000000000
+      internalID: 4960330639677727330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_012
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198df27228234f690800000000000000
+      internalID: -7569369539118376815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_013
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e8650d06ffeeb00800000000000000
+      internalID: 859905370151620206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_014
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4fc6ba872b31e70800000000000000
+      internalID: 9084801104678286547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_015
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7ea236e90a912b0800000000000000
+      internalID: -5613278858411579400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_016
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d433e128a4e1bc2b0800000000000000
+      internalID: -5563319609326685363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_017
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec416da5fb0c4690800000000000000
+      internalID: -7616699719986623260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_018
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8488a1095dd298910800000000000000
+      internalID: 1840052318026500168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_019
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94124148bbddb3210800000000000000
+      internalID: 1313887513753166153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_020
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48b2e94869f3ba80800000000000000
+      internalID: -8452137849332778931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_021
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd9a7d887858a420800000000000000
+      internalID: 2641458456245738996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_022
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0792a03ab272bb120800000000000000
+      internalID: 2430579492268943728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_023
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8107ae5a189f60e40800000000000000
+      internalID: 5622455520048345112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_death_024
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5c26e659d1977d0800000000000000
+      internalID: -2920270355733756479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_hit_000
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0945bc2bce9d480800000000000000
+      internalID: -8873801338097200933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_hit_001
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f152daff210b00490800000000000000
+      internalID: -7782026560450779873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_hit_002
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f164b7ea18a32a620800000000000000
+      internalID: 2783851848320894495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_000
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee0f38d43a545ab0800000000000000
+      internalID: -5020288501598449951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_001
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ff580c76099a170800000000000000
+      internalID: 8190236172635995996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_002
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067ae7acf00fdad10800000000000000
+      internalID: 2138629348683327328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_003
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12acb9f6ae19fa90800000000000000
+      internalID: -7279753620164402660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_004
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a186ff653c3cec00800000000000000
+      internalID: 931185423168209315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_005
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c18a14930962d140800000000000000
+      internalID: 4742968821665137091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_006
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b487c35aba683d10800000000000000
+      internalID: 2105550174297752758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_007
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c427b1219473760800000000000000
+      internalID: 7437493651744377883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_008
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5c9ca145d9c89e0800000000000000
+      internalID: -1617745181580606040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_idle_009
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd08b4937a38ad840800000000000000
+      internalID: 5249653069897760988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58cecd3f356f2ce0800000000000000
+      internalID: -1427811234558850977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6e0e8cddc8666f0800000000000000
+      internalID: -691710608568949031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b850ce0110874140800000000000000
+      internalID: 4703869146562058425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 501
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e547dec8e564730800000000000000
+      internalID: 3982974879828041352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 632
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957e16bbf19aed0e0800000000000000
+      internalID: -2243169610631092391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 763
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd87d990733bcaee0800000000000000
+      internalID: -1248425947722581795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: f6_ghostseraphim_run_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 894
+        width: 130
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d47279590d24ad50800000000000000
+      internalID: 6747567659886474451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      f6_ghostseraphim_0: -5089850159912663542
+      f6_ghostseraphim_1: 8747314207920598715
+      f6_ghostseraphim_10: -3288795876403272331
+      f6_ghostseraphim_100: 3406424990445066721
+      f6_ghostseraphim_101: -6128762451637964224
+      f6_ghostseraphim_102: -7383468142599661685
+      f6_ghostseraphim_103: -2789015785170688515
+      f6_ghostseraphim_104: -2935741605615182191
+      f6_ghostseraphim_105: -343289321159379760
+      f6_ghostseraphim_106: -4208891268210571341
+      f6_ghostseraphim_107: -1593695062424692636
+      f6_ghostseraphim_108: -8272873452916071820
+      f6_ghostseraphim_109: -1702871766917013276
+      f6_ghostseraphim_11: -1112864090239849960
+      f6_ghostseraphim_110: 5627519996801478252
+      f6_ghostseraphim_111: -2837337665199959475
+      f6_ghostseraphim_112: 1555156078202469653
+      f6_ghostseraphim_113: 5596444773039852957
+      f6_ghostseraphim_114: -667804097634481067
+      f6_ghostseraphim_115: -6546822533757739851
+      f6_ghostseraphim_116: 5874626434962124735
+      f6_ghostseraphim_117: -5038729778508631706
+      f6_ghostseraphim_118: -3485036349120049789
+      f6_ghostseraphim_119: -6819928132790806112
+      f6_ghostseraphim_12: 3806139181268926377
+      f6_ghostseraphim_120: -491134669211670624
+      f6_ghostseraphim_121: 699684537045031255
+      f6_ghostseraphim_122: -661852837492985885
+      f6_ghostseraphim_123: 7890314018320196715
+      f6_ghostseraphim_124: 8739494489774197137
+      f6_ghostseraphim_125: 1499438137562537730
+      f6_ghostseraphim_126: -2166789209606401873
+      f6_ghostseraphim_127: 8775448004325915965
+      f6_ghostseraphim_128: 8978525826901919809
+      f6_ghostseraphim_129: 7861624469710797334
+      f6_ghostseraphim_13: -3808562372565280064
+      f6_ghostseraphim_130: 5426314835679416087
+      f6_ghostseraphim_131: -609462656932685318
+      f6_ghostseraphim_132: 252826300199997170
+      f6_ghostseraphim_133: 1270126102600197653
+      f6_ghostseraphim_134: 865145778750890643
+      f6_ghostseraphim_135: -8993749573098451664
+      f6_ghostseraphim_136: -8606399822919267184
+      f6_ghostseraphim_137: 771339483308710213
+      f6_ghostseraphim_138: 640829819347666817
+      f6_ghostseraphim_139: 3746797227702144800
+      f6_ghostseraphim_14: -3357181560482448893
+      f6_ghostseraphim_140: -3228193113810110531
+      f6_ghostseraphim_141: 3894771746765840324
+      f6_ghostseraphim_142: 6667402044351650589
+      f6_ghostseraphim_143: 5813851674831386565
+      f6_ghostseraphim_144: 50625307418356094
+      f6_ghostseraphim_145: -6818874941907773786
+      f6_ghostseraphim_146: 1158022902101986580
+      f6_ghostseraphim_147: -8346948032606219783
+      f6_ghostseraphim_148: 3516136435009633317
+      f6_ghostseraphim_149: 9081919932408370554
+      f6_ghostseraphim_15: -4897976956376408518
+      f6_ghostseraphim_150: -9105686959276833983
+      f6_ghostseraphim_151: -5737334300731285781
+      f6_ghostseraphim_152: 7341963855581194097
+      f6_ghostseraphim_153: -2363266483081845778
+      f6_ghostseraphim_154: 8984843208293388108
+      f6_ghostseraphim_155: 340923459522405924
+      f6_ghostseraphim_156: -978449199099469861
+      f6_ghostseraphim_157: -5464626043227968553
+      f6_ghostseraphim_158: 4907743583168018948
+      f6_ghostseraphim_159: -8824284683131850300
+      f6_ghostseraphim_16: 4145119502672832740
+      f6_ghostseraphim_160: 8388765915898657151
+      f6_ghostseraphim_161: 431369102214629318
+      f6_ghostseraphim_162: 7558427038977088813
+      f6_ghostseraphim_163: -5681760247846094925
+      f6_ghostseraphim_164: -1995779247803616560
+      f6_ghostseraphim_165: 817753718800188075
+      f6_ghostseraphim_166: -6248729184244910316
+      f6_ghostseraphim_167: -4578757324955195854
+      f6_ghostseraphim_168: -4540330052653097689
+      f6_ghostseraphim_169: 3687890767361065033
+      f6_ghostseraphim_17: -49541562780914840
+      f6_ghostseraphim_170: -3158132932894379869
+      f6_ghostseraphim_171: 2242125959847890493
+      f6_ghostseraphim_172: -6103084586304558384
+      f6_ghostseraphim_173: 2264405871300585895
+      f6_ghostseraphim_174: -7389633411672756650
+      f6_ghostseraphim_175: -6121610995866915577
+      f6_ghostseraphim_176: -6288731267422663311
+      f6_ghostseraphim_177: 724601141902709771
+      f6_ghostseraphim_178: 6684603829304707850
+      f6_ghostseraphim_179: 7167821867700404512
+      f6_ghostseraphim_18: -3945437154738096194
+      f6_ghostseraphim_180: -8228544761351713448
+      f6_ghostseraphim_181: 4819184874880132553
+      f6_ghostseraphim_182: -4784475711246638001
+      f6_ghostseraphim_183: -3419863408096904418
+      f6_ghostseraphim_184: -9067066166718533844
+      f6_ghostseraphim_185: -4323291611499103071
+      f6_ghostseraphim_186: -5208932085626899972
+      f6_ghostseraphim_187: 3323758635821879338
+      f6_ghostseraphim_188: -265879374349451688
+      f6_ghostseraphim_189: -4352816029145109428
+      f6_ghostseraphim_19: 6902234943387298327
+      f6_ghostseraphim_190: 6513161260181402070
+      f6_ghostseraphim_191: 6988045375274642989
+      f6_ghostseraphim_192: -5638077029335458202
+      f6_ghostseraphim_193: -4951885599218977992
+      f6_ghostseraphim_194: 2451610580861536924
+      f6_ghostseraphim_195: 4950638833058260320
+      f6_ghostseraphim_196: -3476344061254194076
+      f6_ghostseraphim_197: -6965267980825816041
+      f6_ghostseraphim_198: 8867038919313878853
+      f6_ghostseraphim_199: -4784983332215088671
+      f6_ghostseraphim_2: -1974499680389454749
+      f6_ghostseraphim_20: -6145070336180961463
+      f6_ghostseraphim_200: 8173477149295170760
+      f6_ghostseraphim_201: 4572195275156839823
+      f6_ghostseraphim_202: -2088324929054875245
+      f6_ghostseraphim_203: 2981291864294122107
+      f6_ghostseraphim_204: -8009351119525132035
+      f6_ghostseraphim_205: -1613132947170758256
+      f6_ghostseraphim_206: -7340674158684261186
+      f6_ghostseraphim_207: 2918569758669765890
+      f6_ghostseraphim_208: -7725172757383482071
+      f6_ghostseraphim_209: -2967657539003366898
+      f6_ghostseraphim_21: 2275863824903639329
+      f6_ghostseraphim_210: -547071564805618431
+      f6_ghostseraphim_211: 5152513145945383869
+      f6_ghostseraphim_212: -4258419177305354633
+      f6_ghostseraphim_213: 5657507068828122817
+      f6_ghostseraphim_214: 4348582088950620945
+      f6_ghostseraphim_215: 2225196545211277936
+      f6_ghostseraphim_216: -8756447856357254221
+      f6_ghostseraphim_217: -278227959694152138
+      f6_ghostseraphim_218: 4996940880003009895
+      f6_ghostseraphim_219: -1151607530443437968
+      f6_ghostseraphim_22: 9039102795555440381
+      f6_ghostseraphim_220: 3222506817931788009
+      f6_ghostseraphim_221: 8819242645519378766
+      f6_ghostseraphim_222: 7418503920361882652
+      f6_ghostseraphim_223: -6459529188662943185
+      f6_ghostseraphim_224: -6643342132119742720
+      f6_ghostseraphim_225: 182353360487126666
+      f6_ghostseraphim_226: -5086522803918379467
+      f6_ghostseraphim_23: -7938888866673156423
+      f6_ghostseraphim_24: 2244191327563676571
+      f6_ghostseraphim_25: 7937596866640006408
+      f6_ghostseraphim_26: 7705523557105735933
+      f6_ghostseraphim_27: 2727687067855147443
+      f6_ghostseraphim_28: -6115045449139959268
+      f6_ghostseraphim_29: 5349982794577207116
+      f6_ghostseraphim_3: 4450489836770899096
+      f6_ghostseraphim_30: 6900916313015138117
+      f6_ghostseraphim_31: 2032133201495294082
+      f6_ghostseraphim_32: 5731692055369345127
+      f6_ghostseraphim_33: 3628561225119242850
+      f6_ghostseraphim_34: 2043099495736110127
+      f6_ghostseraphim_35: 3656283987647963226
+      f6_ghostseraphim_36: -7429779479458580247
+      f6_ghostseraphim_37: -1103559593726219550
+      f6_ghostseraphim_38: 792933783602693060
+      f6_ghostseraphim_39: -5204982759582934973
+      f6_ghostseraphim_4: 2415849222793185553
+      f6_ghostseraphim_40: -1186362809531339536
+      f6_ghostseraphim_41: 7355677616703779492
+      f6_ghostseraphim_42: -8016124031540579998
+      f6_ghostseraphim_43: 9067495271197690335
+      f6_ghostseraphim_44: 1999109109138085877
+      f6_ghostseraphim_45: -6745895129998772022
+      f6_ghostseraphim_46: -6831355724825535852
+      f6_ghostseraphim_47: 149906109022477410
+      f6_ghostseraphim_48: 6477360349294665076
+      f6_ghostseraphim_49: -744380455385578051
+      f6_ghostseraphim_5: -7500470634281977443
+      f6_ghostseraphim_50: -2377013394578875129
+      f6_ghostseraphim_51: -5736623601337888000
+      f6_ghostseraphim_52: 7857270521711172119
+      f6_ghostseraphim_53: -4320724557942896275
+      f6_ghostseraphim_54: -3926564920130301058
+      f6_ghostseraphim_55: -2143280999307262726
+      f6_ghostseraphim_56: -6823424902764035889
+      f6_ghostseraphim_57: -1574902916669852937
+      f6_ghostseraphim_58: 193154977995182376
+      f6_ghostseraphim_59: 4266852305112793919
+      f6_ghostseraphim_6: -2095452985886392086
+      f6_ghostseraphim_60: 5932734704560498491
+      f6_ghostseraphim_61: 7408094320599315469
+      f6_ghostseraphim_62: -5531042695850419444
+      f6_ghostseraphim_63: 1106275609781407533
+      f6_ghostseraphim_64: 1397806563430716441
+      f6_ghostseraphim_65: -7788743843013006691
+      f6_ghostseraphim_66: 5558753587628253704
+      f6_ghostseraphim_67: 8843215384825592565
+      f6_ghostseraphim_68: -7994821846522137399
+      f6_ghostseraphim_69: 2260364882215294760
+      f6_ghostseraphim_7: 4441145008101622900
+      f6_ghostseraphim_70: -989313258768800017
+      f6_ghostseraphim_71: 8987469112310096707
+      f6_ghostseraphim_72: 2985879700648726308
+      f6_ghostseraphim_73: -1665033080417473846
+      f6_ghostseraphim_74: -3683732769143567066
+      f6_ghostseraphim_75: 715856123308696984
+      f6_ghostseraphim_76: 6837757597111885704
+      f6_ghostseraphim_77: -1345996007734460724
+      f6_ghostseraphim_78: 8854333741445040635
+      f6_ghostseraphim_79: -3262060902951883205
+      f6_ghostseraphim_8: -521801887253120161
+      f6_ghostseraphim_80: 5226356599176043301
+      f6_ghostseraphim_81: -7553115145565135026
+      f6_ghostseraphim_82: 3235879164092378807
+      f6_ghostseraphim_83: -258963233401163429
+      f6_ghostseraphim_84: -4093552310136483781
+      f6_ghostseraphim_85: 3830174023302172721
+      f6_ghostseraphim_86: 6133970288976733226
+      f6_ghostseraphim_87: 6013469926921534273
+      f6_ghostseraphim_88: 1407096499617242876
+      f6_ghostseraphim_89: 7299009899229378893
+      f6_ghostseraphim_9: 7465267285353047213
+      f6_ghostseraphim_90: -5621891428903633899
+      f6_ghostseraphim_91: 903830023603557697
+      f6_ghostseraphim_92: 5153503944233118811
+      f6_ghostseraphim_93: 462710888418821861
+      f6_ghostseraphim_94: -2464635673462002296
+      f6_ghostseraphim_95: -656558024065771052
+      f6_ghostseraphim_96: -982717921479943394
+      f6_ghostseraphim_97: 5106931817182150102
+      f6_ghostseraphim_98: -3591438655956187581
+      f6_ghostseraphim_99: 5669132628053306849
+      f6_ghostseraphim_attack_000: 4819161163399905078
+      f6_ghostseraphim_attack_001: -2880577292970663956
+      f6_ghostseraphim_attack_002: -7286515685901900409
+      f6_ghostseraphim_attack_003: 3626842951459311030
+      f6_ghostseraphim_attack_004: 3278099362496479374
+      f6_ghostseraphim_attack_005: -5864739951825141493
+      f6_ghostseraphim_attack_006: 5506825873804402474
+      f6_ghostseraphim_attack_007: -3815284712633621892
+      f6_ghostseraphim_attack_008: -7393269119945183944
+      f6_ghostseraphim_attack_009: 5305922286629898116
+      f6_ghostseraphim_attack_010: 3756824633403292812
+      f6_ghostseraphim_attack_011: 4154759134783418407
+      f6_ghostseraphim_attack_012: 4585756338837965715
+      f6_ghostseraphim_attack_013: -8662828527878586161
+      f6_ghostseraphim_attack_014: 440864151033922299
+      f6_ghostseraphim_attack_015: 6595582056844237787
+      f6_ghostseraphim_attack_016: 8007457867609610626
+      f6_ghostseraphim_attack_017: 2315751737487196929
+      f6_ghostseraphim_attack_018: -8264678537285738363
+      f6_ghostseraphim_attack_019: 7776392084923307988
+      f6_ghostseraphim_attack_020: -4836619315174852233
+      f6_ghostseraphim_attack_021: -7968863869595588887
+      f6_ghostseraphim_attack_022: 8626429678361994401
+      f6_ghostseraphim_attack_023: -2556848623349913565
+      f6_ghostseraphim_attack_024: 8578764841856180026
+      f6_ghostseraphim_attack_025: 7251034546980770129
+      f6_ghostseraphim_attack_026: -7317058945697712154
+      f6_ghostseraphim_attack_027: 5768847146594788283
+      f6_ghostseraphim_attack_028: -3121112224692636634
+      f6_ghostseraphim_attack_029: 1637206794265214219
+      f6_ghostseraphim_attack_030: 2165632745558227006
+      f6_ghostseraphim_attack_031: -832847108904665024
+      f6_ghostseraphim_attack_032: 7015691503046326164
+      f6_ghostseraphim_attack_033: -2020949778534074946
+      f6_ghostseraphim_attack_034: 816416747673902717
+      f6_ghostseraphim_attack_035: 7247015079255282257
+      f6_ghostseraphim_attack_036: -3682934480819914448
+      f6_ghostseraphim_attack_037: 8938645051584461302
+      f6_ghostseraphim_attack_038: 7532059491807353793
+      f6_ghostseraphim_attack_039: 8456147098382214919
+      f6_ghostseraphim_breathing_000: 5908898322024702693
+      f6_ghostseraphim_breathing_001: -8374641431118173478
+      f6_ghostseraphim_breathing_002: 4398550744143482350
+      f6_ghostseraphim_breathing_003: 2415890405313083768
+      f6_ghostseraphim_breathing_004: -4997339725134938296
+      f6_ghostseraphim_breathing_005: 6370733425110842076
+      f6_ghostseraphim_breathing_006: 7878232907661483082
+      f6_ghostseraphim_breathing_007: -8663777976197067000
+      f6_ghostseraphim_breathing_008: -3950242308836661541
+      f6_ghostseraphim_breathing_009: -2299237636603638011
+      f6_ghostseraphim_breathing_010: 2111248606169031854
+      f6_ghostseraphim_breathing_011: 3645858906429674954
+      f6_ghostseraphim_breathing_012: 6053558402956742723
+      f6_ghostseraphim_breathing_013: 2910451393551814242
+      f6_ghostseraphim_death_000: -7566010059817091573
+      f6_ghostseraphim_death_001: 3055908676324011327
+      f6_ghostseraphim_death_002: -1951075474016912583
+      f6_ghostseraphim_death_003: 7784087456518786009
+      f6_ghostseraphim_death_004: 7988690076612479211
+      f6_ghostseraphim_death_005: -7200598306323491594
+      f6_ghostseraphim_death_006: 6099265857839552746
+      f6_ghostseraphim_death_007: -48134472775439986
+      f6_ghostseraphim_death_008: 4269900507228848234
+      f6_ghostseraphim_death_009: 6842988163716545958
+      f6_ghostseraphim_death_010: -8006761952421864518
+      f6_ghostseraphim_death_011: 4960330639677727330
+      f6_ghostseraphim_death_012: -7569369539118376815
+      f6_ghostseraphim_death_013: 859905370151620206
+      f6_ghostseraphim_death_014: 9084801104678286547
+      f6_ghostseraphim_death_015: -5613278858411579400
+      f6_ghostseraphim_death_016: -5563319609326685363
+      f6_ghostseraphim_death_017: -7616699719986623260
+      f6_ghostseraphim_death_018: 1840052318026500168
+      f6_ghostseraphim_death_019: 1313887513753166153
+      f6_ghostseraphim_death_020: -8452137849332778931
+      f6_ghostseraphim_death_021: 2641458456245738996
+      f6_ghostseraphim_death_022: 2430579492268943728
+      f6_ghostseraphim_death_023: 5622455520048345112
+      f6_ghostseraphim_death_024: -2920270355733756479
+      f6_ghostseraphim_hit_000: -8873801338097200933
+      f6_ghostseraphim_hit_001: -7782026560450779873
+      f6_ghostseraphim_hit_002: 2783851848320894495
+      f6_ghostseraphim_idle_000: -5020288501598449951
+      f6_ghostseraphim_idle_001: 8190236172635995996
+      f6_ghostseraphim_idle_002: 2138629348683327328
+      f6_ghostseraphim_idle_003: -7279753620164402660
+      f6_ghostseraphim_idle_004: 931185423168209315
+      f6_ghostseraphim_idle_005: 4742968821665137091
+      f6_ghostseraphim_idle_006: 2105550174297752758
+      f6_ghostseraphim_idle_007: 7437493651744377883
+      f6_ghostseraphim_idle_008: -1617745181580606040
+      f6_ghostseraphim_idle_009: 5249653069897760988
+      f6_ghostseraphim_run_000: -1427811234558850977
+      f6_ghostseraphim_run_001: -691710608568949031
+      f6_ghostseraphim_run_002: 4703869146562058425
+      f6_ghostseraphim_run_003: 3982974879828041352
+      f6_ghostseraphim_run_004: -2243169610631092391
+      f6_ghostseraphim_run_005: -1248425947722581795
+      f6_ghostseraphim_run_006: 6747567659886474451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

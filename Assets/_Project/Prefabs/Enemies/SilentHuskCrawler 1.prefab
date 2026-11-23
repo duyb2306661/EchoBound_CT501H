@@ -171,6 +171,7 @@ MonoBehaviour:
   patrolSpeed: 1.6
   patrolHalfRange: 2.5
   startFacingRight: 0
+  sourceFacesRight: 0
   turnDelay: 0.18
   groundLayer:
     serializedVersion: 2

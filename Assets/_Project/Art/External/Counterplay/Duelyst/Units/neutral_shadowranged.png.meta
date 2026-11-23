@@ -1,0 +1,1973 @@
+fileFormatVersion: 2
+guid: b81c42c82b9442b4c8801e39f8080f91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5480785132556105890
+    second: neutral_shadowranged_0
+  - first:
+      213: 469480205456488302
+    second: neutral_shadowranged_1
+  - first:
+      213: 5015107832830962351
+    second: neutral_shadowranged_2
+  - first:
+      213: -333961099928707251
+    second: neutral_shadowranged_3
+  - first:
+      213: 3727583993374254842
+    second: neutral_shadowranged_4
+  - first:
+      213: 1940831279535496884
+    second: neutral_shadowranged_5
+  - first:
+      213: -9153867220406214913
+    second: neutral_shadowranged_6
+  - first:
+      213: 4187446584915094381
+    second: neutral_shadowranged_7
+  - first:
+      213: -6008268868403480332
+    second: neutral_shadowranged_8
+  - first:
+      213: -3164521998919305547
+    second: neutral_shadowranged_9
+  - first:
+      213: 4482917160863109702
+    second: neutral_shadowranged_10
+  - first:
+      213: -150039898133813337
+    second: neutral_shadowranged_11
+  - first:
+      213: -7450843128111697861
+    second: neutral_shadowranged_12
+  - first:
+      213: -3208118717823072280
+    second: neutral_shadowranged_13
+  - first:
+      213: -3222175986886877092
+    second: neutral_shadowranged_14
+  - first:
+      213: 2304534402641859510
+    second: neutral_shadowranged_15
+  - first:
+      213: -1268646134438704000
+    second: neutral_shadowranged_16
+  - first:
+      213: 564307987363907744
+    second: neutral_shadowranged_17
+  - first:
+      213: -4947060985456835931
+    second: neutral_shadowranged_18
+  - first:
+      213: -385446816375402704
+    second: neutral_shadowranged_19
+  - first:
+      213: -2456426114087912587
+    second: neutral_shadowranged_20
+  - first:
+      213: -5165252431527143804
+    second: neutral_shadowranged_21
+  - first:
+      213: 7568676344561592804
+    second: neutral_shadowranged_22
+  - first:
+      213: 922172547453925518
+    second: neutral_shadowranged_23
+  - first:
+      213: -5922015170321635144
+    second: neutral_shadowranged_24
+  - first:
+      213: 775261152568682315
+    second: neutral_shadowranged_25
+  - first:
+      213: 4311471185698046856
+    second: neutral_shadowranged_26
+  - first:
+      213: -8210219982580375738
+    second: neutral_shadowranged_27
+  - first:
+      213: -8172014210832465467
+    second: neutral_shadowranged_28
+  - first:
+      213: 8423464861534185435
+    second: neutral_shadowranged_29
+  - first:
+      213: -8635473032449795159
+    second: neutral_shadowranged_30
+  - first:
+      213: -6811867865916041938
+    second: neutral_shadowranged_31
+  - first:
+      213: -9034596122911959535
+    second: neutral_shadowranged_32
+  - first:
+      213: 2208331470095673068
+    second: neutral_shadowranged_33
+  - first:
+      213: -5244780917550339878
+    second: neutral_shadowranged_34
+  - first:
+      213: 6337024843039515776
+    second: neutral_shadowranged_35
+  - first:
+      213: 2928670282737740701
+    second: neutral_shadowranged_36
+  - first:
+      213: -1717516024196941670
+    second: neutral_shadowranged_37
+  - first:
+      213: 1279573950236464093
+    second: neutral_shadowranged_38
+  - first:
+      213: -5121086093403084751
+    second: neutral_shadowranged_39
+  - first:
+      213: -1854894187227909115
+    second: neutral_shadowranged_40
+  - first:
+      213: 2440729109342797512
+    second: neutral_shadowranged_41
+  - first:
+      213: -6658009137175859871
+    second: neutral_shadowranged_42
+  - first:
+      213: 4358275236734685115
+    second: neutral_shadowranged_43
+  - first:
+      213: -8629893835295630029
+    second: neutral_shadowranged_44
+  - first:
+      213: -4655380905405925269
+    second: neutral_shadowranged_45
+  - first:
+      213: 5214999627469232172
+    second: neutral_shadowranged_46
+  - first:
+      213: 5120711574430925001
+    second: neutral_shadowranged_47
+  - first:
+      213: 9037094485239730250
+    second: neutral_shadowranged_48
+  - first:
+      213: -4983992411166203673
+    second: neutral_shadowranged_49
+  - first:
+      213: -6857052078048421216
+    second: neutral_shadowranged_50
+  - first:
+      213: 5082121683889685972
+    second: neutral_shadowranged_51
+  - first:
+      213: -8674793309440324891
+    second: neutral_shadowranged_52
+  - first:
+      213: 6868457644577528818
+    second: neutral_shadowranged_53
+  - first:
+      213: -19190031068646721
+    second: neutral_shadowranged_54
+  - first:
+      213: -2729018118019005842
+    second: neutral_shadowranged_55
+  - first:
+      213: 3238820806822676769
+    second: neutral_shadowranged_56
+  - first:
+      213: -1324353152692205525
+    second: neutral_shadowranged_57
+  - first:
+      213: 3493223576088694283
+    second: neutral_shadowranged_58
+  - first:
+      213: 4719838640696223049
+    second: neutral_shadowranged_59
+  - first:
+      213: -7160897558153387709
+    second: neutral_shadowranged_60
+  - first:
+      213: -7558066304821866544
+    second: neutral_shadowranged_attack_000
+  - first:
+      213: -8098114399965457135
+    second: neutral_shadowranged_attack_001
+  - first:
+      213: -1533076387009012159
+    second: neutral_shadowranged_attack_002
+  - first:
+      213: -2080896209464302144
+    second: neutral_shadowranged_attack_003
+  - first:
+      213: 2202026169965923656
+    second: neutral_shadowranged_attack_004
+  - first:
+      213: 6229058100894624374
+    second: neutral_shadowranged_attack_005
+  - first:
+      213: -2368750308719008104
+    second: neutral_shadowranged_attack_006
+  - first:
+      213: -7319025562627464273
+    second: neutral_shadowranged_attack_007
+  - first:
+      213: 7243851406268794187
+    second: neutral_shadowranged_attack_008
+  - first:
+      213: 7063674333030792339
+    second: neutral_shadowranged_attack_009
+  - first:
+      213: -7213792888664407845
+    second: neutral_shadowranged_attack_010
+  - first:
+      213: -5705502171292751236
+    second: neutral_shadowranged_attack_011
+  - first:
+      213: -1423801386550282443
+    second: neutral_shadowranged_breathing_000
+  - first:
+      213: 8467395549601057249
+    second: neutral_shadowranged_breathing_001
+  - first:
+      213: 7244617187990111175
+    second: neutral_shadowranged_breathing_002
+  - first:
+      213: -3617229559577049022
+    second: neutral_shadowranged_breathing_003
+  - first:
+      213: 5629999760408485267
+    second: neutral_shadowranged_breathing_004
+  - first:
+      213: 4836389987264010961
+    second: neutral_shadowranged_breathing_005
+  - first:
+      213: 7365901485856358485
+    second: neutral_shadowranged_breathing_006
+  - first:
+      213: 35901325646416989
+    second: neutral_shadowranged_breathing_007
+  - first:
+      213: 7160444870905904217
+    second: neutral_shadowranged_breathing_008
+  - first:
+      213: -5416499394976730067
+    second: neutral_shadowranged_breathing_009
+  - first:
+      213: -3324923896684014768
+    second: neutral_shadowranged_breathing_010
+  - first:
+      213: -257757752447054161
+    second: neutral_shadowranged_breathing_011
+  - first:
+      213: 1485882641485937097
+    second: neutral_shadowranged_breathing_012
+  - first:
+      213: -91093275115711944
+    second: neutral_shadowranged_breathing_013
+  - first:
+      213: -2707662722887234155
+    second: neutral_shadowranged_death_000
+  - first:
+      213: -1398862587603008407
+    second: neutral_shadowranged_death_001
+  - first:
+      213: -5040648536520641586
+    second: neutral_shadowranged_death_002
+  - first:
+      213: 5461086283118146937
+    second: neutral_shadowranged_death_003
+  - first:
+      213: 2183733163774629937
+    second: neutral_shadowranged_death_004
+  - first:
+      213: 3248583716144786589
+    second: neutral_shadowranged_death_005
+  - first:
+      213: 4378387110713125974
+    second: neutral_shadowranged_death_006
+  - first:
+      213: -6012311295279525085
+    second: neutral_shadowranged_death_007
+  - first:
+      213: -7505566302039464677
+    second: neutral_shadowranged_death_008
+  - first:
+      213: 8685143157029371670
+    second: neutral_shadowranged_hit_000
+  - first:
+      213: 6115586390378976116
+    second: neutral_shadowranged_hit_001
+  - first:
+      213: 8710772139746265684
+    second: neutral_shadowranged_hit_002
+  - first:
+      213: -649601363723497628
+    second: neutral_shadowranged_idle_000
+  - first:
+      213: 3001075846399042276
+    second: neutral_shadowranged_idle_001
+  - first:
+      213: -1415555537878684234
+    second: neutral_shadowranged_idle_002
+  - first:
+      213: -3225400270913706991
+    second: neutral_shadowranged_idle_003
+  - first:
+      213: 5035032574554604151
+    second: neutral_shadowranged_idle_004
+  - first:
+      213: -5519741017834922220
+    second: neutral_shadowranged_idle_005
+  - first:
+      213: 6589460017795511451
+    second: neutral_shadowranged_idle_006
+  - first:
+      213: -4968657494751487602
+    second: neutral_shadowranged_idle_007
+  - first:
+      213: -3760377727499357733
+    second: neutral_shadowranged_idle_008
+  - first:
+      213: -9061399028152266252
+    second: neutral_shadowranged_idle_009
+  - first:
+      213: 2894710584942159026
+    second: neutral_shadowranged_idle_010
+  - first:
+      213: -6488354583216672532
+    second: neutral_shadowranged_idle_011
+  - first:
+      213: -5281392373299494094
+    second: neutral_shadowranged_run_000
+  - first:
+      213: 7930303021001861662
+    second: neutral_shadowranged_run_001
+  - first:
+      213: -4270566691065402254
+    second: neutral_shadowranged_run_002
+  - first:
+      213: -2793891983945558974
+    second: neutral_shadowranged_run_003
+  - first:
+      213: 7310953256862445295
+    second: neutral_shadowranged_run_004
+  - first:
+      213: -5947946768327650858
+    second: neutral_shadowranged_run_005
+  - first:
+      213: -2015296571859196022
+    second: neutral_shadowranged_run_006
+  - first:
+      213: 7494467053492325893
+    second: neutral_shadowranged_run_007
+  - first:
+      213: 2117046004245731159
+    second: neutral_shadowranged_run_008
+  - first:
+      213: 1112721083035034966
+    second: neutral_shadowranged_run_009
+  - first:
+      213: -257910654364959846
+    second: neutral_shadowranged_run_010
+  - first:
+      213: -5813761571729726616
+    second: neutral_shadowranged_run_011
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df4e387dba5c1790800000000000000
+      internalID: -7558066304821866544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_001
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115559fdbd7bd9f80800000000000000
+      internalID: -8098114399965457135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_002
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ed9ca062b69bae0800000000000000
+      internalID: -1533076387009012159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_003
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c56c6c2ceb2f13e0800000000000000
+      internalID: -2080896209464302144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_004
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dceee722b2f8e10800000000000000
+      internalID: 2202026169965923656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_005
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ae71df65f027650800000000000000
+      internalID: 6229058100894624374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_006
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896e437f422802fd0800000000000000
+      internalID: -2368750308719008104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_007
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3269557099d6a90800000000000000
+      internalID: -7319025562627464273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_008
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b458d547974578460800000000000000
+      internalID: 7243851406268794187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_009
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c38558166370260800000000000000
+      internalID: 7063674333030792339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_010
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd04beb869573eb90800000000000000
+      internalID: -7213792888664407845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_attack_011
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a20e6110cf1d0b0800000000000000
+      internalID: -5705502171292751236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_000
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53736fbbe24ad3ce0800000000000000
+      internalID: -1423801386550282443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_001
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9c1b2e36b328570800000000000000
+      internalID: 8467395549601057249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_002
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c307d7e2fc0a8460800000000000000
+      internalID: 7244617187990111175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_003
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2480e5661e40dcdc0800000000000000
+      internalID: -3617229559577049022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_004
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d9eacf3f6c12e40800000000000000
+      internalID: 5629999760408485267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_005
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da9022b11f4e1340800000000000000
+      internalID: 4836389987264010961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_006
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5508dfa0060f83660800000000000000
+      internalID: 7365901485856358485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_007
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cce12c01c8f7000800000000000000
+      internalID: 35901325646416989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_008
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c3d142ca20f5360800000000000000
+      internalID: 7160444870905904217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_009
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d243b448f7ab4d4b0800000000000000
+      internalID: -5416499394976730067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_010
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05311f8055f7bd1d0800000000000000
+      internalID: -3324923896684014768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_011
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae4a4790b24c6cf0800000000000000
+      internalID: -257757752447054161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_012
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c930bfc36aee9410800000000000000
+      internalID: 1485882641485937097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_breathing_013
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8321d4f162f5cbef0800000000000000
+      internalID: -91093275115711944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d4dbe69137c6ad0800000000000000
+      internalID: -2707662722887234155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_001
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964c65853ed369ce0800000000000000
+      internalID: -1398862587603008407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_002
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3381fccd40c0ab0800000000000000
+      internalID: -5040648536520641586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_003
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975f3095a0da9cb40800000000000000
+      internalID: 5461086283118146937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_004
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138d6071ebd2e4e10800000000000000
+      internalID: 2183733163774629937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_005
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cade79da9451d20800000000000000
+      internalID: 3248583716144786589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_006
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c643721e723cc30800000000000000
+      internalID: 4378387110713125974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_007
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3239bc54bbaff8ca0800000000000000
+      internalID: -6012311295279525085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_death_008
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15abc8e63fd6d790800000000000000
+      internalID: -7505566302039464677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_hit_000
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f762a7fa3d78870800000000000000
+      internalID: 8685143157029371670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_hit_001
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47390c79b6deed450800000000000000
+      internalID: 6115586390378976116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_hit_002
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a02f40c11e2e870800000000000000
+      internalID: 8710772139746265684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_000
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fc6ad50072cf6f0800000000000000
+      internalID: -649601363723497628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_001
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2ae98f496f5a920800000000000000
+      internalID: 3001075846399042276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_002
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd67ecfcbfea5ce0800000000000000
+      internalID: -1415555537878684234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_003
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1146db1ea831d33d0800000000000000
+      internalID: -3225400270913706991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_004
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77209d6237700e540800000000000000
+      internalID: 5035032574554604151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_005
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fdbc30ac0f563b0800000000000000
+      internalID: -5519741017834922220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_006
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94375649f6727b50800000000000000
+      internalID: 6589460017795511451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_007
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8951c66558cb0bb0800000000000000
+      internalID: -4968657494751487602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_008
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd13c13516470dbc0800000000000000
+      internalID: -3760377727499357733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_009
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f11aeed7917f3280800000000000000
+      internalID: -9061399028152266252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_010
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b46a0fa0f31c2820800000000000000
+      internalID: 2894710584942159026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_idle_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 53
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0b79222ebb4f5a0800000000000000
+      internalID: -6488354583216672532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233c6065e99b4b6b0800000000000000
+      internalID: -5281392373299494094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ae500c4981e0e60800000000000000
+      internalID: 7930303021001861662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c6e6d8836ebb4c0800000000000000
+      internalID: -4270566691065402254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2441d141b0a1a39d0800000000000000
+      internalID: -2793891983945558974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 458
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee65c48049b57560800000000000000
+      internalID: 7310953256862445295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 539
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1d5e28de5a47da0800000000000000
+      internalID: -5947946768327650858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a872545027a3804e0800000000000000
+      internalID: -2015296571859196022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e4748e312b10860800000000000000
+      internalID: 7494467053492325893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 701
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7571a30df12416d10800000000000000
+      internalID: 2117046004245731159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 782
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6552468fded217f00800000000000000
+      internalID: 1112721083035034966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bb9c650a7bb6cf0800000000000000
+      internalID: -257910654364959846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_shadowranged_run_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 944
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863ab3437ae515fa0800000000000000
+      internalID: -5813761571729726616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neutral_shadowranged_0: 5480785132556105890
+      neutral_shadowranged_1: 469480205456488302
+      neutral_shadowranged_10: 4482917160863109702
+      neutral_shadowranged_11: -150039898133813337
+      neutral_shadowranged_12: -7450843128111697861
+      neutral_shadowranged_13: -3208118717823072280
+      neutral_shadowranged_14: -3222175986886877092
+      neutral_shadowranged_15: 2304534402641859510
+      neutral_shadowranged_16: -1268646134438704000
+      neutral_shadowranged_17: 564307987363907744
+      neutral_shadowranged_18: -4947060985456835931
+      neutral_shadowranged_19: -385446816375402704
+      neutral_shadowranged_2: 5015107832830962351
+      neutral_shadowranged_20: -2456426114087912587
+      neutral_shadowranged_21: -5165252431527143804
+      neutral_shadowranged_22: 7568676344561592804
+      neutral_shadowranged_23: 922172547453925518
+      neutral_shadowranged_24: -5922015170321635144
+      neutral_shadowranged_25: 775261152568682315
+      neutral_shadowranged_26: 4311471185698046856
+      neutral_shadowranged_27: -8210219982580375738
+      neutral_shadowranged_28: -8172014210832465467
+      neutral_shadowranged_29: 8423464861534185435
+      neutral_shadowranged_3: -333961099928707251
+      neutral_shadowranged_30: -8635473032449795159
+      neutral_shadowranged_31: -6811867865916041938
+      neutral_shadowranged_32: -9034596122911959535
+      neutral_shadowranged_33: 2208331470095673068
+      neutral_shadowranged_34: -5244780917550339878
+      neutral_shadowranged_35: 6337024843039515776
+      neutral_shadowranged_36: 2928670282737740701
+      neutral_shadowranged_37: -1717516024196941670
+      neutral_shadowranged_38: 1279573950236464093
+      neutral_shadowranged_39: -5121086093403084751
+      neutral_shadowranged_4: 3727583993374254842
+      neutral_shadowranged_40: -1854894187227909115
+      neutral_shadowranged_41: 2440729109342797512
+      neutral_shadowranged_42: -6658009137175859871
+      neutral_shadowranged_43: 4358275236734685115
+      neutral_shadowranged_44: -8629893835295630029
+      neutral_shadowranged_45: -4655380905405925269
+      neutral_shadowranged_46: 5214999627469232172
+      neutral_shadowranged_47: 5120711574430925001
+      neutral_shadowranged_48: 9037094485239730250
+      neutral_shadowranged_49: -4983992411166203673
+      neutral_shadowranged_5: 1940831279535496884
+      neutral_shadowranged_50: -6857052078048421216
+      neutral_shadowranged_51: 5082121683889685972
+      neutral_shadowranged_52: -8674793309440324891
+      neutral_shadowranged_53: 6868457644577528818
+      neutral_shadowranged_54: -19190031068646721
+      neutral_shadowranged_55: -2729018118019005842
+      neutral_shadowranged_56: 3238820806822676769
+      neutral_shadowranged_57: -1324353152692205525
+      neutral_shadowranged_58: 3493223576088694283
+      neutral_shadowranged_59: 4719838640696223049
+      neutral_shadowranged_6: -9153867220406214913
+      neutral_shadowranged_60: -7160897558153387709
+      neutral_shadowranged_7: 4187446584915094381
+      neutral_shadowranged_8: -6008268868403480332
+      neutral_shadowranged_9: -3164521998919305547
+      neutral_shadowranged_attack_000: -7558066304821866544
+      neutral_shadowranged_attack_001: -8098114399965457135
+      neutral_shadowranged_attack_002: -1533076387009012159
+      neutral_shadowranged_attack_003: -2080896209464302144
+      neutral_shadowranged_attack_004: 2202026169965923656
+      neutral_shadowranged_attack_005: 6229058100894624374
+      neutral_shadowranged_attack_006: -2368750308719008104
+      neutral_shadowranged_attack_007: -7319025562627464273
+      neutral_shadowranged_attack_008: 7243851406268794187
+      neutral_shadowranged_attack_009: 7063674333030792339
+      neutral_shadowranged_attack_010: -7213792888664407845
+      neutral_shadowranged_attack_011: -5705502171292751236
+      neutral_shadowranged_breathing_000: -1423801386550282443
+      neutral_shadowranged_breathing_001: 8467395549601057249
+      neutral_shadowranged_breathing_002: 7244617187990111175
+      neutral_shadowranged_breathing_003: -3617229559577049022
+      neutral_shadowranged_breathing_004: 5629999760408485267
+      neutral_shadowranged_breathing_005: 4836389987264010961
+      neutral_shadowranged_breathing_006: 7365901485856358485
+      neutral_shadowranged_breathing_007: 35901325646416989
+      neutral_shadowranged_breathing_008: 7160444870905904217
+      neutral_shadowranged_breathing_009: -5416499394976730067
+      neutral_shadowranged_breathing_010: -3324923896684014768
+      neutral_shadowranged_breathing_011: -257757752447054161
+      neutral_shadowranged_breathing_012: 1485882641485937097
+      neutral_shadowranged_breathing_013: -91093275115711944
+      neutral_shadowranged_death_000: -2707662722887234155
+      neutral_shadowranged_death_001: -1398862587603008407
+      neutral_shadowranged_death_002: -5040648536520641586
+      neutral_shadowranged_death_003: 5461086283118146937
+      neutral_shadowranged_death_004: 2183733163774629937
+      neutral_shadowranged_death_005: 3248583716144786589
+      neutral_shadowranged_death_006: 4378387110713125974
+      neutral_shadowranged_death_007: -6012311295279525085
+      neutral_shadowranged_death_008: -7505566302039464677
+      neutral_shadowranged_hit_000: 8685143157029371670
+      neutral_shadowranged_hit_001: 6115586390378976116
+      neutral_shadowranged_hit_002: 8710772139746265684
+      neutral_shadowranged_idle_000: -649601363723497628
+      neutral_shadowranged_idle_001: 3001075846399042276
+      neutral_shadowranged_idle_002: -1415555537878684234
+      neutral_shadowranged_idle_003: -3225400270913706991
+      neutral_shadowranged_idle_004: 5035032574554604151
+      neutral_shadowranged_idle_005: -5519741017834922220
+      neutral_shadowranged_idle_006: 6589460017795511451
+      neutral_shadowranged_idle_007: -4968657494751487602
+      neutral_shadowranged_idle_008: -3760377727499357733
+      neutral_shadowranged_idle_009: -9061399028152266252
+      neutral_shadowranged_idle_010: 2894710584942159026
+      neutral_shadowranged_idle_011: -6488354583216672532
+      neutral_shadowranged_run_000: -5281392373299494094
+      neutral_shadowranged_run_001: 7930303021001861662
+      neutral_shadowranged_run_002: -4270566691065402254
+      neutral_shadowranged_run_003: -2793891983945558974
+      neutral_shadowranged_run_004: 7310953256862445295
+      neutral_shadowranged_run_005: -5947946768327650858
+      neutral_shadowranged_run_006: -2015296571859196022
+      neutral_shadowranged_run_007: 7494467053492325893
+      neutral_shadowranged_run_008: 2117046004245731159
+      neutral_shadowranged_run_009: 1112721083035034966
+      neutral_shadowranged_run_010: -257910654364959846
+      neutral_shadowranged_run_011: -5813761571729726616
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
