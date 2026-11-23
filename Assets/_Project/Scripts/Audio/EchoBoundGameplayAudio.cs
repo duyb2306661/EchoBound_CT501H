@@ -65,7 +65,7 @@ public sealed class EchoBoundGameplayAudio : MonoBehaviour
         Vector2 v = playerBody.linearVelocity;
         bool dashing = player.IsDashing;
         if (dashing && !wasDashing) Play(dash, 0.85f);
-        if (!dashing && !wasDashing && v.y > 3f && lastVelocity.y < 0.6f) Play(jump, 0.55f);
+        if (!dashing && !wasDashing && v.y > 3f && lastVelocity.y < 0.6f) Play(jump, 0.16f);
         if (!dashing && lastVelocity.y < -2f && Mathf.Abs(v.y) < 0.28f) Play(land, 0.65f);
         if (!dashing && controls != null && controls.Gameplay.Attack.WasPressedThisFrame()) Play(melee, 0.48f);
         if (!dashing && Mathf.Abs(v.x) > 1.2f && Mathf.Abs(v.y) < 0.35f)
