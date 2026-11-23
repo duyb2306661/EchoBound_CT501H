@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: c37468579c218c94f9920a8cb43aeef1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1058694838994282270
+    second: SPR_BellKeeper_Atlas_0
+  - first:
+      213: -4033256775517368212
+    second: SPR_BellKeeper_Atlas_1
+  - first:
+      213: 3569240140724647069
+    second: SPR_BellKeeper_Atlas_2
+  - first:
+      213: 1839248538395575291
+    second: SPR_BellKeeper_Atlas_3
+  - first:
+      213: -3907644189619170360
+    second: SPR_BellKeeper_Atlas_4
+  - first:
+      213: 127053655034032230
+    second: SPR_BellKeeper_Atlas_5
+  - first:
+      213: -296724690482521633
+    second: SPR_BellKeeper_Atlas_6
+  - first:
+      213: -889029806169372811
+    second: SPR_BellKeeper_Atlas_7
+  - first:
+      213: 5380434581323421678
+    second: SPR_BellKeeper_Atlas_8
+  - first:
+      213: 4914485830559090108
+    second: SPR_BellKeeper_Atlas_9
+  - first:
+      213: -7713270640821329290
+    second: SPR_BellKeeper_Atlas_10
+  - first:
+      213: 1820035871377620725
+    second: SPR_BellKeeper_Atlas_11
+  - first:
+      213: -511190092017821516
+    second: SPR_BellKeeper_Atlas_12
+  - first:
+      213: -6077180237517660144
+    second: SPR_BellKeeper_Atlas_13
+  - first:
+      213: 4330968174255237844
+    second: SPR_BellKeeper_Atlas_14
+  - first:
+      213: -4910719678344105726
+    second: SPR_BellKeeper_Atlas_15
+  - first:
+      213: 6106468824183977905
+    second: SPR_BellKeeper_Atlas_16
+  - first:
+      213: -109815420422820396
+    second: SPR_BellKeeper_Atlas_17
+  - first:
+      213: 3144885098867232583
+    second: SPR_BellKeeper_Atlas_18
+  - first:
+      213: -3166452253961695472
+    second: SPR_BellKeeper_Atlas_19
+  - first:
+      213: -6602763282079554116
+    second: SPR_BellKeeper_Atlas_20
+  - first:
+      213: -2028151713777533601
+    second: SPR_BellKeeper_Atlas_21
+  - first:
+      213: 7542098055761733123
+    second: SPR_BellKeeper_Atlas_22
+  - first:
+      213: 2475878041588344109
+    second: SPR_BellKeeper_Atlas_23
+  - first:
+      213: -6489806498138580484
+    second: SPR_BellKeeper_Atlas_24
+  - first:
+      213: -8671285895342552654
+    second: SPR_BellKeeper_Atlas_25
+  - first:
+      213: 8009120560855104445
+    second: SPR_BellKeeper_Atlas_26
+  - first:
+      213: 8112138043485441205
+    second: SPR_BellKeeper_Atlas_27
+  - first:
+      213: 1295676119697677180
+    second: SPR_BellKeeper_Atlas_28
+  - first:
+      213: -1748408695113935576
+    second: SPR_BellKeeper_Atlas_29
+  - first:
+      213: -3776684764111859329
+    second: SPR_BellKeeper_Atlas_30
+  - first:
+      213: -9090002842753756528
+    second: SPR_BellKeeper_Atlas_31
+  - first:
+      213: 7000914265384440801
+    second: SPR_BellKeeper_Atlas_32
+  - first:
+      213: 3802976076493494961
+    second: SPR_BellKeeper_Atlas_33
+  - first:
+      213: -8765727289467441917
+    second: SPR_BellKeeper_Atlas_34
+  - first:
+      213: 4975361219149671925
+    second: SPR_BellKeeper_Atlas_35
+  - first:
+      213: -198913099369048646
+    second: SPR_BellKeeper_Atlas_36
+  - first:
+      213: -7861821680541421926
+    second: SPR_BellKeeper_Atlas_37
+  - first:
+      213: 6776837839111190924
+    second: SPR_BellKeeper_Atlas_38
+  - first:
+      213: -6430760761584275960
+    second: SPR_BellKeeper_Atlas_39
+  - first:
+      213: -7166263032276008194
+    second: SPR_BellKeeper_Atlas_40
+  - first:
+      213: 5883224849831117869
+    second: SPR_BellKeeper_Atlas_41
+  - first:
+      213: -6099051456462836757
+    second: SPR_BellKeeper_Atlas_42
+  - first:
+      213: -5698772732182639756
+    second: SPR_BellKeeper_Atlas_43
+  - first:
+      213: -2053589142368426564
+    second: SPR_BellKeeper_Atlas_44
+  - first:
+      213: -6010688967834656849
+    second: SPR_BellKeeper_Atlas_45
+  - first:
+      213: 378381849899208316
+    second: SPR_BellKeeper_Atlas_46
+  - first:
+      213: 7169082345534446189
+    second: SPR_BellKeeper_Atlas_47
+  - first:
+      213: 717246997167009244
+    second: SPR_BellKeeper_Atlas_48
+  - first:
+      213: -3298151863967175872
+    second: SPR_BellKeeper_Atlas_49
+  - first:
+      213: -7823050153140934777
+    second: SPR_BellKeeper_Atlas_50
+  - first:
+      213: -7343025592941857962
+    second: SPR_BellKeeper_Atlas_51
+  - first:
+      213: -6570858845240626796
+    second: SPR_BellKeeper_Atlas_52
+  - first:
+      213: -1477993160901186190
+    second: SPR_BellKeeper_Atlas_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 819
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e172bcbc85d31be00800000000000000
+      internalID: 1058694838994282270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 819
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60995fe45ef608c0800000000000000
+      internalID: -4033256775517368212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 819
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9435f15ffc788130800000000000000
+      internalID: 3569240140724647069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf389b80dc2568910800000000000000
+      internalID: 1839248538395575291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c35129205245c9c0800000000000000
+      internalID: -3907644189619170360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 770
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660f7b740a263c100800000000000000
+      internalID: 127053655034032230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 721
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd993b35772d1ebf0800000000000000
+      internalID: -296724690482521633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 721
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5774a800a1889a3f0800000000000000
+      internalID: -889029806169372811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 721
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee79205beb42baa40800000000000000
+      internalID: 5380434581323421678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 673
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb54a2823d2c33440800000000000000
+      internalID: 4914485830559090108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 673
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67225650835f4f490800000000000000
+      internalID: -7713270640821329290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 667
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe7ee76bf0124910800000000000000
+      internalID: 1820035871377620725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b81498d153e7e8f0800000000000000
+      internalID: -511190092017821516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 613
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0106cb2b5c489aba0800000000000000
+      internalID: -6077180237517660144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da6108ab90ba1c30800000000000000
+      internalID: 4330968174255237844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 559
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20177cc787e99dbb0800000000000000
+      internalID: -4910719678344105726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 559
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7bb79ca098eb450800000000000000
+      internalID: 6106468824183977905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 559
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd66daf47bd97ef0800000000000000
+      internalID: -109815420422820396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 505
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f8669c550e4ab20800000000000000
+      internalID: 3144885098867232583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 505
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fc06c93708e04d0800000000000000
+      internalID: -3166452253961695472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 506
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5e7a327c54e54a0800000000000000
+      internalID: -6602763282079554116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 461
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5db0bd03ce8ad3e0800000000000000
+      internalID: -2028151713777533601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 461
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306a7d2d83aeaa860800000000000000
+      internalID: 7542098055761733123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 461
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25201806f51c5220800000000000000
+      internalID: 2475878041588344109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 373
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf99d69df539fe5a0800000000000000
+      internalID: -6489806498138580484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 417
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9804eab6769a780800000000000000
+      internalID: -8671285895342552654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 373
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbbb0947bc162f60800000000000000
+      internalID: 8009120560855104445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 417
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcc1e2129a149070800000000000000
+      internalID: 8112138043485441205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 417
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b598ae09a2bf110800000000000000
+      internalID: 1295676119697677180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 373
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82597852e876cb7e0800000000000000
+      internalID: -1748408695113935576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 329
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f719b7e7735869bc0800000000000000
+      internalID: -3776684764111859329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 329
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0921f5e4392d9d180800000000000000
+      internalID: -9090002842753756528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 329
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e354339e6e382160800000000000000
+      internalID: 7000914265384440801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba14b0b792e6c430800000000000000
+      internalID: 3802976076493494961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 285
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d68591971e95680800000000000000
+      internalID: -8765727289467441917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdaba01ba80c0540800000000000000
+      internalID: 4975361219149671925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 241
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab59fea07915d3df0800000000000000
+      internalID: -198913099369048646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 241
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e2dd3d5d235e290800000000000000
+      internalID: -7861821680541421926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 241
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89f5a40c1a2c0e50800000000000000
+      internalID: 6776837839111190924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 197
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80eaf32b82951c6a0800000000000000
+      internalID: -6430760761584275960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 198
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2cc2a9db15c8c90800000000000000
+      internalID: -7166263032276008194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 193
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d244feb84d965a150800000000000000
+      internalID: 5883224849831117869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb24b6b301db5ba0800000000000000
+      internalID: -6099051456462836757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b429ab464e9e0b0800000000000000
+      internalID: -5698772732182639756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 145
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5e78e2e8f2083e0800000000000000
+      internalID: -2053589142368426564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf1bd0da3eb59ca0800000000000000
+      internalID: -6010688967834656849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e82b8a948404500800000000000000
+      internalID: 378381849899208316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ada1be862bd7360800000000000000
+      internalID: 7169082345534446189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 49
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddea52085c24f900800000000000000
+      internalID: 717246997167009244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 49
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ba1f4aa5c9a32d0800000000000000
+      internalID: -3298151863967175872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 49
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78728f18551fe6390800000000000000
+      internalID: -7823050153140934777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6533914d025581a90800000000000000
+      internalID: -7343025592941857962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f234b1be9fc4a0800000000000000
+      internalID: -6570858845240626796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_BellKeeper_Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d27080d0d1d7be0800000000000000
+      internalID: -1477993160901186190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_BellKeeper_Atlas_0: 1058694838994282270
+      SPR_BellKeeper_Atlas_1: -4033256775517368212
+      SPR_BellKeeper_Atlas_10: -7713270640821329290
+      SPR_BellKeeper_Atlas_11: 1820035871377620725
+      SPR_BellKeeper_Atlas_12: -511190092017821516
+      SPR_BellKeeper_Atlas_13: -6077180237517660144
+      SPR_BellKeeper_Atlas_14: 4330968174255237844
+      SPR_BellKeeper_Atlas_15: -4910719678344105726
+      SPR_BellKeeper_Atlas_16: 6106468824183977905
+      SPR_BellKeeper_Atlas_17: -109815420422820396
+      SPR_BellKeeper_Atlas_18: 3144885098867232583
+      SPR_BellKeeper_Atlas_19: -3166452253961695472
+      SPR_BellKeeper_Atlas_2: 3569240140724647069
+      SPR_BellKeeper_Atlas_20: -6602763282079554116
+      SPR_BellKeeper_Atlas_21: -2028151713777533601
+      SPR_BellKeeper_Atlas_22: 7542098055761733123
+      SPR_BellKeeper_Atlas_23: 2475878041588344109
+      SPR_BellKeeper_Atlas_24: -6489806498138580484
+      SPR_BellKeeper_Atlas_25: -8671285895342552654
+      SPR_BellKeeper_Atlas_26: 8009120560855104445
+      SPR_BellKeeper_Atlas_27: 8112138043485441205
+      SPR_BellKeeper_Atlas_28: 1295676119697677180
+      SPR_BellKeeper_Atlas_29: -1748408695113935576
+      SPR_BellKeeper_Atlas_3: 1839248538395575291
+      SPR_BellKeeper_Atlas_30: -3776684764111859329
+      SPR_BellKeeper_Atlas_31: -9090002842753756528
+      SPR_BellKeeper_Atlas_32: 7000914265384440801
+      SPR_BellKeeper_Atlas_33: 3802976076493494961
+      SPR_BellKeeper_Atlas_34: -8765727289467441917
+      SPR_BellKeeper_Atlas_35: 4975361219149671925
+      SPR_BellKeeper_Atlas_36: -198913099369048646
+      SPR_BellKeeper_Atlas_37: -7861821680541421926
+      SPR_BellKeeper_Atlas_38: 6776837839111190924
+      SPR_BellKeeper_Atlas_39: -6430760761584275960
+      SPR_BellKeeper_Atlas_4: -3907644189619170360
+      SPR_BellKeeper_Atlas_40: -7166263032276008194
+      SPR_BellKeeper_Atlas_41: 5883224849831117869
+      SPR_BellKeeper_Atlas_42: -6099051456462836757
+      SPR_BellKeeper_Atlas_43: -5698772732182639756
+      SPR_BellKeeper_Atlas_44: -2053589142368426564
+      SPR_BellKeeper_Atlas_45: -6010688967834656849
+      SPR_BellKeeper_Atlas_46: 378381849899208316
+      SPR_BellKeeper_Atlas_47: 7169082345534446189
+      SPR_BellKeeper_Atlas_48: 717246997167009244
+      SPR_BellKeeper_Atlas_49: -3298151863967175872
+      SPR_BellKeeper_Atlas_5: 127053655034032230
+      SPR_BellKeeper_Atlas_50: -7823050153140934777
+      SPR_BellKeeper_Atlas_51: -7343025592941857962
+      SPR_BellKeeper_Atlas_52: -6570858845240626796
+      SPR_BellKeeper_Atlas_53: -1477993160901186190
+      SPR_BellKeeper_Atlas_6: -296724690482521633
+      SPR_BellKeeper_Atlas_7: -889029806169372811
+      SPR_BellKeeper_Atlas_8: 5380434581323421678
+      SPR_BellKeeper_Atlas_9: 4914485830559090108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

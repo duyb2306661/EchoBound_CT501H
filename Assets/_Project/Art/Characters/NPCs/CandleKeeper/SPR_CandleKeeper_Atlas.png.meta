@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 4f9e6dc9a9af6d644a8076a5ef467c67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7139015319651524264
+    second: SPR_CandleKeeper_Atlas_0
+  - first:
+      213: 5541282561217990109
+    second: SPR_CandleKeeper_Atlas_1
+  - first:
+      213: 5974014547756192240
+    second: SPR_CandleKeeper_Atlas_2
+  - first:
+      213: -8997132695244503304
+    second: SPR_CandleKeeper_Atlas_3
+  - first:
+      213: -2578505906745975962
+    second: SPR_CandleKeeper_Atlas_4
+  - first:
+      213: 5728259844648358605
+    second: SPR_CandleKeeper_Atlas_5
+  - first:
+      213: 1968628086779704205
+    second: SPR_CandleKeeper_Atlas_6
+  - first:
+      213: 2830712890330591471
+    second: SPR_CandleKeeper_Atlas_7
+  - first:
+      213: -181621897101525738
+    second: SPR_CandleKeeper_Atlas_8
+  - first:
+      213: -2762545085718016631
+    second: SPR_CandleKeeper_Atlas_9
+  - first:
+      213: 2242725738457438320
+    second: SPR_CandleKeeper_Atlas_10
+  - first:
+      213: -1242170338555249160
+    second: SPR_CandleKeeper_Atlas_11
+  - first:
+      213: 3237633640744362738
+    second: SPR_CandleKeeper_Atlas_12
+  - first:
+      213: 9176333742614113225
+    second: SPR_CandleKeeper_Atlas_13
+  - first:
+      213: 7314849232439481599
+    second: SPR_CandleKeeper_Atlas_14
+  - first:
+      213: 1299471772520981184
+    second: SPR_CandleKeeper_Atlas_15
+  - first:
+      213: 6907254055122391645
+    second: SPR_CandleKeeper_Atlas_16
+  - first:
+      213: 727074293534739477
+    second: SPR_CandleKeeper_Atlas_17
+  - first:
+      213: 971915995478141966
+    second: SPR_CandleKeeper_Atlas_18
+  - first:
+      213: 4089510671809092286
+    second: SPR_CandleKeeper_Atlas_19
+  - first:
+      213: 616017042777602732
+    second: SPR_CandleKeeper_Atlas_20
+  - first:
+      213: 6651959463998859445
+    second: SPR_CandleKeeper_Atlas_21
+  - first:
+      213: 5613660707646142298
+    second: SPR_CandleKeeper_Atlas_22
+  - first:
+      213: -7308982444355634185
+    second: SPR_CandleKeeper_Atlas_23
+  - first:
+      213: -3123541463259995132
+    second: SPR_CandleKeeper_Atlas_24
+  - first:
+      213: -7586413737735079365
+    second: SPR_CandleKeeper_Atlas_25
+  - first:
+      213: 5590957868175408108
+    second: SPR_CandleKeeper_Atlas_26
+  - first:
+      213: 6291244165112730136
+    second: SPR_CandleKeeper_Atlas_27
+  - first:
+      213: -8348095912862725497
+    second: SPR_CandleKeeper_Atlas_28
+  - first:
+      213: 2820391304126123349
+    second: SPR_CandleKeeper_Atlas_29
+  - first:
+      213: 8291239598736543660
+    second: SPR_CandleKeeper_Atlas_30
+  - first:
+      213: 7750017614283665091
+    second: SPR_CandleKeeper_Atlas_31
+  - first:
+      213: -7965628663584309282
+    second: SPR_CandleKeeper_Atlas_32
+  - first:
+      213: 3842425526558458844
+    second: SPR_CandleKeeper_Atlas_33
+  - first:
+      213: 2542109699197433588
+    second: SPR_CandleKeeper_Atlas_34
+  - first:
+      213: -5756280893607594100
+    second: SPR_CandleKeeper_Atlas_35
+  - first:
+      213: -4412820385414337408
+    second: SPR_CandleKeeper_Atlas_36
+  - first:
+      213: -8713095442106049383
+    second: SPR_CandleKeeper_Atlas_37
+  - first:
+      213: -7334283268958518895
+    second: SPR_CandleKeeper_Atlas_38
+  - first:
+      213: -3215340926542532564
+    second: SPR_CandleKeeper_Atlas_39
+  - first:
+      213: -8302177866678719561
+    second: SPR_CandleKeeper_Atlas_40
+  - first:
+      213: -5543863836845710563
+    second: SPR_CandleKeeper_Atlas_41
+  - first:
+      213: -397814871070978100
+    second: SPR_CandleKeeper_Atlas_42
+  - first:
+      213: -4648895764999565882
+    second: SPR_CandleKeeper_Atlas_43
+  - first:
+      213: -8197269797706094055
+    second: SPR_CandleKeeper_Atlas_44
+  - first:
+      213: 8717936889279630234
+    second: SPR_CandleKeeper_Atlas_45
+  - first:
+      213: 600075198529157316
+    second: SPR_CandleKeeper_Atlas_46
+  - first:
+      213: -3466530321733097100
+    second: SPR_CandleKeeper_Atlas_47
+  - first:
+      213: -4995738998553136399
+    second: SPR_CandleKeeper_Atlas_48
+  - first:
+      213: -2739801886230371167
+    second: SPR_CandleKeeper_Atlas_49
+  - first:
+      213: 6819609202121461216
+    second: SPR_CandleKeeper_Atlas_50
+  - first:
+      213: -8060970781043492378
+    second: SPR_CandleKeeper_Atlas_51
+  - first:
+      213: -9064904150352593030
+    second: SPR_CandleKeeper_Atlas_52
+  - first:
+      213: -4476480527234538055
+    second: SPR_CandleKeeper_Atlas_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 819
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae96edeb90e21360800000000000000
+      internalID: 7139015319651524264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 819
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd0775612796ec40800000000000000
+      internalID: 5541282561217990109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 819
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1160a5496f7e250800000000000000
+      internalID: 5974014547756192240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f606e68b73c32380800000000000000
+      internalID: -8997132695244503304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bd8211a8e473cd0800000000000000
+      internalID: -2578505906745975962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 770
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc25665aafdde7f40800000000000000
+      internalID: 5728259844648358605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 721
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d837c5f80d8f15b10800000000000000
+      internalID: 1968628086779704205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 721
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe036414066b84720800000000000000
+      internalID: 2830712890330591471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 721
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61db4dbc8dfba7df0800000000000000
+      internalID: -181621897101525738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 673
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dc6c191e779a9d0800000000000000
+      internalID: -2762545085718016631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 673
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07891693d23cf1f10800000000000000
+      internalID: 2242725738457438320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 667
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd33eb88ace2cee0800000000000000
+      internalID: -1242170338555249160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f22c6d74a26eec20800000000000000
+      internalID: 3237633640744362738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 613
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbe1fcabe2e85f70800000000000000
+      internalID: 9176333742614113225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff418150f90938560800000000000000
+      internalID: 7314849232439481599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 559
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2a2c431b6a80210800000000000000
+      internalID: 1299471772520981184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 559
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5252f887fe7bdf50800000000000000
+      internalID: 6907254055122391645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 559
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cc47fb736171a00800000000000000
+      internalID: 727074293534739477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 505
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0caefdc270fc7d00800000000000000
+      internalID: 971915995478141966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 505
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba9952f94cd0c830800000000000000
+      internalID: 4089510671809092286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 506
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa78529c388c8800800000000000000
+      internalID: 616017042777602732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 461
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b823ff83e1805c50800000000000000
+      internalID: 6651959463998859445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 461
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57f0d0dbaab7ed40800000000000000
+      internalID: 5613660707646142298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 461
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbbd960137419a90800000000000000
+      internalID: -7308982444355634185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 373
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4042f21a693f6a4d0800000000000000
+      internalID: -3123541463259995132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 417
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a382b66e4a7b690800000000000000
+      internalID: -7586413737735079365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 373
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb35c61f82179d40800000000000000
+      internalID: 5590957868175408108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 417
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8121bc85c3dfe4750800000000000000
+      internalID: 6291244165112730136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 417
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a4de25ffa952c80800000000000000
+      internalID: -8348095912862725497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 373
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dc902b2fa042720800000000000000
+      internalID: 2820391304126123349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 329
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf08567c76601370800000000000000
+      internalID: 8291239598736543660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 329
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cee56675f79d8b60800000000000000
+      internalID: 7750017614283665091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 329
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf33662fe6647190800000000000000
+      internalID: -7965628663584309282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3096a88a9035530800000000000000
+      internalID: 3842425526558458844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 285
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6fcb08d43674320800000000000000
+      internalID: 2542109699197433588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87b62d76059d10b0800000000000000
+      internalID: -5756280893607594100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 241
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ca6c55d3382c2c0800000000000000
+      internalID: -4412820385414337408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 241
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c913ffbddd41780800000000000000
+      internalID: -8713095442106049383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 241
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19103afb934673a90800000000000000
+      internalID: -7334283268958518895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 197
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2038a18670d063d0800000000000000
+      internalID: -3215340926542532564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 198
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb2182973db8cc80800000000000000
+      internalID: -8302177866678719561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 193
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d136da9863d3013b0800000000000000
+      internalID: -5543863836845710563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf42738b7daa7af0800000000000000
+      internalID: -397814871070978100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd0261ceedcb7fb0800000000000000
+      internalID: -4648895764999565882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 145
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa0bbcc827d3e80800000000000000
+      internalID: -8197269797706094055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b49c349655cf870800000000000000
+      internalID: 8717936889279630234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c83ad6b635e35800800000000000000
+      internalID: 600075198529157316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4796af1f90964efc0800000000000000
+      internalID: -3466530321733097100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 49
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2bca079d19baab0800000000000000
+      internalID: -4995738998553136399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 49
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a42b4853b44af9d0800000000000000
+      internalID: -2739801886230371167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 49
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed4f6fff6e14ae50800000000000000
+      internalID: 6819609202121461216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9791398cda12090800000000000000
+      internalID: -8060970781043492378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ff44304bdf23280800000000000000
+      internalID: -9064904150352593030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_CandleKeeper_Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b56b3a8da850e1c0800000000000000
+      internalID: -4476480527234538055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_CandleKeeper_Atlas_0: 7139015319651524264
+      SPR_CandleKeeper_Atlas_1: 5541282561217990109
+      SPR_CandleKeeper_Atlas_10: 2242725738457438320
+      SPR_CandleKeeper_Atlas_11: -1242170338555249160
+      SPR_CandleKeeper_Atlas_12: 3237633640744362738
+      SPR_CandleKeeper_Atlas_13: 9176333742614113225
+      SPR_CandleKeeper_Atlas_14: 7314849232439481599
+      SPR_CandleKeeper_Atlas_15: 1299471772520981184
+      SPR_CandleKeeper_Atlas_16: 6907254055122391645
+      SPR_CandleKeeper_Atlas_17: 727074293534739477
+      SPR_CandleKeeper_Atlas_18: 971915995478141966
+      SPR_CandleKeeper_Atlas_19: 4089510671809092286
+      SPR_CandleKeeper_Atlas_2: 5974014547756192240
+      SPR_CandleKeeper_Atlas_20: 616017042777602732
+      SPR_CandleKeeper_Atlas_21: 6651959463998859445
+      SPR_CandleKeeper_Atlas_22: 5613660707646142298
+      SPR_CandleKeeper_Atlas_23: -7308982444355634185
+      SPR_CandleKeeper_Atlas_24: -3123541463259995132
+      SPR_CandleKeeper_Atlas_25: -7586413737735079365
+      SPR_CandleKeeper_Atlas_26: 5590957868175408108
+      SPR_CandleKeeper_Atlas_27: 6291244165112730136
+      SPR_CandleKeeper_Atlas_28: -8348095912862725497
+      SPR_CandleKeeper_Atlas_29: 2820391304126123349
+      SPR_CandleKeeper_Atlas_3: -8997132695244503304
+      SPR_CandleKeeper_Atlas_30: 8291239598736543660
+      SPR_CandleKeeper_Atlas_31: 7750017614283665091
+      SPR_CandleKeeper_Atlas_32: -7965628663584309282
+      SPR_CandleKeeper_Atlas_33: 3842425526558458844
+      SPR_CandleKeeper_Atlas_34: 2542109699197433588
+      SPR_CandleKeeper_Atlas_35: -5756280893607594100
+      SPR_CandleKeeper_Atlas_36: -4412820385414337408
+      SPR_CandleKeeper_Atlas_37: -8713095442106049383
+      SPR_CandleKeeper_Atlas_38: -7334283268958518895
+      SPR_CandleKeeper_Atlas_39: -3215340926542532564
+      SPR_CandleKeeper_Atlas_4: -2578505906745975962
+      SPR_CandleKeeper_Atlas_40: -8302177866678719561
+      SPR_CandleKeeper_Atlas_41: -5543863836845710563
+      SPR_CandleKeeper_Atlas_42: -397814871070978100
+      SPR_CandleKeeper_Atlas_43: -4648895764999565882
+      SPR_CandleKeeper_Atlas_44: -8197269797706094055
+      SPR_CandleKeeper_Atlas_45: 8717936889279630234
+      SPR_CandleKeeper_Atlas_46: 600075198529157316
+      SPR_CandleKeeper_Atlas_47: -3466530321733097100
+      SPR_CandleKeeper_Atlas_48: -4995738998553136399
+      SPR_CandleKeeper_Atlas_49: -2739801886230371167
+      SPR_CandleKeeper_Atlas_5: 5728259844648358605
+      SPR_CandleKeeper_Atlas_50: 6819609202121461216
+      SPR_CandleKeeper_Atlas_51: -8060970781043492378
+      SPR_CandleKeeper_Atlas_52: -9064904150352593030
+      SPR_CandleKeeper_Atlas_53: -4476480527234538055
+      SPR_CandleKeeper_Atlas_6: 1968628086779704205
+      SPR_CandleKeeper_Atlas_7: 2830712890330591471
+      SPR_CandleKeeper_Atlas_8: -181621897101525738
+      SPR_CandleKeeper_Atlas_9: -2762545085718016631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

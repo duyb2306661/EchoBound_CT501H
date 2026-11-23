@@ -41,5 +41,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Far
+    uniqueID: 1141660417
+    locked: 0
+  - name: Mid
+    uniqueID: 1141653456
+    locked: 0
+  - name: Gameplay
+    uniqueID: 1225562818
+    locked: 0
+  - name: Foreground
+    uniqueID: 410461605
+    locked: 0
   m_RenderingLayers:
   - Default

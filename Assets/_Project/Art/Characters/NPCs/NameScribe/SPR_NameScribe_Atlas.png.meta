@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 896ab8ee708c396449921bff9452d5fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7245289303208101599
+    second: SPR_NameScribe_Atlas_0
+  - first:
+      213: 253920133914511574
+    second: SPR_NameScribe_Atlas_1
+  - first:
+      213: 4664350696182304896
+    second: SPR_NameScribe_Atlas_2
+  - first:
+      213: -2400551020065501867
+    second: SPR_NameScribe_Atlas_3
+  - first:
+      213: -6416826187032024232
+    second: SPR_NameScribe_Atlas_4
+  - first:
+      213: -9035953622126083660
+    second: SPR_NameScribe_Atlas_5
+  - first:
+      213: 5355095729352234503
+    second: SPR_NameScribe_Atlas_6
+  - first:
+      213: 7417014656394572755
+    second: SPR_NameScribe_Atlas_7
+  - first:
+      213: 5723740196954426687
+    second: SPR_NameScribe_Atlas_8
+  - first:
+      213: 6875629715601731356
+    second: SPR_NameScribe_Atlas_9
+  - first:
+      213: 6742041485951622879
+    second: SPR_NameScribe_Atlas_10
+  - first:
+      213: -3067045573871557027
+    second: SPR_NameScribe_Atlas_11
+  - first:
+      213: 1109506277596412060
+    second: SPR_NameScribe_Atlas_12
+  - first:
+      213: -1365108449415037586
+    second: SPR_NameScribe_Atlas_13
+  - first:
+      213: -5580171222647897665
+    second: SPR_NameScribe_Atlas_14
+  - first:
+      213: 8204260900002426933
+    second: SPR_NameScribe_Atlas_15
+  - first:
+      213: -9192378634063118872
+    second: SPR_NameScribe_Atlas_16
+  - first:
+      213: 1950440348432908017
+    second: SPR_NameScribe_Atlas_17
+  - first:
+      213: 2393032194782173671
+    second: SPR_NameScribe_Atlas_18
+  - first:
+      213: -8661750258007818353
+    second: SPR_NameScribe_Atlas_19
+  - first:
+      213: 7791400831141324293
+    second: SPR_NameScribe_Atlas_20
+  - first:
+      213: 3435632326913129795
+    second: SPR_NameScribe_Atlas_21
+  - first:
+      213: 1394572699215403551
+    second: SPR_NameScribe_Atlas_22
+  - first:
+      213: -5585869319418940542
+    second: SPR_NameScribe_Atlas_23
+  - first:
+      213: 3532370170731666024
+    second: SPR_NameScribe_Atlas_24
+  - first:
+      213: -8195319503384094854
+    second: SPR_NameScribe_Atlas_25
+  - first:
+      213: 7527980553274274600
+    second: SPR_NameScribe_Atlas_26
+  - first:
+      213: -4154268578978011487
+    second: SPR_NameScribe_Atlas_27
+  - first:
+      213: 866052732722765760
+    second: SPR_NameScribe_Atlas_28
+  - first:
+      213: 4112506926085668928
+    second: SPR_NameScribe_Atlas_29
+  - first:
+      213: -5552185109224708070
+    second: SPR_NameScribe_Atlas_30
+  - first:
+      213: 6362369568601620160
+    second: SPR_NameScribe_Atlas_31
+  - first:
+      213: 6161500426245440204
+    second: SPR_NameScribe_Atlas_32
+  - first:
+      213: 763487159833348260
+    second: SPR_NameScribe_Atlas_33
+  - first:
+      213: 2618722494219625444
+    second: SPR_NameScribe_Atlas_34
+  - first:
+      213: 8887963409694902365
+    second: SPR_NameScribe_Atlas_35
+  - first:
+      213: -5960645837084640054
+    second: SPR_NameScribe_Atlas_36
+  - first:
+      213: 6724679163097948775
+    second: SPR_NameScribe_Atlas_37
+  - first:
+      213: -5190766207425646914
+    second: SPR_NameScribe_Atlas_38
+  - first:
+      213: 3473855426797878886
+    second: SPR_NameScribe_Atlas_39
+  - first:
+      213: 8662340071729533216
+    second: SPR_NameScribe_Atlas_40
+  - first:
+      213: 6116865717530221595
+    second: SPR_NameScribe_Atlas_41
+  - first:
+      213: -9166868612590024732
+    second: SPR_NameScribe_Atlas_42
+  - first:
+      213: 6971908460811953927
+    second: SPR_NameScribe_Atlas_43
+  - first:
+      213: -903511888257838786
+    second: SPR_NameScribe_Atlas_44
+  - first:
+      213: -1094574842644101153
+    second: SPR_NameScribe_Atlas_45
+  - first:
+      213: 1120042462355831188
+    second: SPR_NameScribe_Atlas_46
+  - first:
+      213: -4021853900551405553
+    second: SPR_NameScribe_Atlas_47
+  - first:
+      213: 7863266684334855661
+    second: SPR_NameScribe_Atlas_48
+  - first:
+      213: 8185980404404391142
+    second: SPR_NameScribe_Atlas_49
+  - first:
+      213: 50732651061699045
+    second: SPR_NameScribe_Atlas_50
+  - first:
+      213: -5651204073336710736
+    second: SPR_NameScribe_Atlas_51
+  - first:
+      213: -6211194781827378431
+    second: SPR_NameScribe_Atlas_52
+  - first:
+      213: -4571113556686002164
+    second: SPR_NameScribe_Atlas_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 819
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129f75314cf837b90800000000000000
+      internalID: -7245289303208101599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 819
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d84b47340b168300800000000000000
+      internalID: 253920133914511574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 819
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080dac1de3a1bb040800000000000000
+      internalID: 4664350696182304896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d4bcfd0978faed0800000000000000
+      internalID: -2400551020065501867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 770
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b2888a49ad2f6a0800000000000000
+      internalID: -6416826187032024232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 770
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b145422e08d99280800000000000000
+      internalID: -9035953622126083660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 721
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706504e713f115a40800000000000000
+      internalID: 5355095729352234503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 721
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3b34078878ee660800000000000000
+      internalID: 7417014656394572755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 721
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dc71a226fce6f40800000000000000
+      internalID: 5723740196954426687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 673
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1faf853cc42b6f50800000000000000
+      internalID: 6875629715601731356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 673
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fded717b20b809d50800000000000000
+      internalID: 6742041485951622879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 667
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56a37bec4aaf65d0800000000000000
+      internalID: -3067045573871557027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c983330c412c56f00800000000000000
+      internalID: 1109506277596412060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 613
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d7bb019192e0de0800000000000000
+      internalID: -1365108449415037586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 613
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1073886df3f82b0800000000000000
+      internalID: -5580171222647897665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 559
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530754d02d36bd170800000000000000
+      internalID: 8204260900002426933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 559
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edf6cbe55c1e6080800000000000000
+      internalID: -9192378634063118872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 559
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1febeebb92b511b10800000000000000
+      internalID: 1950440348432908017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 505
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e990123a12c53120800000000000000
+      internalID: 2393032194782173671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 505
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fbb4248084bc780800000000000000
+      internalID: -8661750258007818353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 506
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506acda76cd902c60800000000000000
+      internalID: 7791400831141324293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 461
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d71880661ddaf20800000000000000
+      internalID: 3435632326913129795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 461
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a113e2b748a5310800000000000000
+      internalID: 1394572699215403551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 461
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283f74ef2710b72b0800000000000000
+      internalID: -5585869319418940542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 373
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a95a974ff750130800000000000000
+      internalID: 3532370170731666024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 417
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77d5f31550644e80800000000000000
+      internalID: -8195319503384094854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 373
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82336f1ad62c87860800000000000000
+      internalID: 7527980553274274600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 417
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6e278dcb21956c0800000000000000
+      internalID: -4154268578978011487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 417
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf52b23f56d40c00800000000000000
+      internalID: 866052732722765760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_29
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 373
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0408ba1a24f821930800000000000000
+      internalID: 4112506926085668928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 329
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18a2755f0da2f2b0800000000000000
+      internalID: -5552185109224708070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 329
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce3142d96dab4850800000000000000
+      internalID: 6362369568601620160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 329
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc207cd1efb028550800000000000000
+      internalID: 6161500426245440204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_33
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a84078d683789a00800000000000000
+      internalID: 763487159833348260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 285
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e32941eb32975420800000000000000
+      internalID: 2618722494219625444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 285
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58c88371a3685b70800000000000000
+      internalID: 8887963409694902365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 241
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accb8a82138874da0800000000000000
+      internalID: -5960645837084640054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_37
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 241
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762ace8e11cd25d50800000000000000
+      internalID: 6724679163097948775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_38
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 241
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebeea4ed2a1b6f7b0800000000000000
+      internalID: -5190766207425646914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 197
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eb95bfa1d953030800000000000000
+      internalID: 3473855426797878886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_40
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 198
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02112137660d63870800000000000000
+      internalID: 8662340071729533216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 193
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c572826f873e450800000000000000
+      internalID: 6116865717530221595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_42
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7c4e3a09db8c080800000000000000
+      internalID: -9166868612590024732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_43
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 145
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707ac3d6ec131c060800000000000000
+      internalID: 6971908460811953927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 145
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e319c0289b41673f0800000000000000
+      internalID: -903511888257838786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd78e1cdaf94fc0f0800000000000000
+      internalID: -1094574842644101153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_46
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499b21e6fa03b8f00800000000000000
+      internalID: 1120042462355831188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_47
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 97
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f004d17af218f28c0800000000000000
+      internalID: -4021853900551405553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_48
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 49
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de551f5536fef1d60800000000000000
+      internalID: 7863266684334855661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_49
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 49
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec05de7ec17a9170800000000000000
+      internalID: 8185980404404391142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_50
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 49
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1eb0dc31d34b000800000000000000
+      internalID: 50732651061699045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9568f26d3e291b0800000000000000
+      internalID: -5651204073336710736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_52
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1035b6611476dc9a0800000000000000
+      internalID: -6211194781827378431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_NameScribe_Atlas_53
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0822c160742090c0800000000000000
+      internalID: -4571113556686002164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_NameScribe_Atlas_0: -7245289303208101599
+      SPR_NameScribe_Atlas_1: 253920133914511574
+      SPR_NameScribe_Atlas_10: 6742041485951622879
+      SPR_NameScribe_Atlas_11: -3067045573871557027
+      SPR_NameScribe_Atlas_12: 1109506277596412060
+      SPR_NameScribe_Atlas_13: -1365108449415037586
+      SPR_NameScribe_Atlas_14: -5580171222647897665
+      SPR_NameScribe_Atlas_15: 8204260900002426933
+      SPR_NameScribe_Atlas_16: -9192378634063118872
+      SPR_NameScribe_Atlas_17: 1950440348432908017
+      SPR_NameScribe_Atlas_18: 2393032194782173671
+      SPR_NameScribe_Atlas_19: -8661750258007818353
+      SPR_NameScribe_Atlas_2: 4664350696182304896
+      SPR_NameScribe_Atlas_20: 7791400831141324293
+      SPR_NameScribe_Atlas_21: 3435632326913129795
+      SPR_NameScribe_Atlas_22: 1394572699215403551
+      SPR_NameScribe_Atlas_23: -5585869319418940542
+      SPR_NameScribe_Atlas_24: 3532370170731666024
+      SPR_NameScribe_Atlas_25: -8195319503384094854
+      SPR_NameScribe_Atlas_26: 7527980553274274600
+      SPR_NameScribe_Atlas_27: -4154268578978011487
+      SPR_NameScribe_Atlas_28: 866052732722765760
+      SPR_NameScribe_Atlas_29: 4112506926085668928
+      SPR_NameScribe_Atlas_3: -2400551020065501867
+      SPR_NameScribe_Atlas_30: -5552185109224708070
+      SPR_NameScribe_Atlas_31: 6362369568601620160
+      SPR_NameScribe_Atlas_32: 6161500426245440204
+      SPR_NameScribe_Atlas_33: 763487159833348260
+      SPR_NameScribe_Atlas_34: 2618722494219625444
+      SPR_NameScribe_Atlas_35: 8887963409694902365
+      SPR_NameScribe_Atlas_36: -5960645837084640054
+      SPR_NameScribe_Atlas_37: 6724679163097948775
+      SPR_NameScribe_Atlas_38: -5190766207425646914
+      SPR_NameScribe_Atlas_39: 3473855426797878886
+      SPR_NameScribe_Atlas_4: -6416826187032024232
+      SPR_NameScribe_Atlas_40: 8662340071729533216
+      SPR_NameScribe_Atlas_41: 6116865717530221595
+      SPR_NameScribe_Atlas_42: -9166868612590024732
+      SPR_NameScribe_Atlas_43: 6971908460811953927
+      SPR_NameScribe_Atlas_44: -903511888257838786
+      SPR_NameScribe_Atlas_45: -1094574842644101153
+      SPR_NameScribe_Atlas_46: 1120042462355831188
+      SPR_NameScribe_Atlas_47: -4021853900551405553
+      SPR_NameScribe_Atlas_48: 7863266684334855661
+      SPR_NameScribe_Atlas_49: 8185980404404391142
+      SPR_NameScribe_Atlas_5: -9035953622126083660
+      SPR_NameScribe_Atlas_50: 50732651061699045
+      SPR_NameScribe_Atlas_51: -5651204073336710736
+      SPR_NameScribe_Atlas_52: -6211194781827378431
+      SPR_NameScribe_Atlas_53: -4571113556686002164
+      SPR_NameScribe_Atlas_6: 5355095729352234503
+      SPR_NameScribe_Atlas_7: 7417014656394572755
+      SPR_NameScribe_Atlas_8: 5723740196954426687
+      SPR_NameScribe_Atlas_9: 6875629715601731356
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

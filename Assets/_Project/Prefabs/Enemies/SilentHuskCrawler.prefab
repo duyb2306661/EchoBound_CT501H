@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 965365622275503327}
   - component: {fileID: 2114006354826634636}
   - component: {fileID: 7593552956606709860}
+  - component: {fileID: 8166379944858368594}
+  - component: {fileID: 521352717049424832}
   m_Layer: 10
   m_Name: SilentHuskCrawler
   m_TagString: Untagged
@@ -83,12 +85,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingLayerID: 1225562818
+  m_SortingLayer: 3
+  m_SortingOrder: 20
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.6392157, g: 0.6039216, b: 0.5137255, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 5f3321ee1c3859f49b9c1c0dfbaa112c, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -250,3 +252,45 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1, y: 1}
   m_Direction: 0
+--- !u!95 &8166379944858368594
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7361252607503654655}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: fdcea809ae26fce4c99f894a45bb657d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &521352717049424832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7361252607503654655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b070e02761b33740945d064dfca5d57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EchoBoundMotionAnimator
+  body: {fileID: 7443258490044071637}
+  characterAnimator: {fileID: 8166379944858368594}
+  player: {fileID: 0}
+  boss: {fileID: 0}
+  husk: {fileID: 2114006354826634636}
+  health: {fileID: 0}
+  moveThreshold: 0.12
+  airborneThreshold: 0.35

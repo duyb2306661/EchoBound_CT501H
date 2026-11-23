@@ -77,9 +77,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingLayerID: 1225562818
+  m_SortingLayer: 3
+  m_SortingOrder: 55
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.9607843, g: 0.7019608, b: 0.41960785, a: 1}
@@ -106,6 +106,8 @@ GameObject:
   - component: {fileID: 7593552956606709860}
   - component: {fileID: 9025615593898640192}
   - component: {fileID: 160196907331842533}
+  - component: {fileID: 22259957208984951}
+  - component: {fileID: 6395802439310990642}
   m_Layer: 10
   m_Name: BellKeeperBoss
   m_TagString: Untagged
@@ -174,12 +176,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingLayerID: 1225562818
+  m_SortingLayer: 3
+  m_SortingOrder: 22
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.42352942, g: 0.38039216, b: 0.46666667, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 85a40fcab85554f40ad87ee1fc301b2f, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -324,6 +326,23 @@ MonoBehaviour:
   waveLifetime: 1.8
   waveDamage: 1
   waveSpawnOffset: {x: 0.9, y: -0.18}
+  bellDoorGuardAnchor: {fileID: 0}
+  phaseTwoSpeedMultiplier: 1.2
+  guardMoveSpeed: 7.5
+  guardArrivalDistance: 0.22
+  guardReturnTimeoutSeconds: 3.6
+  guardPlayerSeparation: 0.75
+  phaseTwoComboPauseSeconds: 0.24
+  fallingEchoPrefab: {fileID: 0}
+  fallingEchoCount: 2
+  fallingEchoSpacing: 1.45
+  fallingEchoGroundY: -9.47
+  fallingEchoStartHeight: 6
+  fallingEchoWindupSeconds: 0.62
+  fallingEchoWarningSeconds: 0.72
+  fallingEchoFallSpeed: 14
+  fallingEchoDamage: 1
+  fallingEchoRecoverySeconds: 0.72
   decisionRange: 12
   closeRange: 2.3
   middleRange: 7.5
@@ -333,7 +352,50 @@ MonoBehaviour:
   slashWarningColor: {r: 0.96, g: 0.7, b: 0.42, a: 0.52}
   rushWarningColor: {r: 0.87, g: 0.48, b: 0.38, a: 0.52}
   waveWarningColor: {r: 0.56, g: 0.81, b: 0.93, a: 0.58}
+  fallingWarningColor: {r: 0.6, g: 0.83, b: 0.96, a: 0.5}
   currentState: 0
   currentAttack: 0
   encounterActive: 0
   phase: 1
+--- !u!95 &22259957208984951
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7361252607503654655}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3bbc18b7e59d02a448777b1b5be4b5f2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6395802439310990642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7361252607503654655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b070e02761b33740945d064dfca5d57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EchoBoundMotionAnimator
+  body: {fileID: 7443258490044071637}
+  characterAnimator: {fileID: 22259957208984951}
+  player: {fileID: 0}
+  boss: {fileID: 160196907331842533}
+  husk: {fileID: 0}
+  health: {fileID: 0}
+  moveThreshold: 0.12
+  airborneThreshold: 0.35
