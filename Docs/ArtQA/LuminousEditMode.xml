@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="14" result="Passed" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-23 11:38:01Z" end-time="2026-11-23 11:38:05Z" duration="4.176821">
+  <test-suite type="TestSuite" id="1000" name="ECHOBOUND" fullname="ECHOBOUND" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-23 11:38:01Z" end-time="2026-11-23 11:38:05Z" duration="4.176821" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="EchoBound.ArtQA.Editor.dll" fullname="D:/UnityProjects/EchoBound_CT501H/Library/ScriptAssemblies/EchoBound.ArtQA.Editor.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-23 11:38:01Z" end-time="2026-11-23 11:38:05Z" duration="4.149203" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="21312" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="LuminousVeyraTests" fullname="LuminousVeyraTests" classname="LuminousVeyraTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-23 11:38:01Z" end-time="2026-11-23 11:38:04Z" duration="2.578823" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1004" name="GameplayActorRoots_RemainUnitScaleAndUseLuminousControllers" fullname="LuminousVeyraTests.GameplayActorRoots_RemainUnitScaleAndUseLuminousControllers" methodname="GameplayActorRoots_RemainUnitScaleAndUseLuminousControllers" classname="LuminousVeyraTests" runstate="Runnable" seed="1872817133" result="Passed" start-time="2026-11-23 11:38:01Z" end-time="2026-11-23 11:38:03Z" duration="2.064311" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="LicensedSourceDocuments_AreBundledBesideImportedArt" fullname="LuminousVeyraTests.LicensedSourceDocuments_AreBundledBesideImportedArt" methodname="LicensedSourceDocuments_AreBundledBesideImportedArt" classname="LuminousVeyraTests" runstate="Runnable" seed="884809867" result="Passed" start-time="2026-11-23 11:38:03Z" end-time="2026-11-23 11:38:03Z" duration="0.001876" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="LuminousControllers_ExposeGameplayParameters" fullname="LuminousVeyraTests.LuminousControllers_ExposeGameplayParameters" methodname="LuminousControllers_ExposeGameplayParameters" classname="LuminousVeyraTests" runstate="Runnable" seed="2022927785" result="Passed" start-time="2026-11-23 11:38:03Z" end-time="2026-11-23 11:38:03Z" duration="0.004623" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="Npcs_RenderSingleSlicedAnimationVisual" fullname="LuminousVeyraTests.Npcs_RenderSingleSlicedAnimationVisual" methodname="Npcs_RenderSingleSlicedAnimationVisual" classname="LuminousVeyraTests" runstate="Runnable" seed="1987552019" result="Passed" start-time="2026-11-23 11:38:03Z" end-time="2026-11-23 11:38:04Z" duration="0.476416" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1006" name="VeyraProductionTests" fullname="VeyraProductionTests" classname="VeyraProductionTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:05Z" duration="1.567193" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1011" name="BossController_HasDistinctStatesAndRequiredMotionParameters" fullname="VeyraProductionTests.BossController_HasDistinctStatesAndRequiredMotionParameters" methodname="BossController_HasDistinctStatesAndRequiredMotionParameters" classname="VeyraProductionTests" runstate="Runnable" seed="1922808186" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.009643" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-suite type="ParameterizedMethod" id="1016" name="FacingPolicy_RespectsSourceOrientation" fullname="VeyraProductionTests.FacingPolicy_RespectsSourceOrientation" classname="VeyraProductionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.003603" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1012" name="FacingPolicy_RespectsSourceOrientation(True,True,False)" fullname="VeyraProductionTests.FacingPolicy_RespectsSourceOrientation(True,True,False)" methodname="FacingPolicy_RespectsSourceOrientation" classname="VeyraProductionTests" runstate="Runnable" seed="370326494" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.001455" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1013" name="FacingPolicy_RespectsSourceOrientation(False,True,True)" fullname="VeyraProductionTests.FacingPolicy_RespectsSourceOrientation(False,True,True)" methodname="FacingPolicy_RespectsSourceOrientation" classname="VeyraProductionTests" runstate="Runnable" seed="1056079094" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.000284" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1014" name="FacingPolicy_RespectsSourceOrientation(True,False,True)" fullname="VeyraProductionTests.FacingPolicy_RespectsSourceOrientation(True,False,True)" methodname="FacingPolicy_RespectsSourceOrientation" classname="VeyraProductionTests" runstate="Runnable" seed="879195040" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.000139" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1015" name="FacingPolicy_RespectsSourceOrientation(False,False,False)" fullname="VeyraProductionTests.FacingPolicy_RespectsSourceOrientation(False,False,False)" methodname="FacingPolicy_RespectsSourceOrientation" classname="VeyraProductionTests" runstate="Runnable" seed="736738238" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:04Z" duration="0.000081" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-case id="1009" name="GroundColliderTopology_IsUntouchedAndVisualTilemapHasArtOnly" fullname="VeyraProductionTests.GroundColliderTopology_IsUntouchedAndVisualTilemapHasArtOnly" methodname="GroundColliderTopology_IsUntouchedAndVisualTilemapHasArtOnly" classname="VeyraProductionTests" runstate="Runnable" seed="648096481" result="Passed" start-time="2026-11-23 11:38:04Z" end-time="2026-11-23 11:38:05Z" duration="0.461929" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="ProductionSprites_ArePointFilteredUncompressedWithoutMipmaps" fullname="VeyraProductionTests.ProductionSprites_ArePointFilteredUncompressedWithoutMipmaps" methodname="ProductionSprites_ArePointFilteredUncompressedWithoutMipmaps" classname="VeyraProductionTests" runstate="Runnable" seed="573646355" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.023688" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="SortingLayers_KeepExpectedStableNames" fullname="VeyraProductionTests.SortingLayers_KeepExpectedStableNames" methodname="SortingLayers_KeepExpectedStableNames" classname="VeyraProductionTests" runstate="Runnable" seed="223814001" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.002029" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="World_HasTwelveRoomsAndSceneBackedArtWithoutMissingScripts" fullname="VeyraProductionTests.World_HasTwelveRoomsAndSceneBackedArtWithoutMissingScripts" methodname="World_HasTwelveRoomsAndSceneBackedArtWithoutMissingScripts" classname="VeyraProductionTests" runstate="Runnable" seed="330894998" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.508530" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1020" name="Unity.Addressables.DocExampleCode.Editor.Tests.dll" fullname="D:/UnityProjects/EchoBound_CT501H/Library/ScriptAssemblies/Unity.Addressables.DocExampleCode.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.009393" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="21312" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1021" name="AddressableAssets" fullname="AddressableAssets" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.002519" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1022" name="DocExampleCode" fullname="AddressableAssets.DocExampleCode" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.002015" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1018" name="TestStub" fullname="AddressableAssets.DocExampleCode.TestStub" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.001707" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1019" name="RequiredTest" fullname="AddressableAssets.DocExampleCode.TestStub.RequiredTest" methodname="RequiredTest" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" seed="162202012" result="Passed" start-time="2026-11-23 11:38:05Z" end-time="2026-11-23 11:38:05Z" duration="0.000545" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/D/AppData/LocalLow/ECHOBOUND/ECHOBOUND\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
