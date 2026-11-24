@@ -1,0 +1,5 @@
+Official source: https://store.godotengine.org/asset/anokolisa/free-pixel-art-asset-pack-sidescroller-fantasy-16x16-forest-sprites/download/107/
+Publisher: Anokolisa
+Archive license/notice files:
+
+Retain license and notices; review source terms before production import.

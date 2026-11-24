@@ -1,0 +1,40 @@
+Project: D:\UnityProjects\EchoBound_CT501H | Unity: 6000.3.25f1
+Preparation only. All previous project assets and scene references remain untouched.
+OK warrior/Idle — 5 source frames; shared crop 20x31
+OK warrior/Walk — 8 source frames; shared crop 22x32
+OK warrior/Jump — 5 source frames; shared crop 22x33
+OK warrior/Attack01 — 6 source frames; shared crop 44x40
+OK warrior/Hurt — 4 source frames; shared crop 20x34
+OK warrior/Death — 5 source frames; shared crop 21x31
+OK cultist/Idle — 6 source frames; shared crop 12x29
+OK cultist/Walk — 8 source frames; shared crop 14x29
+OK cultist/Attack01 — 11 source frames; shared crop 48x48
+OK cultist/Hurt — 4 source frames; shared crop 14x32
+FAILED cultist / Death: System.IO.InvalidDataException: Blank source frame 5
+  at EchoBoundV5NewArtPipeline.PrepareAction (EchoBoundV5NewArtPipeline+Pack p, System.String action) [0x00392] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:153 
+  at EchoBoundV5NewArtPipeline+<>c__DisplayClass19_1.<Prepare>b__3 () [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:85 
+  at EchoBoundV5NewArtPipeline.Attempt (System.String name, System.Action action) [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:304 
+OK possessed/Idle — 5 source frames; shared crop 15x30
+OK possessed/Walk — 6 source frames; shared crop 19x31
+OK possessed/Attack01 — 11 source frames; shared crop 45x31
+OK possessed/Hurt — 4 source frames; shared crop 17x33
+OK possessed/Death — 10 source frames; shared crop 26x35
+OK sorceress/Idle — 6 source frames; shared crop 20x32
+OK sorceress/Run — 6 source frames; shared crop 21x33
+OK sorceress/Jump — 4 source frames; shared crop 23x36
+OK sorceress/Hurt — 4 source frames; shared crop 19x35
+FAILED sorceress / Death: System.IO.InvalidDataException: Blank source frame 8
+  at EchoBoundV5NewArtPipeline.PrepareAction (EchoBoundV5NewArtPipeline+Pack p, System.String action) [0x00392] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:153 
+  at EchoBoundV5NewArtPipeline+<>c__DisplayClass19_1.<Prepare>b__3 () [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:85 
+  at EchoBoundV5NewArtPipeline.Attempt (System.String name, System.Action action) [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:304 
+OK necromancer/Idle — 6 source frames; shared crop 20x32
+OK necromancer/Jump — 5 source frames; shared crop 21x33
+Environment inventory: 40 PNGs; 0 notice/readme files; not assigned to terrain yet.
+FAILED Bell image: System.IO.IOException: Download failed: https://freesvg.org/converts/204138/300 ---> System.Net.Http.HttpRequestException: 403 (Forbidden)
+  at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode () [0x0002a] in <e6625ca3509549b5a0c5658a7bacce48>:0 
+  at EchoBoundV5NewArtPipeline.Fetch (System.String url, System.Int64 max) [0x00046] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:269 
+   --- End of inner exception stack trace ---
+  at EchoBoundV5NewArtPipeline.Fetch (System.String url, System.Int64 max) [0x00103] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:278 
+  at EchoBoundV5NewArtPipeline+<>c.<Prepare>b__19_1 () [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:92 
+  at EchoBoundV5NewArtPipeline.Attempt (System.String name, System.Action action) [0x00000] in D:\UnityProjects\EchoBound_CT501H\Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs:304 
+Source preparation ended: 3 error(s). No production art was replaced. See manifest.tsv and preview.html.
