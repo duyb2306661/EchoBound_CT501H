@@ -1,0 +1,11 @@
+JonathanPalmerGD; derived from PWL / CC0: cave parallax
+DevEarley / Ancient Civ. in the Jungle / CC0: stone and moss surfaces
+DevEarley / Ancient Civ. in the Jungle / CC0: roots and leaves
+DevEarley / Ancient Civ. in the Jungle / CC0: ancient-tech reliefs
+comphonia | Dark Knight 2D Character (37 original animated PNG sheets) | CC0 | https://comphonia.itch.io/dark-knight-2d-character
+Lamoot | High-poly church bell | CC0 | https://opengameart.org/content/high-poly-church-bell
+Chasersgaming | NPC Characters (20), 96x96 cells | CC0 | https://opengameart.org/content/npc-characters-20
+OpenGameArt | Girl with Clothes (child-sized side-view base), CC0 | https://opengameart.org/content/girl-with-clothes
+SomebodyLarr | Bell (fallback only when Blender cannot render supplied CC0 blend) | CC0 | https://opengameart.org/content/bell
+stealthix | Animated Monsters (Zombie/Skeleton/Witch) | CC0 | https://opengameart.org/content/animated-monsters
+Creomoto | 2D Ghost (animated cloth source), CC0 | https://opengameart.org/content/2d-ghost

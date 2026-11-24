@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 7a02ff1763797984e91a94ac49c12ef6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6780815178986569914
+    second: Knight_CrouchDamage_0
+  - first:
+      213: -5868437037350795406
+    second: Knight_CrouchDamage_1
+  - first:
+      213: -1091194354835927593
+    second: Knight_CrouchDamage_2
+  - first:
+      213: -3147491474747292918
+    second: Knight_CrouchDamage_3
+  - first:
+      213: 2602644402598727297
+    second: Knight_CrouchDamage_4
+  - first:
+      213: -6818210203328119745
+    second: Knight_CrouchDamage_5
+  - first:
+      213: 4214654239568119135
+    second: Knight_CrouchDamage_6
+  - first:
+      213: -8892048201591061998
+    second: Knight_CrouchDamage_7
+  - first:
+      213: -5929551023304655392
+    second: Knight_CrouchDamage_8
+  - first:
+      213: 1450517306832709638
+    second: Knight_CrouchDamage_9
+  - first:
+      213: 9090031068737134211
+    second: Knight_CrouchDamage_10
+  - first:
+      213: 7797761979037880198
+    second: Knight_CrouchDamage_11
+  - first:
+      213: 7975922818538047259
+    second: Knight_CrouchDamage_12
+  - first:
+      213: -1382766302332497701
+    second: Knight_CrouchDamage_13
+  - first:
+      213: 4592324767890149705
+    second: Knight_CrouchDamage_14
+  - first:
+      213: 6400253793499079566
+    second: Knight_CrouchDamage_15
+  - first:
+      213: 3229302168338259950
+    second: Knight_CrouchDamage_16
+  - first:
+      213: 2658181174841145430
+    second: Knight_CrouchDamage_17
+  - first:
+      213: 5219774642088581318
+    second: Knight_CrouchDamage_18
+  - first:
+      213: -2059907391839146607
+    second: Knight_CrouchDamage_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: V5_CrouchDamage_000
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 889
+        width: 120
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31716418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb0a8200636950b41bb5e6117f8431e2
+      internalID: 258827203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_001
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 887
+        width: 122
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13834fb67106a9b46a9c0b473f14aa70
+      internalID: -2022678393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_002
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 887
+        width: 121
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87301f8d1a728c64ea595717b15ebf93
+      internalID: -875479980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_003
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 886
+        width: 123
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.310219}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d90784a8cb831a4db28280ed9be17db
+      internalID: -1790368740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_004
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 750
+        width: 124
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31716418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a42a213c39eae44c805badebb5b666b
+      internalID: -1973152299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_005
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 746
+        width: 123
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.307971}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca39d4ecd7485c47b646d6c553a7568
+      internalID: 1409651658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_006
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 746
+        width: 123
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.307971}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c0415d8550b714ab5b5b494d513921
+      internalID: -617984893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_007
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 743
+        width: 122
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0.30141845}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d91a063e6dca83488e436f056670ced
+      internalID: 390838810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_008
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 597
+        width: 127
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2951389}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 192c25a5d9ed04b48909fd361d6f1e57
+      internalID: -984776919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_009
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 596
+        width: 124
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29310346}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c27c123428ed24b9713862223c4153
+      internalID: -792929363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_010
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 602
+        width: 124
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3057554}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 767f902834577cf45ac7d4efad03eaed
+      internalID: -992841405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_011
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 602
+        width: 129
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3057554}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6743c2602978c741a898e207f460b50
+      internalID: 806909011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_012
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 455
+        width: 127
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3057554}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c537e9cb245aad49839e874f690f9a3
+      internalID: 277030457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_013
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 454
+        width: 127
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.30357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f41bbd5eb0e054ba4b8875cb312a5b
+      internalID: 1616360841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_014
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 462
+        width: 126
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3219697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd32803d8861224a9d5450c74cb6d70
+      internalID: 454265025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_015
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 462
+        width: 123
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3219697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a010d0d51c2de48a71afb4bfa1031c
+      internalID: -1406001211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_016
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 315
+        width: 123
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.310219}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e1e4c45d6e9d746998272091c7d63d
+      internalID: 310472086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_017
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 318
+        width: 120
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31716418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1667aea544cfb043bd1007e8d4b1b0d
+      internalID: -567725284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_018
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 319
+        width: 120
+        height: 133
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31954888}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c2d0e59f9ed7c24d9e90d049b07b6d6
+      internalID: 418899954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_CrouchDamage_019
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 318
+        width: 120
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31716418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3fae8c1f47c5ce4abeb53fa2a04eabe
+      internalID: -728066336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      V5_CrouchDamage_000: 258827203
+      V5_CrouchDamage_001: -2022678393
+      V5_CrouchDamage_002: -875479980
+      V5_CrouchDamage_003: -1790368740
+      V5_CrouchDamage_004: -1973152299
+      V5_CrouchDamage_005: 1409651658
+      V5_CrouchDamage_006: -617984893
+      V5_CrouchDamage_007: 390838810
+      V5_CrouchDamage_008: -984776919
+      V5_CrouchDamage_009: -792929363
+      V5_CrouchDamage_010: -992841405
+      V5_CrouchDamage_011: 806909011
+      V5_CrouchDamage_012: 277030457
+      V5_CrouchDamage_013: 1616360841
+      V5_CrouchDamage_014: 454265025
+      V5_CrouchDamage_015: -1406001211
+      V5_CrouchDamage_016: 310472086
+      V5_CrouchDamage_017: -567725284
+      V5_CrouchDamage_018: 418899954
+      V5_CrouchDamage_019: -728066336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

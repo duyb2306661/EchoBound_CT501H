@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: fc8a7e88bf5c2a94d84c5cdcaf37c139
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -906490102451884098
+    second: HuskSource_witch_0
+  - first:
+      213: -1828797369752467692
+    second: HuskSource_witch_1
+  - first:
+      213: -8367690808149793396
+    second: HuskSource_witch_2
+  - first:
+      213: -4389010350218297608
+    second: HuskSource_witch_3
+  - first:
+      213: 5423559475645976533
+    second: HuskSource_witch_4
+  - first:
+      213: -3140961891534284534
+    second: HuskSource_witch_5
+  - first:
+      213: 5550962643168768233
+    second: HuskSource_witch_6
+  - first:
+      213: -1928187941838075162
+    second: HuskSource_witch_7
+  - first:
+      213: -8441946884580411127
+    second: HuskSource_witch_8
+  - first:
+      213: -8630599705294439643
+    second: HuskSource_witch_9
+  - first:
+      213: -8730231453676457756
+    second: HuskSource_witch_10
+  - first:
+      213: -5988875186948601509
+    second: HuskSource_witch_11
+  - first:
+      213: -8782017598563322719
+    second: HuskSource_witch_12
+  - first:
+      213: -2908621426468055237
+    second: HuskSource_witch_13
+  - first:
+      213: -7332913181072268796
+    second: HuskSource_witch_14
+  - first:
+      213: 2307015013394309251
+    second: HuskSource_witch_15
+  - first:
+      213: 6601353167312423708
+    second: HuskSource_witch_16
+  - first:
+      213: 8547959251459655756
+    second: HuskSource_witch_17
+  - first:
+      213: -7876743126868806564
+    second: HuskSource_witch_18
+  - first:
+      213: -7768655195077708507
+    second: HuskSource_witch_19
+  - first:
+      213: -8519684484821150618
+    second: HuskSource_witch_20
+  - first:
+      213: -4457832191486139872
+    second: HuskSource_witch_21
+  - first:
+      213: -4658239254547898826
+    second: HuskSource_witch_22
+  - first:
+      213: -3717709114693453875
+    second: HuskSource_witch_23
+  - first:
+      213: -351868536595373237
+    second: HuskSource_witch_24
+  - first:
+      213: 3347807142606350613
+    second: HuskSource_witch_25
+  - first:
+      213: -7151287781144546651
+    second: HuskSource_witch_26
+  - first:
+      213: 1406622617978558326
+    second: HuskSource_witch_27
+  - first:
+      213: -827800567031433320
+    second: HuskSource_witch_28
+  - first:
+      213: -7553317955117781272
+    second: HuskSource_witch_29
+  - first:
+      213: -170941863149039560
+    second: HuskSource_witch_30
+  - first:
+      213: -4006297808132655743
+    second: HuskSource_witch_31
+  - first:
+      213: -352979284787661805
+    second: HuskSource_witch_32
+  - first:
+      213: -4817973653862201126
+    second: HuskSource_witch_33
+  - first:
+      213: -4914395896541420654
+    second: HuskSource_witch_34
+  - first:
+      213: 681032559295125966
+    second: HuskSource_witch_35
+  - first:
+      213: -3398429237772909248
+    second: HuskSource_witch_36
+  - first:
+      213: -1034329372637081279
+    second: HuskSource_witch_37
+  - first:
+      213: -5033354679790124365
+    second: HuskSource_witch_38
+  - first:
+      213: -1236967769498325089
+    second: HuskSource_witch_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HuskSource_witch_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfa2fafd008b63f0800000000000000
+      internalID: -906490102451884098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4174cb94b7ece96e0800000000000000
+      internalID: -1828797369752467692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 4
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c852eed3b8dffdb80800000000000000
+      internalID: -8367690808149793396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 3
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8feb9b7275a1713c0800000000000000
+      internalID: -4389010350218297608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 3
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df051c9b9a544b40800000000000000
+      internalID: 5423559475645976533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a095f0a1dcf0964d0800000000000000
+      internalID: -3140961891534284534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0b98b1d1bf80d40800000000000000
+      internalID: 5550962643168768233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eacc8a6843bd35e0800000000000000
+      internalID: -1928187941838075162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_8
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9097edb290e28da80800000000000000
+      internalID: -8441946884580411127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b755f7b43f93880800000000000000
+      internalID: -8630599705294439643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e03ca46fbcf7d680800000000000000
+      internalID: -8730231453676457756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_11
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5907c57fbd33eca0800000000000000
+      internalID: -5988875186948601509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a47762f581002680800000000000000
+      internalID: -8782017598563322719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_13
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 8
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b371841293082a7d0800000000000000
+      internalID: -2908621426468055237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_14
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 8
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402686130524c3a90800000000000000
+      internalID: -7332913181072268796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_15
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3806cdc7ee9240020800000000000000
+      internalID: 2307015013394309251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_16
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b8e8eeab7bc9b50800000000000000
+      internalID: 6601353167312423708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_17
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4844c176a370a670800000000000000
+      internalID: 8547959251459655756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_18
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c543cffdbdf20b290800000000000000
+      internalID: -7876743126868806564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_19
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52576ea9241303490800000000000000
+      internalID: -7768655195077708507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_20
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66414dba91004c980800000000000000
+      internalID: -8519684484821150618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_21
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022ea2e8d399222c0800000000000000
+      internalID: -4457832191486139872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_22
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e54e1141c9a5fb0800000000000000
+      internalID: -4658239254547898826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_23
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 8
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7f678e14b086cc0800000000000000
+      internalID: -3717709114693453875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_24
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 8
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43a8942e69ed1bf0800000000000000
+      internalID: -351868536595373237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_25
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5192197dbdcc57e20800000000000000
+      internalID: 3347807142606350613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_26
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2b946f6a581cc90800000000000000
+      internalID: -7151287781144546651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_27
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67754a581d3558310800000000000000
+      internalID: 1406622617978558326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_28
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897793925cf0384f0800000000000000
+      internalID: -827800567031433320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_29
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eeef99c6593d2790800000000000000
+      internalID: -7553317955117781272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_30
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83012c9f741b0adf0800000000000000
+      internalID: -170941863149039560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_31
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185b3d9ae55c668c0800000000000000
+      internalID: -4006297808132655743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_32
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 8
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314f82de537f91bf0800000000000000
+      internalID: -352979284787661805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_33
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 8
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad84a501d7e132db0800000000000000
+      internalID: -4817973653862201126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_34
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293e20d38fe8ccbb0800000000000000
+      internalID: -4914395896541420654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_35
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9d2412183837900800000000000000
+      internalID: 681032559295125966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_36
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0458e382d9a56d0d0800000000000000
+      internalID: -3398429237772909248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_37
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 8
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141d63b6ae255a1f0800000000000000
+      internalID: -1034329372637081279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_38
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 8
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b24f8a269ee52ab0800000000000000
+      internalID: -5033354679790124365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_witch_39
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 8
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fe17c0e5865dee0800000000000000
+      internalID: -1236967769498325089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HuskSource_witch_0: -906490102451884098
+      HuskSource_witch_1: -1828797369752467692
+      HuskSource_witch_10: -8730231453676457756
+      HuskSource_witch_11: -5988875186948601509
+      HuskSource_witch_12: -8782017598563322719
+      HuskSource_witch_13: -2908621426468055237
+      HuskSource_witch_14: -7332913181072268796
+      HuskSource_witch_15: 2307015013394309251
+      HuskSource_witch_16: 6601353167312423708
+      HuskSource_witch_17: 8547959251459655756
+      HuskSource_witch_18: -7876743126868806564
+      HuskSource_witch_19: -7768655195077708507
+      HuskSource_witch_2: -8367690808149793396
+      HuskSource_witch_20: -8519684484821150618
+      HuskSource_witch_21: -4457832191486139872
+      HuskSource_witch_22: -4658239254547898826
+      HuskSource_witch_23: -3717709114693453875
+      HuskSource_witch_24: -351868536595373237
+      HuskSource_witch_25: 3347807142606350613
+      HuskSource_witch_26: -7151287781144546651
+      HuskSource_witch_27: 1406622617978558326
+      HuskSource_witch_28: -827800567031433320
+      HuskSource_witch_29: -7553317955117781272
+      HuskSource_witch_3: -4389010350218297608
+      HuskSource_witch_30: -170941863149039560
+      HuskSource_witch_31: -4006297808132655743
+      HuskSource_witch_32: -352979284787661805
+      HuskSource_witch_33: -4817973653862201126
+      HuskSource_witch_34: -4914395896541420654
+      HuskSource_witch_35: 681032559295125966
+      HuskSource_witch_36: -3398429237772909248
+      HuskSource_witch_37: -1034329372637081279
+      HuskSource_witch_38: -5033354679790124365
+      HuskSource_witch_39: -1236967769498325089
+      HuskSource_witch_4: 5423559475645976533
+      HuskSource_witch_5: -3140961891534284534
+      HuskSource_witch_6: 5550962643168768233
+      HuskSource_witch_7: -1928187941838075162
+      HuskSource_witch_8: -8441946884580411127
+      HuskSource_witch_9: -8630599705294439643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

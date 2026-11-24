@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 0bb610117918ba74cbc94172d394f938
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2419470711038508758
+    second: HuskSource_zombie_0
+  - first:
+      213: -6408270388527073885
+    second: HuskSource_zombie_1
+  - first:
+      213: 3012419059046768704
+    second: HuskSource_zombie_2
+  - first:
+      213: -2422848460445405268
+    second: HuskSource_zombie_3
+  - first:
+      213: -3095069051985243561
+    second: HuskSource_zombie_4
+  - first:
+      213: 5150617335755263779
+    second: HuskSource_zombie_5
+  - first:
+      213: 1972235211194494700
+    second: HuskSource_zombie_6
+  - first:
+      213: -9164361998225995563
+    second: HuskSource_zombie_7
+  - first:
+      213: 2228394314944310487
+    second: HuskSource_zombie_8
+  - first:
+      213: 186271516097469217
+    second: HuskSource_zombie_9
+  - first:
+      213: 8800611232773294745
+    second: HuskSource_zombie_10
+  - first:
+      213: -3375710400597281512
+    second: HuskSource_zombie_11
+  - first:
+      213: -1252139493055356052
+    second: HuskSource_zombie_12
+  - first:
+      213: 6345177026311113530
+    second: HuskSource_zombie_13
+  - first:
+      213: -2862121160536720234
+    second: HuskSource_zombie_14
+  - first:
+      213: -5890239763820302218
+    second: HuskSource_zombie_15
+  - first:
+      213: -2622641778868935684
+    second: HuskSource_zombie_16
+  - first:
+      213: -5016828430529211581
+    second: HuskSource_zombie_17
+  - first:
+      213: 466288848306204295
+    second: HuskSource_zombie_18
+  - first:
+      213: 5529529408446652091
+    second: HuskSource_zombie_19
+  - first:
+      213: 7759404026753293486
+    second: HuskSource_zombie_20
+  - first:
+      213: -4703852618739300256
+    second: HuskSource_zombie_21
+  - first:
+      213: 2002045531061042277
+    second: HuskSource_zombie_22
+  - first:
+      213: -2455092519055821605
+    second: HuskSource_zombie_23
+  - first:
+      213: -8509509249161643024
+    second: HuskSource_zombie_24
+  - first:
+      213: 6226669302602529071
+    second: HuskSource_zombie_25
+  - first:
+      213: 4166713588667498173
+    second: HuskSource_zombie_26
+  - first:
+      213: 4971767207992522883
+    second: HuskSource_zombie_27
+  - first:
+      213: -3000270259593129280
+    second: HuskSource_zombie_28
+  - first:
+      213: 444678521658460979
+    second: HuskSource_zombie_29
+  - first:
+      213: -8178405994910059383
+    second: HuskSource_zombie_30
+  - first:
+      213: -8063518266180364712
+    second: HuskSource_zombie_31
+  - first:
+      213: 3352713949479777961
+    second: HuskSource_zombie_32
+  - first:
+      213: -2765300274969754391
+    second: HuskSource_zombie_33
+  - first:
+      213: -3998152907062444005
+    second: HuskSource_zombie_34
+  - first:
+      213: -4026557399204913912
+    second: HuskSource_zombie_35
+  - first:
+      213: -4282831104703186920
+    second: HuskSource_zombie_36
+  - first:
+      213: -5944403427296952583
+    second: HuskSource_zombie_37
+  - first:
+      213: -179715806191185508
+    second: HuskSource_zombie_38
+  - first:
+      213: -768239387535517591
+    second: HuskSource_zombie_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HuskSource_zombie_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de79e3facfa39120800000000000000
+      internalID: 2419470711038508758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 8
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5703bb8004117a0800000000000000
+      internalID: -6408270388527073885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 9
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04069197c234ec920800000000000000
+      internalID: 3012419059046768704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 8
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafac8a7920506ed0800000000000000
+      internalID: -2422848460445405268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 8
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7525d19781b1c05d0800000000000000
+      internalID: -3095069051985243561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_5
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f49af7d2baa7740800000000000000
+      internalID: 5150617335755263779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_6
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceee3c8a979ce5b10800000000000000
+      internalID: 1972235211194494700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_7
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 8
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d886a64155a1d080800000000000000
+      internalID: -9164361998225995563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_8
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc61c9a2d8dcee10800000000000000
+      internalID: 2228394314944310487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_9
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b53ccf4f4c59200800000000000000
+      internalID: 186271516097469217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_10
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ac3cfd94d022a70800000000000000
+      internalID: 8800611232773294745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_11
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815bec3a6411721d0800000000000000
+      internalID: -3375710400597281512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 8
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63a233e3c18f9ee0800000000000000
+      internalID: -1252139493055356052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_13
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 8
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b4e3223e89e0850800000000000000
+      internalID: 6345177026311113530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c741af7f3b748d0800000000000000
+      internalID: -2862121160536720234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_15
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6703c93842aa14ea0800000000000000
+      internalID: -5890239763820302218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_16
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 8
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf32b6d82318a9bd0800000000000000
+      internalID: -2622641778868935684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_17
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343d93b6f15a06ab0800000000000000
+      internalID: -5016828430529211581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_18
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e640eac37987600800000000000000
+      internalID: 466288848306204295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbed98543b5dcbc40800000000000000
+      internalID: 5529529408446652091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_20
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac9d5be9d0feab60800000000000000
+      internalID: 7759404026753293486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_21
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 8
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068c04027fe88beb0800000000000000
+      internalID: -4703852618739300256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_22
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 8
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c3d0f9dc1b8cb10800000000000000
+      internalID: 2002045531061042277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_23
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 8
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd475fe8c52cdedd0800000000000000
+      internalID: -2455092519055821605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_24
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbb1d65c6628e980800000000000000
+      internalID: -8509509249161643024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_25
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29f37b8db2996650800000000000000
+      internalID: 6226669302602529071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_26
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeb155cee323d930800000000000000
+      internalID: 4166713588667498173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_27
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38874522fe34ff440800000000000000
+      internalID: 4971767207992522883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_28
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c258c25816ec56d0800000000000000
+      internalID: -3000270259593129280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_29
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bc2ba62c0db2600800000000000000
+      internalID: 444678521658460979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_30
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984f5742417708e80800000000000000
+      internalID: -8178405994910059383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_31
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8561278fbd0a81090800000000000000
+      internalID: -8063518266180364712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_32
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 8
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a63d38d29b378e20800000000000000
+      internalID: 3352713949479777961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_33
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 8
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e443251d0eaf99d0800000000000000
+      internalID: -2765300274969754391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_34
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1009d83d15b388c0800000000000000
+      internalID: -3998152907062444005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_35
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d9ba8016bce18c0800000000000000
+      internalID: -4026557399204913912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_36
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8183c2b3dc35094c0800000000000000
+      internalID: -4282831104703186920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_37
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 8
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feb952e39c318da0800000000000000
+      internalID: -5944403427296952583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_38
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 8
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91937b2d65818df0800000000000000
+      internalID: -179715806191185508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_zombie_39
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9685b7be85aa655f0800000000000000
+      internalID: -768239387535517591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HuskSource_zombie_0: 2419470711038508758
+      HuskSource_zombie_1: -6408270388527073885
+      HuskSource_zombie_10: 8800611232773294745
+      HuskSource_zombie_11: -3375710400597281512
+      HuskSource_zombie_12: -1252139493055356052
+      HuskSource_zombie_13: 6345177026311113530
+      HuskSource_zombie_14: -2862121160536720234
+      HuskSource_zombie_15: -5890239763820302218
+      HuskSource_zombie_16: -2622641778868935684
+      HuskSource_zombie_17: -5016828430529211581
+      HuskSource_zombie_18: 466288848306204295
+      HuskSource_zombie_19: 5529529408446652091
+      HuskSource_zombie_2: 3012419059046768704
+      HuskSource_zombie_20: 7759404026753293486
+      HuskSource_zombie_21: -4703852618739300256
+      HuskSource_zombie_22: 2002045531061042277
+      HuskSource_zombie_23: -2455092519055821605
+      HuskSource_zombie_24: -8509509249161643024
+      HuskSource_zombie_25: 6226669302602529071
+      HuskSource_zombie_26: 4166713588667498173
+      HuskSource_zombie_27: 4971767207992522883
+      HuskSource_zombie_28: -3000270259593129280
+      HuskSource_zombie_29: 444678521658460979
+      HuskSource_zombie_3: -2422848460445405268
+      HuskSource_zombie_30: -8178405994910059383
+      HuskSource_zombie_31: -8063518266180364712
+      HuskSource_zombie_32: 3352713949479777961
+      HuskSource_zombie_33: -2765300274969754391
+      HuskSource_zombie_34: -3998152907062444005
+      HuskSource_zombie_35: -4026557399204913912
+      HuskSource_zombie_36: -4282831104703186920
+      HuskSource_zombie_37: -5944403427296952583
+      HuskSource_zombie_38: -179715806191185508
+      HuskSource_zombie_39: -768239387535517591
+      HuskSource_zombie_4: -3095069051985243561
+      HuskSource_zombie_5: 5150617335755263779
+      HuskSource_zombie_6: 1972235211194494700
+      HuskSource_zombie_7: -9164361998225995563
+      HuskSource_zombie_8: 2228394314944310487
+      HuskSource_zombie_9: 186271516097469217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

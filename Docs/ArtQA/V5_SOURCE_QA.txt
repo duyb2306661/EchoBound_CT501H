@@ -1,0 +1,7 @@
+Canonical preflight: 12 room volumes; 691 gameplay cells; source archive SourceBundle.zip
+Built one continuous source-derived underground environment with 3 bounded parallax layers; visual objects carry no colliders.
+Rebuilt visual ground directly from 691 source physics tile positions with actual moss-topped stones.
+Retargeted player, boss, distinct NPC and four enemy source families; gameplay components retained.
+Bell: used second independently sourced CC0 2D image because Blender was absent.
+R06 uses source ancient shrine relief. R12 uses a separate source church bell attached to root support; ending scripts remain untouched.
+Builder edited scene art/animation only; no git commit/push. Always inspect playthrough before approval.

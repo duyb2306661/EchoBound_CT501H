@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: 0059da978696d184abc69efa0f3bdd22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8594199950285201006
+    second: Knight_Casting1_0
+  - first:
+      213: -3484888615104351228
+    second: Knight_Casting1_1
+  - first:
+      213: 2214967422337853187
+    second: Knight_Casting1_2
+  - first:
+      213: -3735040451702822636
+    second: Knight_Casting1_3
+  - first:
+      213: -7627308769133331099
+    second: Knight_Casting1_4
+  - first:
+      213: -1375306919456909510
+    second: Knight_Casting1_5
+  - first:
+      213: -612293198860407711
+    second: Knight_Casting1_6
+  - first:
+      213: -6453049154471124202
+    second: Knight_Casting1_7
+  - first:
+      213: -491503889014761635
+    second: Knight_Casting1_8
+  - first:
+      213: 7674740041219430880
+    second: Knight_Casting1_9
+  - first:
+      213: 5490768276706604227
+    second: Knight_Casting1_10
+  - first:
+      213: 5363852338440402332
+    second: Knight_Casting1_11
+  - first:
+      213: -6841001124196791271
+    second: Knight_Casting1_12
+  - first:
+      213: 3276268309375644041
+    second: Knight_Casting1_13
+  - first:
+      213: -5126825845937164015
+    second: Knight_Casting1_14
+  - first:
+      213: -3786397841169113580
+    second: Knight_Casting1_15
+  - first:
+      213: -5265127707958625573
+    second: Knight_Casting1_16
+  - first:
+      213: 7099234952442360763
+    second: Knight_Casting1_17
+  - first:
+      213: -3644482254749545378
+    second: Knight_Casting1_18
+  - first:
+      213: 7167472939047629654
+    second: Knight_Casting1_19
+  - first:
+      213: -113042524517583930
+    second: Knight_Casting1_20
+  - first:
+      213: 1936941181539845643
+    second: Knight_Casting1_21
+  - first:
+      213: 3576478516879333780
+    second: Knight_Casting1_22
+  - first:
+      213: 4083116155048924220
+    second: Knight_Casting1_23
+  - first:
+      213: -1724100050757473160
+    second: Knight_Casting1_24
+  - first:
+      213: -1321857441309998820
+    second: Knight_Casting1_25
+  - first:
+      213: 901052195290493195
+    second: Knight_Casting1_26
+  - first:
+      213: 5143438132869667864
+    second: Knight_Casting1_27
+  - first:
+      213: -6787633270043370826
+    second: Knight_Casting1_28
+  - first:
+      213: -4431091692596474266
+    second: Knight_Casting1_29
+  - first:
+      213: -6408016040048476428
+    second: Knight_Casting1_30
+  - first:
+      213: 7505251078351233649
+    second: Knight_Casting1_31
+  - first:
+      213: -6702265971983629127
+    second: Knight_Casting1_32
+  - first:
+      213: -5286353684106915267
+    second: Knight_Casting1_33
+  - first:
+      213: -8308834010987489141
+    second: Knight_Casting1_34
+  - first:
+      213: -47355877987060319
+    second: Knight_Casting1_35
+  - first:
+      213: 4035590876001772530
+    second: Knight_Casting1_36
+  - first:
+      213: -5630965858361399300
+    second: Knight_Casting1_37
+  - first:
+      213: 231366383176795082
+    second: Knight_Casting1_38
+  - first:
+      213: 5626602820366043003
+    second: Knight_Casting1_39
+  - first:
+      213: 3214010930270202184
+    second: Knight_Casting1_40
+  - first:
+      213: 4017191489348990535
+    second: Knight_Casting1_41
+  - first:
+      213: -3638377256177453799
+    second: Knight_Casting1_42
+  - first:
+      213: -5113349490889779726
+    second: Knight_Casting1_43
+  - first:
+      213: 8480488608823269412
+    second: Knight_Casting1_44
+  - first:
+      213: 639708575487100857
+    second: Knight_Casting1_45
+  - first:
+      213: 6552493733069691432
+    second: Knight_Casting1_46
+  - first:
+      213: -6716208553172777553
+    second: Knight_Casting1_47
+  - first:
+      213: -2364209583915538551
+    second: Knight_Casting1_48
+  - first:
+      213: 5673818358741360716
+    second: Knight_Casting1_49
+  - first:
+      213: -2494120636260854890
+    second: Knight_Casting1_50
+  - first:
+      213: 1704432844678759773
+    second: Knight_Casting1_51
+  - first:
+      213: 2157747512113425733
+    second: Knight_Casting1_52
+  - first:
+      213: -7291508595658238392
+    second: Knight_Casting1_53
+  - first:
+      213: -8188258634731190100
+    second: Knight_Casting1_54
+  - first:
+      213: 6855284425814926787
+    second: Knight_Casting1_55
+  - first:
+      213: 4844206881132127492
+    second: Knight_Casting1_56
+  - first:
+      213: -8679016037880231501
+    second: Knight_Casting1_57
+  - first:
+      213: -270219204783832561
+    second: Knight_Casting1_58
+  - first:
+      213: -3131036312955884025
+    second: Knight_Casting1_59
+  - first:
+      213: 4568328375120641193
+    second: Knight_Casting1_60
+  - first:
+      213: 2641424257700464957
+    second: Knight_Casting1_61
+  - first:
+      213: 7415183623791589248
+    second: Knight_Casting1_62
+  - first:
+      213: 3189721130606243344
+    second: Knight_Casting1_63
+  - first:
+      213: 4089825746076188137
+    second: Knight_Casting1_64
+  - first:
+      213: 1992076525520541050
+    second: Knight_Casting1_65
+  - first:
+      213: 1131505512609358589
+    second: Knight_Casting1_66
+  - first:
+      213: 5072022148248225640
+    second: Knight_Casting1_67
+  - first:
+      213: 8607794162598624175
+    second: Knight_Casting1_68
+  - first:
+      213: -5199722952229507982
+    second: Knight_Casting1_69
+  - first:
+      213: -5452648908963018655
+    second: Knight_Casting1_70
+  - first:
+      213: 5735485369217772498
+    second: Knight_Casting1_71
+  - first:
+      213: 3869675974599009559
+    second: Knight_Casting1_72
+  - first:
+      213: -7008795518853026950
+    second: Knight_Casting1_73
+  - first:
+      213: 2212266224315006227
+    second: Knight_Casting1_74
+  - first:
+      213: 8644215818476009013
+    second: Knight_Casting1_75
+  - first:
+      213: -3302819846134214118
+    second: Knight_Casting1_76
+  - first:
+      213: -453284020434036281
+    second: Knight_Casting1_77
+  - first:
+      213: 6742957470621179692
+    second: Knight_Casting1_78
+  - first:
+      213: -3648331574470153731
+    second: Knight_Casting1_79
+  - first:
+      213: 3945179846552306773
+    second: Knight_Casting1_80
+  - first:
+      213: -3489135490563495955
+    second: Knight_Casting1_81
+  - first:
+      213: -5189525405949977815
+    second: Knight_Casting1_82
+  - first:
+      213: 3069155947964772586
+    second: Knight_Casting1_83
+  - first:
+      213: -3726336011938419945
+    second: Knight_Casting1_84
+  - first:
+      213: 6213027113415597997
+    second: Knight_Casting1_85
+  - first:
+      213: 1465801699225545489
+    second: Knight_Casting1_86
+  - first:
+      213: -8610775396606966697
+    second: Knight_Casting1_87
+  - first:
+      213: 2269748426125781934
+    second: Knight_Casting1_88
+  - first:
+      213: 7295638581886286373
+    second: Knight_Casting1_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: V5_Casting1_000
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1855
+        width: 132
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22135417}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149f4006caafb77459ab006008cb9b99
+      internalID: -245442792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_001
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1863
+        width: 135
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23097827}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e14f3e3d5e928942ac9cb8a5d78a824
+      internalID: -1618893442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1866
+        width: 130
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23480663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdd6ed520f851d48ac68721b63090de
+      internalID: -806903599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_003
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1866
+        width: 136
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23480663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a742f7805a0b38c45ac702bfa975a72f
+      internalID: 115907756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_004
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1868
+        width: 134
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23743017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76ea0c784a1a8e45ab22133164f13f7
+      internalID: 1379342457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_005
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1857
+        width: 137
+        height: 190
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2236842}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94337122de573ca429c106eda6a7ce30
+      internalID: 1823791368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_006
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1861
+        width: 134
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22849463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78fbe8119919f574b96023eb206855d8
+      internalID: -2143787569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_007
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1857
+        width: 157
+        height: 190
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2236842}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42315f6264b3b2445962254aff4ac4d8
+      internalID: 1087469708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_008
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1847
+        width: 165
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2164cbb551f3d4049b08e46d246b98a8
+      internalID: -422447104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_009
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1831
+        width: 163
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19675925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431f553cc858d604ea1bc793c9ac0659
+      internalID: 1543562994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_010
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1804
+        width: 166
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17489712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a9ff71373132248b3c0f25b762b5ed
+      internalID: -972548175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_011
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 1786
+        width: 174
+        height: 261
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16283526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cb805315238b144aeefda483a4a4d0
+      internalID: -359978518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_012
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1777
+        width: 163
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f954da2cf7bd484f846e448b6aaea46
+      internalID: 1466255904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_013
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1505
+        width: 150
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20035f38c9056ea4687ab2e9de0f0c28
+      internalID: 124853317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_014
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1505
+        width: 144
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f150352a5848a62418fb38b439603992
+      internalID: 203085952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_015
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1505
+        width: 135
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df479101ccd62f0498ef60f7725a97a2
+      internalID: -1028962145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_016
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 790aa753adcda0a4f85ee4ed4dcf2db0
+      internalID: 728528734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_017
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1505
+        width: 144
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af5bf61cab34504bb711176992ed450
+      internalID: -1552120269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_018
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1505
+        width: 144
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1f3dccc2e8b3c45bfe557aedacfc73
+      internalID: 1120525233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_019
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6facc42b31ad4d14b8fdf88dfc9615a0
+      internalID: -1204898987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_020
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20de4545f279597449db36f507e0a21e
+      internalID: -1296886383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_021
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c040e2bd92f2a414bbadbd52902ca30d
+      internalID: -794978165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_022
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e0daa2cc9446c74c8769ebdac0ea24b
+      internalID: 918262622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_023
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e0717fa6b6604548b7a77b0e3414b18
+      internalID: 427343018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_024
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347d5e4f8898a154ea4ee45058ba55a6
+      internalID: -1280764372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_025
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 1505
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e60ee7134e3f4469f56cfd27bc5f68
+      internalID: -635511937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_026
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1505
+        width: 135
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61740c7cfbae3fe45b9b12b6bc091c60
+      internalID: 1585794803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_027
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1233
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f46685d14c05214e902feb0541072aa
+      internalID: -1570548525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_028
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1233
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 709952999bc3bea4daab4246ddb0acc6
+      internalID: -2121809610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_029
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1233
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc13b509b22087d46b0c53ec3e2d4f54
+      internalID: 2007284602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_030
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1233
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c96a3313ef8d5469a5bd05f910b9f1
+      internalID: 1512385471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_031
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1233
+        width: 138
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d3fffffd597dd4fad37d12838340f9
+      internalID: -775250216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_032
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1233
+        width: 144
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7701566edc7cf742b342d99cc8c4dff
+      internalID: -629276903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_033
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1233
+        width: 144
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63f2f52b2b6b634e843e611b49bef2d
+      internalID: 802994272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_034
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ed3bc4bac0c5264daffa2c03695fa44
+      internalID: 1040754828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_035
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b4d65c3db90d24a9c7af9fc0fcdf0c
+      internalID: -1812657766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_036
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bd59c41d411d0445b566f027db1e478
+      internalID: -1733678931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_037
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e1857f35e994734f988b28fe7dd1972
+      internalID: -1342989167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_038
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1233
+        width: 139
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b67813b0d38634f84d7a5af79b0428
+      internalID: 455418710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_039
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35eac65b5b6cd4e418c78bd749336003
+      internalID: -1775902517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_040
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1233
+        width: 141
+        height: 270
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1574074}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c024cbbf19beb4ca7a74f61ff441fd
+      internalID: 471719785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_041
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 974
+        width: 135
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16536964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b829ab1ef3910ae46aa5aabd4b12d1e0
+      internalID: -255127830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_042
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1000
+        width: 143
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18398269}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379384e6bf877144a981d0c874d8a54d
+      internalID: -1220876631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_043
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1004
+        width: 136
+        height: 227
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18722467}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff783a93184cce4486de9a1920ba467
+      internalID: -1980179880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_044
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1008
+        width: 135
+        height: 223
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19058296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95d831c30eddd74ba123b5426bf906a
+      internalID: 422383964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_045
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1018
+        width: 132
+        height: 213
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19953051}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b9f1832dbb72134292d08debf4b6e9d
+      internalID: 411195015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_046
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1021
+        width: 129
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5, y: 0.20238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0bd93fa70808cb4dad85aa2f6483b64
+      internalID: -160116656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_047
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1038
+        width: 140
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22020726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348a56ce14ab7fd4cae15f0e5a77f83a
+      internalID: -153878657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_048
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1033
+        width: 147
+        height: 198
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21464646}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da1e62993fb8634b9bba9eed96f3ac7
+      internalID: 1185089706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_049
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 1028
+        width: 144
+        height: 203
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2093596}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a546c3ef6d4adef4a907efe1e9a31b58
+      internalID: 944051080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_050
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1046
+        width: 157
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22972973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf737c373d6b1524eb41656964b49678
+      internalID: 1854419983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_051
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 1083
+        width: 182
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28716215}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec9af6cebf73aa489419d9b865c2e6c
+      internalID: 638401029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_052
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 1073
+        width: 198
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26898733}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c33e1d16dc756942965c3464b667dc1
+      internalID: 797907805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_053
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 1069
+        width: 204
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26234567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226f07e70a718d44ea8704bb13e31d50
+      internalID: 1224539645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_054
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 810
+        width: 190
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26234567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d2a499d13b7cb4993ae1ea8e776763
+      internalID: 1476025645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_055
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 809
+        width: 188
+        height: 163
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2607362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149fda4e85ce43b448514fc71d0a30bb
+      internalID: -141836096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_056
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 809
+        width: 189
+        height: 163
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2607362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44d4004a99e6ac549b00ea3060a53740
+      internalID: 1628427126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_057
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 809
+        width: 192
+        height: 163
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2607362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f728459b34f0d16468d7f4342ae08370
+      internalID: -1769125796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_058
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 805
+        width: 179
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0327efc2b8a1ab5458e3adb2ce613fc8
+      internalID: -133564514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_059
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 809
+        width: 194
+        height: 163
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2607362}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d542cdbc16a21fd4cbd08b0b9e70f09a
+      internalID: 1127383325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_060
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 810
+        width: 180
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26234567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5d2083561c5ec458a35636dfc8fde2
+      internalID: -1937208853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_061
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 808
+        width: 180
+        height: 164
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25914633}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ef0bd0d8c75c54ab180770d66027fd
+      internalID: -2014692040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_062
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 807
+        width: 201
+        height: 165
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25757575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104ae378d87158049b6230a1617d2047
+      internalID: 831766003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_063
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 808
+        width: 191
+        height: 164
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25914633}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c092d818cc19e45b439b59872b5ac1
+      internalID: 1156262581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_064
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 636
+        width: 187
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad1a45deb7c84340a70fd541665143f
+      internalID: 424664482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_065
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 637
+        width: 193
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2560241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd322145b567174db114f69af4834fd
+      internalID: -838630165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_066
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 636
+        width: 196
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 416adeffb0070af45b7dabb2351715bd
+      internalID: -1316681427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_067
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 635
+        width: 195
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25297618}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853d86a7ff1acdf459b4b24d9547534b
+      internalID: -115286225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_068
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 636
+        width: 194
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca71e75835dcf9846b080f8496330f89
+      internalID: 1282118136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_069
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 636
+        width: 187
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a0d0cf233a973142aac9be3e7a3f731
+      internalID: 1453001007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_070
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 636
+        width: 200
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63eecd56a752d764691df86ae2645a07
+      internalID: -1620054060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_071
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 637
+        width: 199
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2560241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67616ae541204f44909db765d93135b
+      internalID: 1642631698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_072
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 636
+        width: 180
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25449103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d466aa345b5a38b458cbaaf1c56df82e
+      internalID: 1170967881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_073
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 637
+        width: 175
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2560241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61184c5554df0b944b173235b88df188
+      internalID: 2074431396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_074
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 473
+        width: 184
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.265625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785c86f5f3c3b4944b1da6468988dacd
+      internalID: 1721487544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_075
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 482
+        width: 163
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28145695}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01dff3b696b441648861a6195af0e045
+      internalID: -96208724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_076
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 490
+        width: 184
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2972028}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 542a81b1e840fee4ab996570adb37eff
+      internalID: 405342591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_077
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 493
+        width: 188
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.30357143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293ea3fd3b018ea429aa3bfafcd6ed71
+      internalID: 674863972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_078
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 486
+        width: 182
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28911564}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e94b9cb7c386194ca4fc112ea12632f
+      internalID: 891023284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_079
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 484
+        width: 183
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2852349}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c37fefce64b8cc54d99fc0a6e457aea5
+      internalID: 294020637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_080
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 472
+        width: 168
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26397514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d1c75fb22042d4194434a5e31e1f9e
+      internalID: 2065910623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_081
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 473
+        width: 179
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.265625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 434adbcf66b1e3346835768899f7a436
+      internalID: -489532107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_082
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 467
+        width: 166
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2560241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 520260e1a81a3344f8a506e62646a928
+      internalID: -1375812350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_083
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 467
+        width: 162
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2560241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57e662b3d1f9dbe4e8078f509610ee3c
+      internalID: -660449501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_084
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 465
+        width: 153
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25297618}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3008f36d1cc6d64fab29e3fcca6598e
+      internalID: 319309843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_085
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 290
+        width: 152
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24566475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50bcc1d8d2412040bfaa9bafd6775b6
+      internalID: -292250512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_086
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 278
+        width: 148
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22972973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623c2d3a8737a2b49a8b8e0758885631
+      internalID: -1422065714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_087
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 278
+        width: 140
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22972973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75700cfa51bc4834e9c89af558862b2b
+      internalID: -707338851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_088
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 275
+        width: 138
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22606383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4413acfd25f4d754db75bbedc191207b
+      internalID: 171385259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: V5_Casting1_089
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 272
+        width: 134
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2225131}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912643713092d224a898163383e4e351
+      internalID: -115525748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      V5_Casting1_000: -245442792
+      V5_Casting1_001: -1618893442
+      V5_Casting1_002: -806903599
+      V5_Casting1_003: 115907756
+      V5_Casting1_004: 1379342457
+      V5_Casting1_005: 1823791368
+      V5_Casting1_006: -2143787569
+      V5_Casting1_007: 1087469708
+      V5_Casting1_008: -422447104
+      V5_Casting1_009: 1543562994
+      V5_Casting1_010: -972548175
+      V5_Casting1_011: -359978518
+      V5_Casting1_012: 1466255904
+      V5_Casting1_013: 124853317
+      V5_Casting1_014: 203085952
+      V5_Casting1_015: -1028962145
+      V5_Casting1_016: 728528734
+      V5_Casting1_017: -1552120269
+      V5_Casting1_018: 1120525233
+      V5_Casting1_019: -1204898987
+      V5_Casting1_020: -1296886383
+      V5_Casting1_021: -794978165
+      V5_Casting1_022: 918262622
+      V5_Casting1_023: 427343018
+      V5_Casting1_024: -1280764372
+      V5_Casting1_025: -635511937
+      V5_Casting1_026: 1585794803
+      V5_Casting1_027: -1570548525
+      V5_Casting1_028: -2121809610
+      V5_Casting1_029: 2007284602
+      V5_Casting1_030: 1512385471
+      V5_Casting1_031: -775250216
+      V5_Casting1_032: -629276903
+      V5_Casting1_033: 802994272
+      V5_Casting1_034: 1040754828
+      V5_Casting1_035: -1812657766
+      V5_Casting1_036: -1733678931
+      V5_Casting1_037: -1342989167
+      V5_Casting1_038: 455418710
+      V5_Casting1_039: -1775902517
+      V5_Casting1_040: 471719785
+      V5_Casting1_041: -255127830
+      V5_Casting1_042: -1220876631
+      V5_Casting1_043: -1980179880
+      V5_Casting1_044: 422383964
+      V5_Casting1_045: 411195015
+      V5_Casting1_046: -160116656
+      V5_Casting1_047: -153878657
+      V5_Casting1_048: 1185089706
+      V5_Casting1_049: 944051080
+      V5_Casting1_050: 1854419983
+      V5_Casting1_051: 638401029
+      V5_Casting1_052: 797907805
+      V5_Casting1_053: 1224539645
+      V5_Casting1_054: 1476025645
+      V5_Casting1_055: -141836096
+      V5_Casting1_056: 1628427126
+      V5_Casting1_057: -1769125796
+      V5_Casting1_058: -133564514
+      V5_Casting1_059: 1127383325
+      V5_Casting1_060: -1937208853
+      V5_Casting1_061: -2014692040
+      V5_Casting1_062: 831766003
+      V5_Casting1_063: 1156262581
+      V5_Casting1_064: 424664482
+      V5_Casting1_065: -838630165
+      V5_Casting1_066: -1316681427
+      V5_Casting1_067: -115286225
+      V5_Casting1_068: 1282118136
+      V5_Casting1_069: 1453001007
+      V5_Casting1_070: -1620054060
+      V5_Casting1_071: 1642631698
+      V5_Casting1_072: 1170967881
+      V5_Casting1_073: 2074431396
+      V5_Casting1_074: 1721487544
+      V5_Casting1_075: -96208724
+      V5_Casting1_076: 405342591
+      V5_Casting1_077: 674863972
+      V5_Casting1_078: 891023284
+      V5_Casting1_079: 294020637
+      V5_Casting1_080: 2065910623
+      V5_Casting1_081: -489532107
+      V5_Casting1_082: -1375812350
+      V5_Casting1_083: -660449501
+      V5_Casting1_084: 319309843
+      V5_Casting1_085: -292250512
+      V5_Casting1_086: -1422065714
+      V5_Casting1_087: -707338851
+      V5_Casting1_088: 171385259
+      V5_Casting1_089: -115525748
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

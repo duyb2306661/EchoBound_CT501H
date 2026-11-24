@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 72f7114ea2ae7e34abfc090128277fb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7494091252354300722
+    second: HuskSource_skeleton_0
+  - first:
+      213: -5964832854470694266
+    second: HuskSource_skeleton_1
+  - first:
+      213: -6778330769229721314
+    second: HuskSource_skeleton_2
+  - first:
+      213: -2635447366436378147
+    second: HuskSource_skeleton_3
+  - first:
+      213: 5522928999691723582
+    second: HuskSource_skeleton_4
+  - first:
+      213: 4519275742490750984
+    second: HuskSource_skeleton_5
+  - first:
+      213: 5427638258074024658
+    second: HuskSource_skeleton_6
+  - first:
+      213: 6548655422446893633
+    second: HuskSource_skeleton_7
+  - first:
+      213: 2167260249008652044
+    second: HuskSource_skeleton_8
+  - first:
+      213: -485036449805011753
+    second: HuskSource_skeleton_9
+  - first:
+      213: -7033431156131745611
+    second: HuskSource_skeleton_10
+  - first:
+      213: -605774083003985096
+    second: HuskSource_skeleton_11
+  - first:
+      213: -4628494492500345871
+    second: HuskSource_skeleton_12
+  - first:
+      213: -5408271875267605830
+    second: HuskSource_skeleton_13
+  - first:
+      213: -5840053355157140247
+    second: HuskSource_skeleton_14
+  - first:
+      213: 284838532608100931
+    second: HuskSource_skeleton_15
+  - first:
+      213: 8946077707379340013
+    second: HuskSource_skeleton_16
+  - first:
+      213: 2079924255215589318
+    second: HuskSource_skeleton_17
+  - first:
+      213: -4902631095102009098
+    second: HuskSource_skeleton_18
+  - first:
+      213: 4383607141238191755
+    second: HuskSource_skeleton_19
+  - first:
+      213: -8225557838042384204
+    second: HuskSource_skeleton_20
+  - first:
+      213: 2769598304910335563
+    second: HuskSource_skeleton_21
+  - first:
+      213: 2212801292355116955
+    second: HuskSource_skeleton_22
+  - first:
+      213: 923350157186339113
+    second: HuskSource_skeleton_23
+  - first:
+      213: 1311982385665673807
+    second: HuskSource_skeleton_24
+  - first:
+      213: 1516759381945914391
+    second: HuskSource_skeleton_25
+  - first:
+      213: 5528322109173885038
+    second: HuskSource_skeleton_26
+  - first:
+      213: -1515908683893943893
+    second: HuskSource_skeleton_27
+  - first:
+      213: 7433803229188906879
+    second: HuskSource_skeleton_28
+  - first:
+      213: -8677977580820223658
+    second: HuskSource_skeleton_29
+  - first:
+      213: -845538763704204053
+    second: HuskSource_skeleton_30
+  - first:
+      213: -5546972651045783889
+    second: HuskSource_skeleton_31
+  - first:
+      213: 621819044984139376
+    second: HuskSource_skeleton_32
+  - first:
+      213: 1481177081718671751
+    second: HuskSource_skeleton_33
+  - first:
+      213: -1362614769985847509
+    second: HuskSource_skeleton_34
+  - first:
+      213: 3475868077998796706
+    second: HuskSource_skeleton_35
+  - first:
+      213: -1929868002814598948
+    second: HuskSource_skeleton_36
+  - first:
+      213: -6693444678023156516
+    second: HuskSource_skeleton_37
+  - first:
+      213: -6287340368731716851
+    second: HuskSource_skeleton_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HuskSource_skeleton_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec44f0d16b3aff790800000000000000
+      internalID: -7494091252354300722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ae1b43f18a83da0800000000000000
+      internalID: -5964832854470694266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1156f914188ee1a0800000000000000
+      internalID: -6778330769229721314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 9
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9225b55920d6bd0800000000000000
+      internalID: -2635447366436378147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 8
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33245ad9a265ac40800000000000000
+      internalID: 5522928999691723582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 8
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8007339f751b7be30800000000000000
+      internalID: 4519275742490750984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_6
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da72d52d38d25b40800000000000000
+      internalID: 5427638258074024658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_7
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14af163196f71ea50800000000000000
+      internalID: 6548655422446893633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_8
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f3cfdb6b7a31e10800000000000000
+      internalID: 2167260249008652044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_9
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d471423bedc449f0800000000000000
+      internalID: -485036449805011753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03a92d0ab346e90800000000000000
+      internalID: -7033431156131745611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_11
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833d8685eabd797f0800000000000000
+      internalID: -605774083003985096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 8
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb3aa928c844cfb0800000000000000
+      internalID: -4628494492500345871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_13
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 8
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba40f93265f1f4b0800000000000000
+      internalID: -5408271875267605830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecc7885a66f3fea0800000000000000
+      internalID: -5840053355157140247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_15
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a0372e223f3f300800000000000000
+      internalID: 284838532608100931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_16
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 8
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2f269c64ad62c70800000000000000
+      internalID: 8946077707379340013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_17
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c718d717106ddc10800000000000000
+      internalID: 2079924255215589318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_18
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f019a78efa56fbb0800000000000000
+      internalID: -4902631095102009098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b863e583873b5dc30800000000000000
+      internalID: 4383607141238191755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_20
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 8
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8bd082ab2f8dd80800000000000000
+      internalID: -8225557838042384204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_21
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 8
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e54befbf69f6620800000000000000
+      internalID: 2769598304910335563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_22
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 8
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f1a5d2d0375be10800000000000000
+      internalID: 2212801292355116955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_23
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 8
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921946a631660dc00800000000000000
+      internalID: 923350157186339113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_24
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a0c215709153210800000000000000
+      internalID: 1311982385665673807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_25
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 8
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71490aa2f9c9c0510800000000000000
+      internalID: 1516759381945914391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_26
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e686f310bab88bc40800000000000000
+      internalID: 5528322109173885038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_27
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba15298651966fae0800000000000000
+      internalID: -1515908683893943893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_28
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fd4f5a6ac2a2760800000000000000
+      internalID: 7433803229188906879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_29
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659286e3e51a19780800000000000000
+      internalID: -8677977580820223658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_30
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4869969fa0444f0800000000000000
+      internalID: -845538763704204053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_31
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 8
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6fb9353c13503b0800000000000000
+      internalID: -5546972651045783889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_32
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 8
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e2ada702521a800800000000000000
+      internalID: 621819044984139376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_33
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7898a4d45b23e8410800000000000000
+      internalID: 1481177081718671751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_34
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ffa4d0615071de0800000000000000
+      internalID: -1362614769985847509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_35
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afec3bd993cc3030800000000000000
+      internalID: 3475868077998796706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_36
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 8
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0e7dcb64bb735e0800000000000000
+      internalID: -1929868002814598948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_37
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 8
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc63ba578b1c13a0800000000000000
+      internalID: -6693444678023156516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HuskSource_skeleton_38
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03c5c31f31eeb8a0800000000000000
+      internalID: -6287340368731716851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HuskSource_skeleton_0: -7494091252354300722
+      HuskSource_skeleton_1: -5964832854470694266
+      HuskSource_skeleton_10: -7033431156131745611
+      HuskSource_skeleton_11: -605774083003985096
+      HuskSource_skeleton_12: -4628494492500345871
+      HuskSource_skeleton_13: -5408271875267605830
+      HuskSource_skeleton_14: -5840053355157140247
+      HuskSource_skeleton_15: 284838532608100931
+      HuskSource_skeleton_16: 8946077707379340013
+      HuskSource_skeleton_17: 2079924255215589318
+      HuskSource_skeleton_18: -4902631095102009098
+      HuskSource_skeleton_19: 4383607141238191755
+      HuskSource_skeleton_2: -6778330769229721314
+      HuskSource_skeleton_20: -8225557838042384204
+      HuskSource_skeleton_21: 2769598304910335563
+      HuskSource_skeleton_22: 2212801292355116955
+      HuskSource_skeleton_23: 923350157186339113
+      HuskSource_skeleton_24: 1311982385665673807
+      HuskSource_skeleton_25: 1516759381945914391
+      HuskSource_skeleton_26: 5528322109173885038
+      HuskSource_skeleton_27: -1515908683893943893
+      HuskSource_skeleton_28: 7433803229188906879
+      HuskSource_skeleton_29: -8677977580820223658
+      HuskSource_skeleton_3: -2635447366436378147
+      HuskSource_skeleton_30: -845538763704204053
+      HuskSource_skeleton_31: -5546972651045783889
+      HuskSource_skeleton_32: 621819044984139376
+      HuskSource_skeleton_33: 1481177081718671751
+      HuskSource_skeleton_34: -1362614769985847509
+      HuskSource_skeleton_35: 3475868077998796706
+      HuskSource_skeleton_36: -1929868002814598948
+      HuskSource_skeleton_37: -6693444678023156516
+      HuskSource_skeleton_38: -6287340368731716851
+      HuskSource_skeleton_4: 5522928999691723582
+      HuskSource_skeleton_5: 4519275742490750984
+      HuskSource_skeleton_6: 5427638258074024658
+      HuskSource_skeleton_7: 6548655422446893633
+      HuskSource_skeleton_8: 2167260249008652044
+      HuskSource_skeleton_9: -485036449805011753
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
