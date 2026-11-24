@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0348a6ffb02f304890fe29ff4acaf0a, type: 3}
+  m_Name: D_NameScribe_MaraFragment
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - speakerKey: speaker.name_scribe
+    textKey: dialogue.name_scribe.mara.01
+    portrait: {fileID: 0}
+  - speakerKey: speaker.protagonist
+    textKey: dialogue.name_scribe.mara.02
+    portrait: {fileID: 0}
+  - speakerKey: speaker.name_scribe
+    textKey: dialogue.name_scribe.mara.03
+    portrait: {fileID: 0}
+  - speakerKey: speaker.name_scribe
+    textKey: dialogue.name_scribe.mara.04
+    portrait: {fileID: 0}
+  - speakerKey: speaker.protagonist
+    textKey: dialogue.name_scribe.mara.05
+    portrait: {fileID: 0}
+  - speakerKey: speaker.name_scribe
+    textKey: dialogue.name_scribe.mara.06
+    portrait: {fileID: 0}
+  - speakerKey: speaker.archive_ledger
+    textKey: dialogue.name_scribe.mara.07
+    portrait: {fileID: 0}
+  - speakerKey: speaker.name_scribe
+    textKey: dialogue.name_scribe.mara.08
+    portrait: {fileID: 0}

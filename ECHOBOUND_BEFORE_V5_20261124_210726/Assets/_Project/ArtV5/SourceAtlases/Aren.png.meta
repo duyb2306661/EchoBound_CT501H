@@ -1,0 +1,6591 @@
+fileFormatVersion: 2
+guid: 368b60e00efeaaa4c8ddf22bb6101388
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -783106491910683195
+    second: Aren_0
+  - first:
+      213: -6272990974217296321
+    second: Aren_1
+  - first:
+      213: 8409341692005240572
+    second: Aren_2
+  - first:
+      213: -6466710329050936578
+    second: Aren_3
+  - first:
+      213: -7043896436284956602
+    second: Aren_4
+  - first:
+      213: 1154393353673344164
+    second: Aren_5
+  - first:
+      213: -291721988192898370
+    second: Aren_6
+  - first:
+      213: 303774750748210511
+    second: Aren_7
+  - first:
+      213: -761176463371144250
+    second: Aren_8
+  - first:
+      213: -6249267338130553540
+    second: Aren_9
+  - first:
+      213: -5092966976907763019
+    second: Aren_10
+  - first:
+      213: -5740294526279399912
+    second: Aren_11
+  - first:
+      213: -2821561357092338346
+    second: Aren_12
+  - first:
+      213: 1138484207890123636
+    second: Aren_13
+  - first:
+      213: 1349398756215341486
+    second: Aren_14
+  - first:
+      213: -821135804923326552
+    second: Aren_15
+  - first:
+      213: 3307986565543164509
+    second: Aren_16
+  - first:
+      213: -3693222759872625029
+    second: Aren_17
+  - first:
+      213: -1444561329351675621
+    second: Aren_18
+  - first:
+      213: 9021482741404144269
+    second: Aren_19
+  - first:
+      213: 1381084663391393573
+    second: Aren_20
+  - first:
+      213: -5847479258675782196
+    second: Aren_21
+  - first:
+      213: 6732806262451010171
+    second: Aren_22
+  - first:
+      213: -4227324364976189319
+    second: Aren_23
+  - first:
+      213: 4050435051149437726
+    second: Aren_24
+  - first:
+      213: -2868687231035792077
+    second: Aren_25
+  - first:
+      213: 2850530122888646666
+    second: Aren_26
+  - first:
+      213: 5711568332665130967
+    second: Aren_27
+  - first:
+      213: -8763845355771351505
+    second: Aren_28
+  - first:
+      213: 775031759510288930
+    second: Aren_29
+  - first:
+      213: 282034987799329815
+    second: Aren_30
+  - first:
+      213: 696710639467971524
+    second: Aren_31
+  - first:
+      213: 9054781353250365864
+    second: Aren_32
+  - first:
+      213: 4092375945104331760
+    second: Aren_33
+  - first:
+      213: 221669412461095937
+    second: Aren_34
+  - first:
+      213: -9020120290575437165
+    second: Aren_35
+  - first:
+      213: -3609176497382026950
+    second: Aren_36
+  - first:
+      213: 4585294512857141725
+    second: Aren_37
+  - first:
+      213: 2604558641275735198
+    second: Aren_38
+  - first:
+      213: -763382348644143796
+    second: Aren_39
+  - first:
+      213: 3557969975682703529
+    second: Aren_40
+  - first:
+      213: 8905537336577185099
+    second: Aren_41
+  - first:
+      213: -7478715963120355318
+    second: Aren_42
+  - first:
+      213: 4268249290183555367
+    second: Aren_43
+  - first:
+      213: -6787229118939992066
+    second: Aren_44
+  - first:
+      213: -915378299482919368
+    second: Aren_45
+  - first:
+      213: -706295877155207481
+    second: Aren_46
+  - first:
+      213: 2366151952171016661
+    second: Aren_47
+  - first:
+      213: -8779929446107933994
+    second: Aren_48
+  - first:
+      213: 2788904675159997318
+    second: Aren_49
+  - first:
+      213: -1328669634330872089
+    second: Aren_50
+  - first:
+      213: -5409946409688413384
+    second: Aren_51
+  - first:
+      213: 4913841223295831107
+    second: Aren_52
+  - first:
+      213: 3952613697367127906
+    second: Aren_53
+  - first:
+      213: 5962984865166711344
+    second: Aren_54
+  - first:
+      213: 5880110684161827728
+    second: Aren_55
+  - first:
+      213: -2270380503586589023
+    second: Aren_56
+  - first:
+      213: 4796046678232380532
+    second: Aren_57
+  - first:
+      213: -7537968558563843546
+    second: Aren_58
+  - first:
+      213: -6509795632678670628
+    second: Aren_59
+  - first:
+      213: -3341133460546633989
+    second: Aren_60
+  - first:
+      213: -8762640923214680721
+    second: Aren_61
+  - first:
+      213: 1990122330002158826
+    second: Aren_62
+  - first:
+      213: 1444838948195837561
+    second: Aren_63
+  - first:
+      213: -675614811723658487
+    second: Aren_64
+  - first:
+      213: 4958948685515115426
+    second: Aren_65
+  - first:
+      213: 7908175707865692442
+    second: Aren_66
+  - first:
+      213: 7998154079739654064
+    second: Aren_67
+  - first:
+      213: -5247954243214597875
+    second: Aren_68
+  - first:
+      213: -4456040806157019176
+    second: Aren_69
+  - first:
+      213: 3717687566243023286
+    second: Aren_70
+  - first:
+      213: -1146116146610411822
+    second: Aren_71
+  - first:
+      213: 6370674469356787603
+    second: Aren_72
+  - first:
+      213: -5620578064547579328
+    second: Aren_73
+  - first:
+      213: -7777151246276608513
+    second: Aren_74
+  - first:
+      213: -5986385096562912431
+    second: Aren_75
+  - first:
+      213: 1527795877279001425
+    second: Aren_76
+  - first:
+      213: -3091595252887070774
+    second: Aren_77
+  - first:
+      213: 5550819598236975650
+    second: Aren_78
+  - first:
+      213: -8045318098992291552
+    second: Aren_79
+  - first:
+      213: 1766264576828695074
+    second: Aren_80
+  - first:
+      213: 6886289441905198440
+    second: Aren_81
+  - first:
+      213: -8477474296013001444
+    second: Aren_82
+  - first:
+      213: 8909177012884873264
+    second: Aren_83
+  - first:
+      213: -1794594096391629564
+    second: Aren_84
+  - first:
+      213: 9052271075705023846
+    second: Aren_85
+  - first:
+      213: -977812560244897811
+    second: Aren_86
+  - first:
+      213: -4888239497263287503
+    second: Aren_87
+  - first:
+      213: -5660645990320057548
+    second: Aren_88
+  - first:
+      213: -7735564298629514420
+    second: Aren_89
+  - first:
+      213: 7091498456437843217
+    second: Aren_90
+  - first:
+      213: 2422240326935773918
+    second: Aren_91
+  - first:
+      213: -3237958073158662386
+    second: Aren_92
+  - first:
+      213: -5241934501900664766
+    second: Aren_93
+  - first:
+      213: 8913290008939718281
+    second: Aren_94
+  - first:
+      213: -743970033921114824
+    second: Aren_95
+  - first:
+      213: 3672529400707767453
+    second: Aren_96
+  - first:
+      213: -8284105343845268275
+    second: Aren_97
+  - first:
+      213: 8253693137731012087
+    second: Aren_98
+  - first:
+      213: 2650227408814469160
+    second: Aren_99
+  - first:
+      213: 4647372854022007593
+    second: Aren_100
+  - first:
+      213: 3517696741199405758
+    second: Aren_101
+  - first:
+      213: 5839474205785883539
+    second: Aren_102
+  - first:
+      213: -7067878242548185739
+    second: Aren_103
+  - first:
+      213: -710560397826675434
+    second: Aren_104
+  - first:
+      213: 6203240998935911091
+    second: Aren_105
+  - first:
+      213: -2269117807095333575
+    second: Aren_106
+  - first:
+      213: 7642244936093105660
+    second: Aren_107
+  - first:
+      213: 404842914233334485
+    second: Aren_108
+  - first:
+      213: 5777178737115332090
+    second: Aren_109
+  - first:
+      213: 2297959524578662645
+    second: Aren_110
+  - first:
+      213: -5457872105147911001
+    second: Aren_111
+  - first:
+      213: -557668813993076434
+    second: Aren_112
+  - first:
+      213: 2703393539376232119
+    second: Aren_113
+  - first:
+      213: -5957937182524844960
+    second: Aren_114
+  - first:
+      213: -3793909002398820631
+    second: Aren_115
+  - first:
+      213: 7212603239268009949
+    second: Aren_116
+  - first:
+      213: 2381025612771751438
+    second: Aren_117
+  - first:
+      213: -488556319401605975
+    second: Aren_118
+  - first:
+      213: 2180467046355522608
+    second: Aren_119
+  - first:
+      213: -5646651678127281186
+    second: Aren_120
+  - first:
+      213: 2355751219046400224
+    second: Aren_121
+  - first:
+      213: 7850572126352255206
+    second: Aren_122
+  - first:
+      213: 1675504950519452480
+    second: Aren_123
+  - first:
+      213: -1645744151843977468
+    second: Aren_124
+  - first:
+      213: 8345776152833060760
+    second: Aren_125
+  - first:
+      213: -5737857354819736007
+    second: Aren_126
+  - first:
+      213: -1739341748399860268
+    second: Aren_127
+  - first:
+      213: -4075076293844822419
+    second: Aren_128
+  - first:
+      213: -6137113771643932454
+    second: Aren_129
+  - first:
+      213: -4756947705052065332
+    second: Aren_130
+  - first:
+      213: -2545095034206869795
+    second: Aren_131
+  - first:
+      213: -227839940939946779
+    second: Aren_132
+  - first:
+      213: 6170314884431937153
+    second: Aren_133
+  - first:
+      213: -7168778555942734760
+    second: Aren_134
+  - first:
+      213: 5853690377683968793
+    second: Aren_135
+  - first:
+      213: -1069825684711653085
+    second: Aren_136
+  - first:
+      213: 4458050887582051657
+    second: Aren_137
+  - first:
+      213: 2158501199904162716
+    second: Aren_138
+  - first:
+      213: 8205691074162749049
+    second: Aren_139
+  - first:
+      213: 139000493291852194
+    second: Aren_140
+  - first:
+      213: 6745920542930201607
+    second: Aren_141
+  - first:
+      213: -8212851196687354727
+    second: Aren_142
+  - first:
+      213: -4116164874768743719
+    second: Aren_143
+  - first:
+      213: 8113885436900639866
+    second: Aren_144
+  - first:
+      213: -7338471530157805099
+    second: Aren_145
+  - first:
+      213: 229526909678820213
+    second: Aren_146
+  - first:
+      213: -9213156405285402106
+    second: Aren_147
+  - first:
+      213: -2366601635118275605
+    second: Aren_148
+  - first:
+      213: -5119625467908008600
+    second: Aren_149
+  - first:
+      213: 6475761683342168088
+    second: Aren_150
+  - first:
+      213: 868701743388386649
+    second: Aren_151
+  - first:
+      213: 1532378347387831916
+    second: Aren_152
+  - first:
+      213: 6092645774851099719
+    second: Aren_153
+  - first:
+      213: 1674047609131414361
+    second: Aren_154
+  - first:
+      213: -3124628433821885631
+    second: Aren_155
+  - first:
+      213: -1301906332497216908
+    second: Aren_156
+  - first:
+      213: 6981518549391797539
+    second: Aren_157
+  - first:
+      213: -6785373113296622270
+    second: Aren_158
+  - first:
+      213: 7494677584116592248
+    second: Aren_159
+  - first:
+      213: -979452584558767674
+    second: Aren_160
+  - first:
+      213: 775225192191384207
+    second: Aren_161
+  - first:
+      213: -7099685243113800493
+    second: Aren_162
+  - first:
+      213: -4320486161653961261
+    second: Aren_163
+  - first:
+      213: 3587264587440919868
+    second: Aren_164
+  - first:
+      213: 2579216493131381494
+    second: Aren_165
+  - first:
+      213: -1284150308368794528
+    second: Aren_166
+  - first:
+      213: 8567468519328454036
+    second: Aren_167
+  - first:
+      213: -6555177798584879045
+    second: Aren_168
+  - first:
+      213: 135170174910126769
+    second: Aren_169
+  - first:
+      213: -7624701316096073144
+    second: Aren_170
+  - first:
+      213: -1006971743192629701
+    second: Aren_171
+  - first:
+      213: -9161557902878673312
+    second: Aren_172
+  - first:
+      213: 754810044362367240
+    second: Aren_173
+  - first:
+      213: -383783001280220742
+    second: Aren_174
+  - first:
+      213: 4906506055951164887
+    second: Aren_175
+  - first:
+      213: -6724969734897635270
+    second: Aren_176
+  - first:
+      213: 8141671463747377030
+    second: Aren_177
+  - first:
+      213: -7466052185445171628
+    second: Aren_178
+  - first:
+      213: 8186295982038597255
+    second: Aren_179
+  - first:
+      213: 4444408844146535672
+    second: Aren_180
+  - first:
+      213: 7336665530438831692
+    second: Aren_181
+  - first:
+      213: 8002796923456875324
+    second: Aren_182
+  - first:
+      213: 3297228356870193494
+    second: Aren_183
+  - first:
+      213: 2480214475594188951
+    second: Aren_184
+  - first:
+      213: 5597806294073860435
+    second: Aren_185
+  - first:
+      213: -9032534972211311345
+    second: Aren_186
+  - first:
+      213: 7657033137975929771
+    second: Aren_187
+  - first:
+      213: 3167955841771248262
+    second: Aren_188
+  - first:
+      213: -6987047246655824407
+    second: Aren_189
+  - first:
+      213: 4132174635305579675
+    second: Aren_190
+  - first:
+      213: -3747434246223749561
+    second: Aren_191
+  - first:
+      213: -7495546682848212261
+    second: Aren_192
+  - first:
+      213: 909260027483031123
+    second: Aren_193
+  - first:
+      213: -5104190383167481877
+    second: Aren_194
+  - first:
+      213: 2797090791958037462
+    second: Aren_195
+  - first:
+      213: 1028947886823164952
+    second: Aren_196
+  - first:
+      213: 4983215553051592960
+    second: Aren_197
+  - first:
+      213: -628803097718895644
+    second: Aren_198
+  - first:
+      213: 3381132443524720670
+    second: Aren_199
+  - first:
+      213: -5250353837010460512
+    second: Aren_200
+  - first:
+      213: 4731337705333283671
+    second: Aren_201
+  - first:
+      213: -5843219693970625952
+    second: Aren_202
+  - first:
+      213: 6174906783622901197
+    second: Aren_203
+  - first:
+      213: -2803734269766625700
+    second: Aren_204
+  - first:
+      213: -68070746183169749
+    second: Aren_205
+  - first:
+      213: 1944907980063433147
+    second: Aren_206
+  - first:
+      213: 4750579943118102787
+    second: Aren_207
+  - first:
+      213: 1052854440844687408
+    second: Aren_208
+  - first:
+      213: -7358845536465689995
+    second: Aren_209
+  - first:
+      213: -5863620692681008997
+    second: Aren_210
+  - first:
+      213: -8068012173601515999
+    second: Aren_211
+  - first:
+      213: -1171797005450850362
+    second: Aren_212
+  - first:
+      213: 6610374444531228220
+    second: Aren_213
+  - first:
+      213: -8254214311586789628
+    second: Aren_214
+  - first:
+      213: -1613287006214023644
+    second: Aren_215
+  - first:
+      213: 2694235956550756593
+    second: Aren_216
+  - first:
+      213: -2435198966647465351
+    second: Aren_217
+  - first:
+      213: 9090396933333866791
+    second: Aren_218
+  - first:
+      213: 1941500557632132201
+    second: Aren_219
+  - first:
+      213: -2695817313650862687
+    second: Aren_220
+  - first:
+      213: 1155427509790263999
+    second: Aren_221
+  - first:
+      213: 8998882778055171360
+    second: Aren_222
+  - first:
+      213: 6974355449954013027
+    second: Aren_223
+  - first:
+      213: -185218243214090644
+    second: Aren_224
+  - first:
+      213: -2875746984810499943
+    second: Aren_225
+  - first:
+      213: -714095484915571604
+    second: Aren_226
+  - first:
+      213: 4027443795242090778
+    second: Aren_227
+  - first:
+      213: 2760320727762863213
+    second: Aren_228
+  - first:
+      213: 6146292677434583713
+    second: Aren_229
+  - first:
+      213: -7881385996716718557
+    second: Aren_230
+  - first:
+      213: 7743550694557621131
+    second: Aren_231
+  - first:
+      213: -3491784493837696553
+    second: Aren_232
+  - first:
+      213: -6929188188018398745
+    second: Aren_233
+  - first:
+      213: -2479546086929598412
+    second: Aren_234
+  - first:
+      213: -286845220991894519
+    second: Aren_235
+  - first:
+      213: -941199778857810869
+    second: Aren_236
+  - first:
+      213: -8860267395958873698
+    second: Aren_237
+  - first:
+      213: -6722610679310819733
+    second: Aren_238
+  - first:
+      213: -197627637314631591
+    second: Aren_239
+  - first:
+      213: -6657393200499402581
+    second: Aren_240
+  - first:
+      213: -1524179955858326023
+    second: Aren_241
+  - first:
+      213: 59294873223623175
+    second: Aren_242
+  - first:
+      213: -4869040306480445124
+    second: Aren_243
+  - first:
+      213: 5734784938965362698
+    second: Aren_244
+  - first:
+      213: 5306388879324789699
+    second: Aren_245
+  - first:
+      213: -6212638326898683054
+    second: Aren_246
+  - first:
+      213: 9002460909703384076
+    second: Aren_247
+  - first:
+      213: 7093155703108366088
+    second: Aren_248
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aren_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 903
+        width: 301
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c58c507bc8d125f0800000000000000
+      internalID: -783106491910683195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1213
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36eb86d1fbd1f8a0800000000000000
+      internalID: -6272990974217296321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_2
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 907
+        width: 226
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfecadad6bbf3b470800000000000000
+      internalID: 8409341692005240572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_3
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1189
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efac193c731a146a0800000000000000
+      internalID: -6466710329050936578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_4
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 582
+        width: 367
+        height: 655
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406898e28d0f3e90800000000000000
+      internalID: -7043896436284956602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_5
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1221
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a485c093aa350010800000000000000
+      internalID: 1154393353673344164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_6
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 891
+        width: 311
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb27798b56893fbf0800000000000000
+      internalID: -291721988192898370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_7
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1189
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45741eb689373400800000000000000
+      internalID: 303774750748210511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_8
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1156
+        width: 54
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3ff591a02cf65f0800000000000000
+      internalID: -761176463371144250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_9
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1196
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35074c47742649a0800000000000000
+      internalID: -6249267338130553540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_10
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1190
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b22e98a4852259b0800000000000000
+      internalID: -5092966976907763019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_11
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1190
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8164ffeaa806650b0800000000000000
+      internalID: -5740294526279399912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_12
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1132
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655ca8e15ecc7d8d0800000000000000
+      internalID: -2821561357092338346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1151
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bcea9ea55bccf00800000000000000
+      internalID: 1138484207890123636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_14
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1c194f4070ab210800000000000000
+      internalID: 1349398756215341486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_15
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1156
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afc033065dba94f0800000000000000
+      internalID: -821135804923326552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_16
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1160
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5af6f0414458ed20800000000000000
+      internalID: 3307986565543164509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_17
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1168
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b768769a7790fbcc0800000000000000
+      internalID: -3693222759872625029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_18
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1134
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b113ab3ef13e3fbe0800000000000000
+      internalID: -1444561329351675621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_19
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1136
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8216b461ceb23d70800000000000000
+      internalID: 9021482741404144269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_20
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1138
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5271f2e1f299a2310800000000000000
+      internalID: 1381084663391393573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_21
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1140
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd5a23789499dea0800000000000000
+      internalID: -5847479258675782196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_22
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1146
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7afaeeaf9bbf6d50800000000000000
+      internalID: 6732806262451010171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_23
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1115
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9709d3b23e68555c0800000000000000
+      internalID: -4227324364976189319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_24
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1114
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bad890839063830800000000000000
+      internalID: 4050435051149437726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_25
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1080
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335a96e89206038d0800000000000000
+      internalID: -2868687231035792077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_26
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1131
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0014544b0e1f8720800000000000000
+      internalID: 2850530122888646666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_27
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1130
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df00ea2321934f40800000000000000
+      internalID: 5711568332665130967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_28
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eaacee411906680800000000000000
+      internalID: -8763845355771351505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_29
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1114
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ab14b674771ca00800000000000000
+      internalID: 775031759510288930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_30
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1115
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cb20eb35df9e300800000000000000
+      internalID: 282034987799329815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_31
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1100
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c349b0a2a63ba900800000000000000
+      internalID: 696710639467971524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_32
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1114
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1a15f9aab09ad70800000000000000
+      internalID: 9054781353250365864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_33
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1092
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f31c4f5d3a0bc830800000000000000
+      internalID: 4092375945104331760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_34
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1084
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c205bf727831300800000000000000
+      internalID: 221669412461095937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_35
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1090
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39235f8e26812d280800000000000000
+      internalID: -9020120290575437165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_36
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1084
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a311bdd0911a9edc0800000000000000
+      internalID: -3609176497382026950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_37
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1084
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1d565c01d32af30800000000000000
+      internalID: 4585294512857141725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_38
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1082
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c0ae1e840452420800000000000000
+      internalID: 2604558641275735198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_39
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1052
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d23496ccbe765f0800000000000000
+      internalID: -763382348644143796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_40
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1057
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0a21a87d2706130800000000000000
+      internalID: 3557969975682703529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_41
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1074
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4559a82603d69b70800000000000000
+      internalID: 8905537336577185099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_42
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1044
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08fa2a9473463890800000000000000
+      internalID: -7478715963120355318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_43
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1050
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72934328d1edb3b30800000000000000
+      internalID: 4268249290183555367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_44
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1052
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effe46c931beec1a0800000000000000
+      internalID: -6787229118939992066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_45
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1000
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e2838594ceb43f0800000000000000
+      internalID: -915378299482919368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_46
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1042
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c647df44abb236f0800000000000000
+      internalID: -706295877155207481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_47
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1027
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d120c10aa246d020800000000000000
+      internalID: 2366151952171016661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_48
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1036
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d29eb3dfac672680800000000000000
+      internalID: -8779929446107933994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_49
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1036
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b765b960e24b620800000000000000
+      internalID: 2788904675159997318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_50
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1026
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e63cd5d10e9f8de0800000000000000
+      internalID: -1328669634330872089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_51
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1018
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b4f9c47620ce4b0800000000000000
+      internalID: -5409946409688413384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_52
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1012
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c0835de88713440800000000000000
+      internalID: 4913841223295831107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_53
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1002
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26739e547318ad630800000000000000
+      internalID: 3952613697367127906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_54
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1008
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ada414427c0c250800000000000000
+      internalID: 5962984865166711344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_55
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1004
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093e17953895a9150800000000000000
+      internalID: 5880110684161827728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_56
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 968
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6bfb206fcfd70e0800000000000000
+      internalID: -2270380503586589023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_57
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 964
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474bb361b0bfe8240800000000000000
+      internalID: 4796046678232380532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_58
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 980
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6222dbaa881c36790800000000000000
+      internalID: -7537968558563843546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_59
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 980
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde6cc9cc5f88a5a0800000000000000
+      internalID: -6509795632678670628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_60
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 918
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe32f8d1d8e1a1d0800000000000000
+      internalID: -3341133460546633989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_61
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 939
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dec7db188d46680800000000000000
+      internalID: -8762640923214680721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_62
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 947
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4f95b07b55e9b10800000000000000
+      internalID: 1990122330002158826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_63
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 921
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976acd84e591d0410800000000000000
+      internalID: 1444838948195837561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_64
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 927
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b083688ebbf96f0800000000000000
+      internalID: -675614811723658487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_65
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 951
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abc48b4e89b1d440800000000000000
+      internalID: 4958948685515115426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_66
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 951
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1935b038eb7fbd60800000000000000
+      internalID: 7908175707865692442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_67
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 926
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf29bd62c62ffe60800000000000000
+      internalID: 7998154079739654064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_68
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 917
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01a0bfab658b27b0800000000000000
+      internalID: -5247954243214597875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_69
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 937
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d79d54fe76f822c0800000000000000
+      internalID: -4456040806157019176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_70
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 933
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b94dc3f421e79330800000000000000
+      internalID: 3717687566243023286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_71
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 923
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d662f1ef6d2810f0800000000000000
+      internalID: -1146116146610411822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_72
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 905
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39759a53dae296850800000000000000
+      internalID: 6370674469356787603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_73
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 915
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04af9468702bff1b0800000000000000
+      internalID: -5620578064547579328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_74
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 900
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd32398522021490800000000000000
+      internalID: -7777151246276608513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_75
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 915
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153dcaec8761ceca0800000000000000
+      internalID: -5986385096562912431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_76
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 921
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b658a7142d33510800000000000000
+      internalID: 1527795877279001425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_77
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 915
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7d16a5f727815d0800000000000000
+      internalID: -3091595252887070774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 610
+        width: 264
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222013dd309780d40800000000000000
+      internalID: 5550819598236975650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_79
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 903
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0212b8c90d9495090800000000000000
+      internalID: -8045318098992291552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_80
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 901
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222ea394648038810800000000000000
+      internalID: 1766264576828695074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_81
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 554
+        width: 261
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865484523c3019f50800000000000000
+      internalID: 6886289441905198440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_82
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 642
+        width: 156
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1de3a91b06f95a80800000000000000
+      internalID: -8477474296013001444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_83
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 606
+        width: 248
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03024165a41c3ab70800000000000000
+      internalID: 8909177012884873264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_84
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 757
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40550907d225817e0800000000000000
+      internalID: -1794594096391629564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_85
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 789
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66de0f5159020ad70800000000000000
+      internalID: 9052271075705023846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_86
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 835
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de700b938ac1e62f0800000000000000
+      internalID: -977812560244897811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_87
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 751
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1337694831c792cb0800000000000000
+      internalID: -4888239497263287503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_88
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 773
+        width: 68
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433dbb396785171b0800000000000000
+      internalID: -5660645990320057548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_89
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 787
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b7ef25141c5a490800000000000000
+      internalID: -7735564298629514420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_90
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 821
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115653516401a6260800000000000000
+      internalID: 7091498456437843217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_91
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 823
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed202a76eb68d9120800000000000000
+      internalID: 2422240326935773918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_92
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 805
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0705c3b9467013d0800000000000000
+      internalID: -3237958073158662386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_93
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 771
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240c85ee758e047b0800000000000000
+      internalID: -5241934501900664766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_94
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 843
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986e3ead90e52bb70800000000000000
+      internalID: 8913290008939718281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_95
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 843
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83db8942233eca5f0800000000000000
+      internalID: -743970033921114824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_96
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 795
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c5d54380277f230800000000000000
+      internalID: 3672529400707767453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_97
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 835
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc40032b412f80d80800000000000000
+      internalID: -8284105343845268275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_98
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 825
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f54987cd220b8270800000000000000
+      internalID: 8253693137731012087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_99
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 763
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820f36c69cf77c420800000000000000
+      internalID: 2650227408814469160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_100
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 793
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b66c6ecf8ce7040800000000000000
+      internalID: 4647372854022007593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_101
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 744
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb26dbe6c8e51d030800000000000000
+      internalID: 3517696741199405758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_102
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 769
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3938ceee9daf90150800000000000000
+      internalID: 5839474205785883539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_103
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 841
+        width: 41
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57504358f2ad9ed90800000000000000
+      internalID: -7067878242548185739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_104
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 753
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61da41835159326f0800000000000000
+      internalID: -710560397826675434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_105
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 755
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bad6b582d6561650800000000000000
+      internalID: 6203240998935911091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_106
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 742
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93db19270697280e0800000000000000
+      internalID: -2269117807095333575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_107
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 738
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd7b5e6745be0a60800000000000000
+      internalID: 7642244936093105660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_108
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 709
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da36bc4c7a4e9500800000000000000
+      internalID: 404842914233334485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_109
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 682
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdf2bdd379ac2050800000000000000
+      internalID: 5777178737115332090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_110
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 666
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f89cb2330ef3ef10800000000000000
+      internalID: 2297959524578662645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_111
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 624
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a43527cc3eb144b0800000000000000
+      internalID: -5457872105147911001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_112
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 626
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2911a71b23c248f0800000000000000
+      internalID: -557668813993076434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_113
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 628
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b63b92d912648520800000000000000
+      internalID: 2703393539376232119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_114
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 0
+        width: 314
+        height: 635
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064d381f2b7215da0800000000000000
+      internalID: -5957937182524844960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_115
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 628
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e69cd10dd3595bc0800000000000000
+      internalID: -3793909002398820631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_116
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 626
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7c66e9e60581460800000000000000
+      internalID: 7212603239268009949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_117
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 632
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06fd5afd2a1b0120800000000000000
+      internalID: 2381025612771751438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_118
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 626
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a48b41bd9c4839f0800000000000000
+      internalID: -488556319401605975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_119
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 602
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034577ed933924e10800000000000000
+      internalID: 2180467046355522608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 242
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb2cda473013a1b0800000000000000
+      internalID: -5646651678127281186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_121
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 618
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0447e904f41b020800000000000000
+      internalID: 2355751219046400224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_122
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 610
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e82fca31c5d2fc60800000000000000
+      internalID: 7850572126352255206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_123
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 487
+        width: 53
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043de1310e6904710800000000000000
+      internalID: 1675504950519452480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_124
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 304
+        width: 270
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c926d9642929e0800000000000000
+      internalID: -1645744151843977468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_125
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 519
+        width: 117
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f6a84713722d370800000000000000
+      internalID: 8345776152833060760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_126
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 248
+        width: 341
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e6b12e2290f50b0800000000000000
+      internalID: -5737857354819736007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_127
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 617
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d59e9f25ed9cd7e0800000000000000
+      internalID: -1739341748399860268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_128
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 616
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6693c093bb6277c0800000000000000
+      internalID: -4075076293844822419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_129
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 612
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0710f5a8794daa0800000000000000
+      internalID: -6137113771643932454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_130
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 570
+        width: 78
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc11341044debfdb0800000000000000
+      internalID: -4756947705052065332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_131
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 600
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd62d760d810eacd0800000000000000
+      internalID: -2545095034206869795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_132
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 590
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4e0a6e7cc86dcf0800000000000000
+      internalID: -227839940939946779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_133
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 564
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18efed612bc51a550800000000000000
+      internalID: 6170314884431937153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_134
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 533
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854789b92e1638c90800000000000000
+      internalID: -7168778555942734760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_135
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 578
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913a9f2626c7c3150800000000000000
+      internalID: 5853690377683968793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_136
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 566
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3214c2b35373721f0800000000000000
+      internalID: -1069825684711653085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_137
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 569
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d61f899ad2edd30800000000000000
+      internalID: 4458050887582051657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_138
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 558
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93ca83b76984fd10800000000000000
+      internalID: 2158501199904162716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_139
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 529
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e601c6e8870e170800000000000000
+      internalID: 8205691074162749049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_140
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 537
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1d3425634dde100800000000000000
+      internalID: 139000493291852194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_141
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 527
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c6d5c0ef25e9d50800000000000000
+      internalID: 6745920542930201607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_142
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 501
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994fe44a957160e80800000000000000
+      internalID: -8212851196687354727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_143
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 465
+        width: 33
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d20872dad170e6c0800000000000000
+      internalID: -4116164874768743719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_144
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 514
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a748daec0df4a9070800000000000000
+      internalID: 8113885436900639866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_145
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 453
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d170a23603882a90800000000000000
+      internalID: -7338471530157805099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_146
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 489
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b9ccd12817f2300800000000000000
+      internalID: 229526909678820213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_147
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 487
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a49d2101b442080800000000000000
+      internalID: -9213156405285402106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_148
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 485
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3aae50a54282fd0800000000000000
+      internalID: -2366601635118275605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_149
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 455
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865dc4a03cf63f8b0800000000000000
+      internalID: -5119625467908008600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_150
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 456
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81012b1e0f68ed950800000000000000
+      internalID: 6475761683342168088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_151
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 413
+        width: 29
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9556d6e02af3e0c00800000000000000
+      internalID: 868701743388386649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_152
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 437
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c664d81fcf9144510800000000000000
+      internalID: 1532378347387831916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_153
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 465
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cc8405d0d6d8450800000000000000
+      internalID: 6092645774851099719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_154
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 429
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953be575e696b3710800000000000000
+      internalID: 1674047609131414361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_155
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 435
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b16f29ef613a4d0800000000000000
+      internalID: -3124628433821885631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_156
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 433
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47afba0a613beede0800000000000000
+      internalID: -1301906332497216908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_157
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 407
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d6c49812653e060800000000000000
+      internalID: 6981518549391797539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_158
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 441
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24de7799a1385d1a0800000000000000
+      internalID: -6785373113296622270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_159
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 441
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e2a53ed81720860800000000000000
+      internalID: 7494677584116592248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_160
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 423
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1590f40194862f0800000000000000
+      internalID: -979452584558767674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_161
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 433
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a5089743722ca00800000000000000
+      internalID: 775225192191384207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_162
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 423
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc7e1b13e9d87d90800000000000000
+      internalID: -7099685243113800493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_163
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 449
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddef951abc8a04c0800000000000000
+      internalID: -4320486161653961261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_164
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 421
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3511c9d22688c130800000000000000
+      internalID: 3587264587440919868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_165
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 383
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fabce73cb73bc320800000000000000
+      internalID: 2579216493131381494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_166
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 403
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c38772918cd2ee0800000000000000
+      internalID: -1284150308368794528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_167
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 318
+        width: 56
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4951ae6d933c5e670800000000000000
+      internalID: 8567468519328454036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_168
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 402
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3832d3e5845705a0800000000000000
+      internalID: -6555177798584879045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_169
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 383
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1badeb3de8830e100800000000000000
+      internalID: 135170174910126769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_170
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 401
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842e3a7ec8e9f2690800000000000000
+      internalID: -7624701316096073144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_171
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 391
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3eb524e8848602f0800000000000000
+      internalID: -1006971743192629701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_172
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 373
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0667eb990ab9bd080800000000000000
+      internalID: -9161557902878673312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_173
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 409
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801ad177cbf997a00800000000000000
+      internalID: 754810044362367240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_174
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 399
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1fbd9c4678caaf0800000000000000
+      internalID: -383783001280220742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_175
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 401
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5a5491349671440800000000000000
+      internalID: 4906506055951164887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_176
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 399
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a307c2218ab1ca2a0800000000000000
+      internalID: -6724969734897635270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_177
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 336
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687d8925f070df070800000000000000
+      internalID: 8141671463747377030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_178
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 371
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ef20c1811436890800000000000000
+      internalID: -7466052185445171628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_179
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 369
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e3e93a2d09b9170800000000000000
+      internalID: 8186295982038597255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_180
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 375
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc65f7db46bdad30800000000000000
+      internalID: 4444408844146535672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_181
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 385
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ec8a9bd6211d560800000000000000
+      internalID: 7336665530438831692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_182
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 367
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b6c38b665af0f60800000000000000
+      internalID: 8002796923456875324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_183
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 355
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651c79a98bb12cd20800000000000000
+      internalID: 3297228356870193494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_184
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 359
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798c290cced7b6220800000000000000
+      internalID: 2480214475594188951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_185
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 351
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351e7bf7a276fad40800000000000000
+      internalID: 5597806294073860435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_186
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 207
+        width: 114
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d4d089c4df5a280800000000000000
+      internalID: -9032534972211311345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_187
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 343
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab237ef11f334a60800000000000000
+      internalID: 7657033137975929771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_188
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 345
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a16e4bd07d6fb20800000000000000
+      internalID: 3167955841771248262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_189
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 369
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed55325c85090f90800000000000000
+      internalID: -6987047246655824407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_190
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 351
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b44700fe685930800000000000000
+      internalID: 4132174635305579675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_191
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 357
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e13b668607efbc0800000000000000
+      internalID: -3747434246223749561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_192
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 353
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda897b41087af790800000000000000
+      internalID: -7495546682848212261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_193
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 351
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35686927d275e9c00800000000000000
+      internalID: 909260027483031123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_194
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 355
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be75651c3e54a29b0800000000000000
+      internalID: -5104190383167481877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_195
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 337
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3cc23714341d620800000000000000
+      internalID: 2797090791958037462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_196
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 335
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ccb76c6ae874e00800000000000000
+      internalID: 1028947886823164952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_197
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 302
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00987dea420f72540800000000000000
+      internalID: 4983215553051592960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_198
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 339
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebccc60aea0647f0800000000000000
+      internalID: -628803097718895644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_199
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 323
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18e6da1b023cee20800000000000000
+      internalID: 3381132443524720670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_200
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 300
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0e1e7b00ff227b0800000000000000
+      internalID: -5250353837010460512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_201
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 320
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b5dc6439619a140800000000000000
+      internalID: 4731337705333283671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_202
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 312
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a6054a5a6b8eea0800000000000000
+      internalID: -5843219693970625952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_203
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 316
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd2efee00da1b550800000000000000
+      internalID: 6174906783622901197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_204
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 324
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5698f559822719d0800000000000000
+      internalID: -2803734269766625700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_205
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 325
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29082a540a2e0ff0800000000000000
+      internalID: -68070746183169749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_206
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 298
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1e088d083bdfa10800000000000000
+      internalID: 1944907980063433147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_207
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 300
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30166a2e9437de140800000000000000
+      internalID: 4750579943118102787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_208
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 292
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0387db2298d7c9e00800000000000000
+      internalID: 1052854440844687408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_209
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 286
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5726ef139f020e990800000000000000
+      internalID: -7358845536465689995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_210
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 306
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b985e1bfb0c30aea0800000000000000
+      internalID: -5863620692681008997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_211
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 298
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12654fc9ca9a80090800000000000000
+      internalID: -8068012173601515999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_212
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 296
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf4c3df4d0fcbfe0800000000000000
+      internalID: -1171797005450850362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_213
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 272
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e9a96b884ccbb50800000000000000
+      internalID: 6610374444531228220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_214
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 0
+        width: 265
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4078ce9f0d3237d80800000000000000
+      internalID: -8254214311586789628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_215
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 271
+        width: 43
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4261cd1f3047c99e0800000000000000
+      internalID: -1613287006214023644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_216
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 25
+        width: 194
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8ea4be359d36520800000000000000
+      internalID: 2694235956550756593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_217
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 272
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a549b217f643ed0800000000000000
+      internalID: -2435198966647465351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_218
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 272
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7295aae09d3972e70800000000000000
+      internalID: 9090396933333866791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_219
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 278
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964d2ec787891fa10800000000000000
+      internalID: 1941500557632132201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_220
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a51e70bf68869ad0800000000000000
+      internalID: -2695817313650862687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_221
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 250
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba43ccc237e80010800000000000000
+      internalID: 1155427509790263999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_222
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 268
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ddb51653472ec70800000000000000
+      internalID: 8998882778055171360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_223
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 272
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f81db7453e9c060800000000000000
+      internalID: 6974355449954013027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_224
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 272
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e5d473df8fd6df0800000000000000
+      internalID: -185218243214090644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_225
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 195
+        width: 41
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990387a8a5b4718d0800000000000000
+      internalID: -2875746984810499943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_226
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 254
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64a5ed90f50716f0800000000000000
+      internalID: -714095484915571604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_227
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 324
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1181402bca54e730800000000000000
+      internalID: 4027443795242090778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_228
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 262
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64047cb311ae4620800000000000000
+      internalID: 2760320727762863213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_229
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 246
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaa21c20a40c4550800000000000000
+      internalID: 6146292677434583713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_230
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 240
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32646ff7131bf9290800000000000000
+      internalID: -7881385996716718557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_231
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 226
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b1651645e967b60800000000000000
+      internalID: 7743550694557621131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_232
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 238
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1469cc080ba8fc0800000000000000
+      internalID: -3491784493837696553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_233
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 239
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9a45f2e0496df90800000000000000
+      internalID: -6929188188018398745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_234
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 230
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f95c98f1e69dd0800000000000000
+      internalID: -2479546086929598412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_235
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 224
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c72419acbe40cf0800000000000000
+      internalID: -286845220991894519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_236
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 215
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44018ea9cf20f2f0800000000000000
+      internalID: -941199778857810869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_237
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 230
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9165e04fb10a0580800000000000000
+      internalID: -8860267395958873698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_238
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 190
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e5e60843d74b2a0800000000000000
+      internalID: -6722610679310819733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_239
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 200
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958cf0006b2e14df0800000000000000
+      internalID: -197627637314631591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_240
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 136
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8d12218203c93a0800000000000000
+      internalID: -6657393200499402581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_241
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 130
+        width: 21
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd3b45d76609dae0800000000000000
+      internalID: -1524179955858326023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_242
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 134
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702fe7f7f58a2d000800000000000000
+      internalID: 59294873223623175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_243
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c398c2773a1bd6cb0800000000000000
+      internalID: -4869040306480445124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_244
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 118
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a086a4e848c069f40800000000000000
+      internalID: 5734784938965362698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_245
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 63
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbbc30429414a940800000000000000
+      internalID: 5306388879324789699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_246
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 106
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2531a3f8b5648c9a0800000000000000
+      internalID: -6212638326898683054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_247
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 105
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cc533108a2fec70800000000000000
+      internalID: 9002460909703384076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aren_248
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 69
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f6f44e783ff6260800000000000000
+      internalID: 7093155703108366088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aren_0: -783106491910683195
+      Aren_1: -6272990974217296321
+      Aren_10: -5092966976907763019
+      Aren_100: 4647372854022007593
+      Aren_101: 3517696741199405758
+      Aren_102: 5839474205785883539
+      Aren_103: -7067878242548185739
+      Aren_104: -710560397826675434
+      Aren_105: 6203240998935911091
+      Aren_106: -2269117807095333575
+      Aren_107: 7642244936093105660
+      Aren_108: 404842914233334485
+      Aren_109: 5777178737115332090
+      Aren_11: -5740294526279399912
+      Aren_110: 2297959524578662645
+      Aren_111: -5457872105147911001
+      Aren_112: -557668813993076434
+      Aren_113: 2703393539376232119
+      Aren_114: -5957937182524844960
+      Aren_115: -3793909002398820631
+      Aren_116: 7212603239268009949
+      Aren_117: 2381025612771751438
+      Aren_118: -488556319401605975
+      Aren_119: 2180467046355522608
+      Aren_12: -2821561357092338346
+      Aren_120: -5646651678127281186
+      Aren_121: 2355751219046400224
+      Aren_122: 7850572126352255206
+      Aren_123: 1675504950519452480
+      Aren_124: -1645744151843977468
+      Aren_125: 8345776152833060760
+      Aren_126: -5737857354819736007
+      Aren_127: -1739341748399860268
+      Aren_128: -4075076293844822419
+      Aren_129: -6137113771643932454
+      Aren_13: 1138484207890123636
+      Aren_130: -4756947705052065332
+      Aren_131: -2545095034206869795
+      Aren_132: -227839940939946779
+      Aren_133: 6170314884431937153
+      Aren_134: -7168778555942734760
+      Aren_135: 5853690377683968793
+      Aren_136: -1069825684711653085
+      Aren_137: 4458050887582051657
+      Aren_138: 2158501199904162716
+      Aren_139: 8205691074162749049
+      Aren_14: 1349398756215341486
+      Aren_140: 139000493291852194
+      Aren_141: 6745920542930201607
+      Aren_142: -8212851196687354727
+      Aren_143: -4116164874768743719
+      Aren_144: 8113885436900639866
+      Aren_145: -7338471530157805099
+      Aren_146: 229526909678820213
+      Aren_147: -9213156405285402106
+      Aren_148: -2366601635118275605
+      Aren_149: -5119625467908008600
+      Aren_15: -821135804923326552
+      Aren_150: 6475761683342168088
+      Aren_151: 868701743388386649
+      Aren_152: 1532378347387831916
+      Aren_153: 6092645774851099719
+      Aren_154: 1674047609131414361
+      Aren_155: -3124628433821885631
+      Aren_156: -1301906332497216908
+      Aren_157: 6981518549391797539
+      Aren_158: -6785373113296622270
+      Aren_159: 7494677584116592248
+      Aren_16: 3307986565543164509
+      Aren_160: -979452584558767674
+      Aren_161: 775225192191384207
+      Aren_162: -7099685243113800493
+      Aren_163: -4320486161653961261
+      Aren_164: 3587264587440919868
+      Aren_165: 2579216493131381494
+      Aren_166: -1284150308368794528
+      Aren_167: 8567468519328454036
+      Aren_168: -6555177798584879045
+      Aren_169: 135170174910126769
+      Aren_17: -3693222759872625029
+      Aren_170: -7624701316096073144
+      Aren_171: -1006971743192629701
+      Aren_172: -9161557902878673312
+      Aren_173: 754810044362367240
+      Aren_174: -383783001280220742
+      Aren_175: 4906506055951164887
+      Aren_176: -6724969734897635270
+      Aren_177: 8141671463747377030
+      Aren_178: -7466052185445171628
+      Aren_179: 8186295982038597255
+      Aren_18: -1444561329351675621
+      Aren_180: 4444408844146535672
+      Aren_181: 7336665530438831692
+      Aren_182: 8002796923456875324
+      Aren_183: 3297228356870193494
+      Aren_184: 2480214475594188951
+      Aren_185: 5597806294073860435
+      Aren_186: -9032534972211311345
+      Aren_187: 7657033137975929771
+      Aren_188: 3167955841771248262
+      Aren_189: -6987047246655824407
+      Aren_19: 9021482741404144269
+      Aren_190: 4132174635305579675
+      Aren_191: -3747434246223749561
+      Aren_192: -7495546682848212261
+      Aren_193: 909260027483031123
+      Aren_194: -5104190383167481877
+      Aren_195: 2797090791958037462
+      Aren_196: 1028947886823164952
+      Aren_197: 4983215553051592960
+      Aren_198: -628803097718895644
+      Aren_199: 3381132443524720670
+      Aren_2: 8409341692005240572
+      Aren_20: 1381084663391393573
+      Aren_200: -5250353837010460512
+      Aren_201: 4731337705333283671
+      Aren_202: -5843219693970625952
+      Aren_203: 6174906783622901197
+      Aren_204: -2803734269766625700
+      Aren_205: -68070746183169749
+      Aren_206: 1944907980063433147
+      Aren_207: 4750579943118102787
+      Aren_208: 1052854440844687408
+      Aren_209: -7358845536465689995
+      Aren_21: -5847479258675782196
+      Aren_210: -5863620692681008997
+      Aren_211: -8068012173601515999
+      Aren_212: -1171797005450850362
+      Aren_213: 6610374444531228220
+      Aren_214: -8254214311586789628
+      Aren_215: -1613287006214023644
+      Aren_216: 2694235956550756593
+      Aren_217: -2435198966647465351
+      Aren_218: 9090396933333866791
+      Aren_219: 1941500557632132201
+      Aren_22: 6732806262451010171
+      Aren_220: -2695817313650862687
+      Aren_221: 1155427509790263999
+      Aren_222: 8998882778055171360
+      Aren_223: 6974355449954013027
+      Aren_224: -185218243214090644
+      Aren_225: -2875746984810499943
+      Aren_226: -714095484915571604
+      Aren_227: 4027443795242090778
+      Aren_228: 2760320727762863213
+      Aren_229: 6146292677434583713
+      Aren_23: -4227324364976189319
+      Aren_230: -7881385996716718557
+      Aren_231: 7743550694557621131
+      Aren_232: -3491784493837696553
+      Aren_233: -6929188188018398745
+      Aren_234: -2479546086929598412
+      Aren_235: -286845220991894519
+      Aren_236: -941199778857810869
+      Aren_237: -8860267395958873698
+      Aren_238: -6722610679310819733
+      Aren_239: -197627637314631591
+      Aren_24: 4050435051149437726
+      Aren_240: -6657393200499402581
+      Aren_241: -1524179955858326023
+      Aren_242: 59294873223623175
+      Aren_243: -4869040306480445124
+      Aren_244: 5734784938965362698
+      Aren_245: 5306388879324789699
+      Aren_246: -6212638326898683054
+      Aren_247: 9002460909703384076
+      Aren_248: 7093155703108366088
+      Aren_25: -2868687231035792077
+      Aren_26: 2850530122888646666
+      Aren_27: 5711568332665130967
+      Aren_28: -8763845355771351505
+      Aren_29: 775031759510288930
+      Aren_3: -6466710329050936578
+      Aren_30: 282034987799329815
+      Aren_31: 696710639467971524
+      Aren_32: 9054781353250365864
+      Aren_33: 4092375945104331760
+      Aren_34: 221669412461095937
+      Aren_35: -9020120290575437165
+      Aren_36: -3609176497382026950
+      Aren_37: 4585294512857141725
+      Aren_38: 2604558641275735198
+      Aren_39: -763382348644143796
+      Aren_4: -7043896436284956602
+      Aren_40: 3557969975682703529
+      Aren_41: 8905537336577185099
+      Aren_42: -7478715963120355318
+      Aren_43: 4268249290183555367
+      Aren_44: -6787229118939992066
+      Aren_45: -915378299482919368
+      Aren_46: -706295877155207481
+      Aren_47: 2366151952171016661
+      Aren_48: -8779929446107933994
+      Aren_49: 2788904675159997318
+      Aren_5: 1154393353673344164
+      Aren_50: -1328669634330872089
+      Aren_51: -5409946409688413384
+      Aren_52: 4913841223295831107
+      Aren_53: 3952613697367127906
+      Aren_54: 5962984865166711344
+      Aren_55: 5880110684161827728
+      Aren_56: -2270380503586589023
+      Aren_57: 4796046678232380532
+      Aren_58: -7537968558563843546
+      Aren_59: -6509795632678670628
+      Aren_6: -291721988192898370
+      Aren_60: -3341133460546633989
+      Aren_61: -8762640923214680721
+      Aren_62: 1990122330002158826
+      Aren_63: 1444838948195837561
+      Aren_64: -675614811723658487
+      Aren_65: 4958948685515115426
+      Aren_66: 7908175707865692442
+      Aren_67: 7998154079739654064
+      Aren_68: -5247954243214597875
+      Aren_69: -4456040806157019176
+      Aren_7: 303774750748210511
+      Aren_70: 3717687566243023286
+      Aren_71: -1146116146610411822
+      Aren_72: 6370674469356787603
+      Aren_73: -5620578064547579328
+      Aren_74: -7777151246276608513
+      Aren_75: -5986385096562912431
+      Aren_76: 1527795877279001425
+      Aren_77: -3091595252887070774
+      Aren_78: 5550819598236975650
+      Aren_79: -8045318098992291552
+      Aren_8: -761176463371144250
+      Aren_80: 1766264576828695074
+      Aren_81: 6886289441905198440
+      Aren_82: -8477474296013001444
+      Aren_83: 8909177012884873264
+      Aren_84: -1794594096391629564
+      Aren_85: 9052271075705023846
+      Aren_86: -977812560244897811
+      Aren_87: -4888239497263287503
+      Aren_88: -5660645990320057548
+      Aren_89: -7735564298629514420
+      Aren_9: -6249267338130553540
+      Aren_90: 7091498456437843217
+      Aren_91: 2422240326935773918
+      Aren_92: -3237958073158662386
+      Aren_93: -5241934501900664766
+      Aren_94: 8913290008939718281
+      Aren_95: -743970033921114824
+      Aren_96: 3672529400707767453
+      Aren_97: -8284105343845268275
+      Aren_98: 8253693137731012087
+      Aren_99: 2650227408814469160
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

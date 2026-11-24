@@ -1,0 +1,5369 @@
+fileFormatVersion: 2
+guid: 8d7642d9910019e43b2190cb79445cd4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3967029254132088647
+    second: Husks_0
+  - first:
+      213: 2191179101588689318
+    second: Husks_1
+  - first:
+      213: -9150614547347525981
+    second: Husks_2
+  - first:
+      213: -6825635566501236201
+    second: Husks_3
+  - first:
+      213: -4469300482495974772
+    second: Husks_4
+  - first:
+      213: -8929799286071740986
+    second: Husks_5
+  - first:
+      213: 8724597652272739337
+    second: Husks_6
+  - first:
+      213: 8434070821927658744
+    second: Husks_7
+  - first:
+      213: -8332269404324571012
+    second: Husks_8
+  - first:
+      213: -1663568982912017330
+    second: Husks_9
+  - first:
+      213: -8597429517819398755
+    second: Husks_10
+  - first:
+      213: -5998088082205166955
+    second: Husks_11
+  - first:
+      213: 195964163931721859
+    second: Husks_12
+  - first:
+      213: 3288626251157919495
+    second: Husks_13
+  - first:
+      213: -8400432556227327186
+    second: Husks_14
+  - first:
+      213: -2528746592234234852
+    second: Husks_15
+  - first:
+      213: 5293481929988387070
+    second: Husks_16
+  - first:
+      213: 5163217770311914984
+    second: Husks_17
+  - first:
+      213: 6560619270510535327
+    second: Husks_18
+  - first:
+      213: -5065611108194464380
+    second: Husks_19
+  - first:
+      213: 7737709132491996595
+    second: Husks_20
+  - first:
+      213: -8172822560333927138
+    second: Husks_21
+  - first:
+      213: 8894418120944886592
+    second: Husks_22
+  - first:
+      213: -7840141887131341995
+    second: Husks_23
+  - first:
+      213: 3583154891341471207
+    second: Husks_24
+  - first:
+      213: -3042682843089588784
+    second: Husks_25
+  - first:
+      213: 8268277944204192978
+    second: Husks_26
+  - first:
+      213: -8893243036626454534
+    second: Husks_27
+  - first:
+      213: -421311152621489454
+    second: Husks_28
+  - first:
+      213: 2062792414479958712
+    second: Husks_29
+  - first:
+      213: -3650701243163068597
+    second: Husks_30
+  - first:
+      213: -7829658130099643618
+    second: Husks_31
+  - first:
+      213: 8873446664946276317
+    second: Husks_32
+  - first:
+      213: -8570435535968270293
+    second: Husks_33
+  - first:
+      213: 810407691788869166
+    second: Husks_34
+  - first:
+      213: -5050309232888677263
+    second: Husks_35
+  - first:
+      213: 8718477244007907717
+    second: Husks_36
+  - first:
+      213: 6543891990494555922
+    second: Husks_37
+  - first:
+      213: -5981056128259656499
+    second: Husks_38
+  - first:
+      213: 8927299113221305090
+    second: Husks_39
+  - first:
+      213: -6852144648031958722
+    second: Husks_40
+  - first:
+      213: 5653521175879333294
+    second: Husks_41
+  - first:
+      213: -8614098620006491429
+    second: Husks_42
+  - first:
+      213: 1267340175943406217
+    second: Husks_43
+  - first:
+      213: -1716114762687115524
+    second: Husks_44
+  - first:
+      213: -6037702976120351835
+    second: Husks_45
+  - first:
+      213: 4039048643580795390
+    second: Husks_46
+  - first:
+      213: 8466619737386198409
+    second: Husks_47
+  - first:
+      213: 4444034258250712007
+    second: Husks_48
+  - first:
+      213: -8373334760557245929
+    second: Husks_49
+  - first:
+      213: -315580227548936133
+    second: Husks_50
+  - first:
+      213: -3772910263579508499
+    second: Husks_51
+  - first:
+      213: -3943888435141794529
+    second: Husks_52
+  - first:
+      213: -8953561120424643179
+    second: Husks_53
+  - first:
+      213: 1814033770054447077
+    second: Husks_54
+  - first:
+      213: -333738350068648238
+    second: Husks_55
+  - first:
+      213: 1245500710376003218
+    second: Husks_56
+  - first:
+      213: -3640057638036399245
+    second: Husks_57
+  - first:
+      213: 4034533083423602105
+    second: Husks_58
+  - first:
+      213: 9120375883799872240
+    second: Husks_59
+  - first:
+      213: 2113036604352303800
+    second: Husks_60
+  - first:
+      213: 242419620404610142
+    second: Husks_61
+  - first:
+      213: -4484084203768202590
+    second: Husks_62
+  - first:
+      213: 1874153596540683880
+    second: Husks_63
+  - first:
+      213: 4246521074580982027
+    second: Husks_64
+  - first:
+      213: -8585848689223832337
+    second: Husks_65
+  - first:
+      213: -6215483274572848546
+    second: Husks_66
+  - first:
+      213: 7794468335416937943
+    second: Husks_67
+  - first:
+      213: -594620498300455579
+    second: Husks_68
+  - first:
+      213: 332169441056474451
+    second: Husks_69
+  - first:
+      213: -5116695998193625966
+    second: Husks_70
+  - first:
+      213: -3519848821719661279
+    second: Husks_71
+  - first:
+      213: 7488082118156473033
+    second: Husks_72
+  - first:
+      213: -2514039326133298250
+    second: Husks_73
+  - first:
+      213: -4740797171004047268
+    second: Husks_74
+  - first:
+      213: 3984766594071684341
+    second: Husks_75
+  - first:
+      213: -1213272940226492177
+    second: Husks_76
+  - first:
+      213: -5333423649821904170
+    second: Husks_77
+  - first:
+      213: -5841006051807854413
+    second: Husks_78
+  - first:
+      213: -7386294447622507274
+    second: Husks_79
+  - first:
+      213: 2583229805999351514
+    second: Husks_80
+  - first:
+      213: -1043002248623883559
+    second: Husks_81
+  - first:
+      213: -9088853504228149711
+    second: Husks_82
+  - first:
+      213: -6514944184306409431
+    second: Husks_83
+  - first:
+      213: 944060296217427620
+    second: Husks_84
+  - first:
+      213: 932594690854257994
+    second: Husks_85
+  - first:
+      213: 4316983349128586415
+    second: Husks_86
+  - first:
+      213: 115316051243543748
+    second: Husks_87
+  - first:
+      213: 3456550589375344256
+    second: Husks_88
+  - first:
+      213: 764846689060728554
+    second: Husks_89
+  - first:
+      213: 7688985559999692
+    second: Husks_90
+  - first:
+      213: -8354604071628948343
+    second: Husks_91
+  - first:
+      213: 8377280965556628975
+    second: Husks_92
+  - first:
+      213: 7862753255285060864
+    second: Husks_93
+  - first:
+      213: 5230866325193336504
+    second: Husks_94
+  - first:
+      213: -5367044112001729425
+    second: Husks_95
+  - first:
+      213: -7341762259148351357
+    second: Husks_96
+  - first:
+      213: -5907176993823319536
+    second: Husks_97
+  - first:
+      213: -7617742092479991219
+    second: Husks_98
+  - first:
+      213: -6270539182019120956
+    second: Husks_99
+  - first:
+      213: -2439361748903793822
+    second: Husks_100
+  - first:
+      213: 5334959018925153011
+    second: Husks_101
+  - first:
+      213: 1969354942363086480
+    second: Husks_102
+  - first:
+      213: 208761562724580621
+    second: Husks_103
+  - first:
+      213: 85927419872772042
+    second: Husks_104
+  - first:
+      213: 3631830831832494571
+    second: Husks_105
+  - first:
+      213: -2381939002341605088
+    second: Husks_106
+  - first:
+      213: 290580868888645137
+    second: Husks_107
+  - first:
+      213: -8284681090014034334
+    second: Husks_108
+  - first:
+      213: -8779775260601210145
+    second: Husks_109
+  - first:
+      213: 3711531820870339914
+    second: Husks_110
+  - first:
+      213: 6197106636242187320
+    second: Husks_111
+  - first:
+      213: 4165081517901270484
+    second: Husks_112
+  - first:
+      213: -48221352296947714
+    second: Husks_113
+  - first:
+      213: 7567460650332809803
+    second: Husks_114
+  - first:
+      213: -2246497607992459788
+    second: Husks_115
+  - first:
+      213: -8998913081795086284
+    second: Husks_116
+  - first:
+      213: 2762631103712213173
+    second: Husks_117
+  - first:
+      213: -6777930564471291300
+    second: Husks_118
+  - first:
+      213: -6615627664712533050
+    second: Husks_119
+  - first:
+      213: 8968092521449444104
+    second: Husks_120
+  - first:
+      213: -9081001532530318439
+    second: Husks_121
+  - first:
+      213: 1805175193984541409
+    second: Husks_122
+  - first:
+      213: -8188614044328100327
+    second: Husks_123
+  - first:
+      213: 6524407575008793716
+    second: Husks_124
+  - first:
+      213: 8659717694965562792
+    second: Husks_125
+  - first:
+      213: -7017134905867936255
+    second: Husks_126
+  - first:
+      213: 870697716146936900
+    second: Husks_127
+  - first:
+      213: 1095190813261146625
+    second: Husks_128
+  - first:
+      213: 5879523974201870113
+    second: Husks_129
+  - first:
+      213: -2537298625468125995
+    second: Husks_130
+  - first:
+      213: -8064468366328730398
+    second: Husks_131
+  - first:
+      213: -1449035168256591655
+    second: Husks_132
+  - first:
+      213: -2388601492371034647
+    second: Husks_133
+  - first:
+      213: -5813241836371810689
+    second: Husks_134
+  - first:
+      213: -6787173716740709480
+    second: Husks_135
+  - first:
+      213: -3991711795804480279
+    second: Husks_136
+  - first:
+      213: 7782828885629122876
+    second: Husks_137
+  - first:
+      213: -5563837255119474844
+    second: Husks_138
+  - first:
+      213: -7713617920320020692
+    second: Husks_139
+  - first:
+      213: -8345726065617260073
+    second: Husks_140
+  - first:
+      213: 5819788306618516307
+    second: Husks_141
+  - first:
+      213: -4902811905758116154
+    second: Husks_142
+  - first:
+      213: 68487449130365437
+    second: Husks_143
+  - first:
+      213: -5839880658351964778
+    second: Husks_144
+  - first:
+      213: -732339635340818360
+    second: Husks_145
+  - first:
+      213: 4786508866057000237
+    second: Husks_146
+  - first:
+      213: 3631105807548810865
+    second: Husks_147
+  - first:
+      213: 3081565254830798059
+    second: Husks_148
+  - first:
+      213: 9147231349018865451
+    second: Husks_149
+  - first:
+      213: -2445930606364786130
+    second: Husks_150
+  - first:
+      213: -3820863636367673286
+    second: Husks_151
+  - first:
+      213: 370287156709803170
+    second: Husks_152
+  - first:
+      213: 7132541615388855511
+    second: Husks_153
+  - first:
+      213: 7164308546074383890
+    second: Husks_154
+  - first:
+      213: -2977927842465197219
+    second: Husks_155
+  - first:
+      213: -3017146433513484061
+    second: Husks_156
+  - first:
+      213: 7099693082816213370
+    second: Husks_157
+  - first:
+      213: 2585652431171424188
+    second: Husks_158
+  - first:
+      213: 8828129067463019254
+    second: Husks_159
+  - first:
+      213: -8878083999207858670
+    second: Husks_160
+  - first:
+      213: 4081917722339896806
+    second: Husks_161
+  - first:
+      213: -4961074061186367877
+    second: Husks_162
+  - first:
+      213: 2473301324316944905
+    second: Husks_163
+  - first:
+      213: 9144988737316845757
+    second: Husks_164
+  - first:
+      213: -3742642341848097964
+    second: Husks_165
+  - first:
+      213: 8215178708665434517
+    second: Husks_166
+  - first:
+      213: -3587652892597546635
+    second: Husks_167
+  - first:
+      213: -9077116280749277464
+    second: Husks_168
+  - first:
+      213: 6840777928499630695
+    second: Husks_169
+  - first:
+      213: -5686454428626656374
+    second: Husks_170
+  - first:
+      213: -4838959824360597262
+    second: Husks_171
+  - first:
+      213: -3546259962971308242
+    second: Husks_172
+  - first:
+      213: 6528694235778297584
+    second: Husks_173
+  - first:
+      213: 2617774631500457365
+    second: Husks_174
+  - first:
+      213: -337702106962555045
+    second: Husks_175
+  - first:
+      213: -6042552707517850626
+    second: Husks_176
+  - first:
+      213: 1555023892588263307
+    second: Husks_177
+  - first:
+      213: -2312272957114513449
+    second: Husks_178
+  - first:
+      213: -5598729347323406075
+    second: Husks_179
+  - first:
+      213: -4871099237270260320
+    second: Husks_180
+  - first:
+      213: 3056188675253901660
+    second: Husks_181
+  - first:
+      213: 4802249903065995611
+    second: Husks_182
+  - first:
+      213: 7549099953706968255
+    second: Husks_183
+  - first:
+      213: 8569185454134966273
+    second: Husks_184
+  - first:
+      213: 2451519251071179588
+    second: Husks_185
+  - first:
+      213: -5527797677197533781
+    second: Husks_186
+  - first:
+      213: -4771998131469921317
+    second: Husks_187
+  - first:
+      213: -15913934482686882
+    second: Husks_188
+  - first:
+      213: 1283293664493018329
+    second: Husks_189
+  - first:
+      213: 1181538420712949053
+    second: Husks_190
+  - first:
+      213: 2366460239976389113
+    second: Husks_191
+  - first:
+      213: -5646943146170709373
+    second: Husks_192
+  - first:
+      213: -6345372048256704925
+    second: Husks_193
+  - first:
+      213: -5236437953214542330
+    second: Husks_194
+  - first:
+      213: 7510564835375723452
+    second: Husks_195
+  - first:
+      213: 7769573890047520642
+    second: Husks_196
+  - first:
+      213: -2056190621849128840
+    second: Husks_197
+  - first:
+      213: 1312779472299302966
+    second: Husks_198
+  - first:
+      213: 5565572195680360749
+    second: Husks_199
+  - first:
+      213: -7383191106290730883
+    second: Husks_200
+  - first:
+      213: -4738861646319039841
+    second: Husks_201
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Husks_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 676
+        width: 269
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f3022a618bd0730800000000000000
+      internalID: 3967029254132088647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 957
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1147598c1a86e10800000000000000
+      internalID: 2191179101588689318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 773
+        width: 225
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae24dc1d8c720180800000000000000
+      internalID: -9150614547347525981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 877
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712fb64bd987641a0800000000000000
+      internalID: -6825635566501236201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_4
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 755
+        width: 197
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82785af3ead9f1c0800000000000000
+      internalID: -4469300482495974772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_5
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 913
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c538268cdaf21480800000000000000
+      internalID: -8929799286071740986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_6
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 732
+        width: 355
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9047ceff65ff31970800000000000000
+      internalID: 8724597652272739337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_7
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 915
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f42c771ab6db0570800000000000000
+      internalID: 8434070821927658744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_8
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 989
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78d06e7f15dd5c80800000000000000
+      internalID: -8332269404324571012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_9
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 963
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cdb22f2d0d9e8e0800000000000000
+      internalID: -1663568982912017330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_10
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 945
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95bae8976bcfa880800000000000000
+      internalID: -8597429517819398755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_11
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 943
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59238a02ba282cca0800000000000000
+      internalID: -5998088082205166955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_12
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 761
+        width: 203
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3805bdb6e5438b200800000000000000
+      internalID: 195964163931721859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_13
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 907
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707da4bc62c83ad20800000000000000
+      internalID: 3288626251157919495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_14
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 891
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8176f81bab6b80800000000000000
+      internalID: -8400432556227327186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_15
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 879
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c16ea4f5618ecd0800000000000000
+      internalID: -2528746592234234852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_16
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 893
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef038ede4c9367940800000000000000
+      internalID: 5293481929988387070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_17
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 889
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e51d69c43f67a740800000000000000
+      internalID: 5163217770311914984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_18
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 901
+        width: 81
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92ec5587700c0b50800000000000000
+      internalID: 6560619270510535327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_19
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 887
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dcbcd298553b9b0800000000000000
+      internalID: -5065611108194464380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_20
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 913
+        width: 77
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd3b79b57dd16b60800000000000000
+      internalID: 7737709132491996595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_21
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 885
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d6ffece2d449e80800000000000000
+      internalID: -8172822560333927138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_22
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 927
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043a7b608225f6b70800000000000000
+      internalID: 8894418120944886592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 871
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b20e41e78323390800000000000000
+      internalID: -7840141887131341995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_24
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 627
+        width: 251
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed9c99a36ce9b130800000000000000
+      internalID: 3583154891341471207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_25
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 863
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2875331836c5d0800000000000000
+      internalID: -3042682843089588784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_26
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 881
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcec78abf2deb270800000000000000
+      internalID: 8268277944204192978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_27
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 849
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7f9ac939ad49480800000000000000
+      internalID: -8893243036626454534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_28
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 823
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2f5182db3372af0800000000000000
+      internalID: -421311152621489454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_29
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 803
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2c27695c280ac10800000000000000
+      internalID: 2062792414479958712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_30
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 485
+        width: 273
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b473034cf8a165dc0800000000000000
+      internalID: -3650701243163068597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_31
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 771
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b59aaf967775390800000000000000
+      internalID: -7829658130099643618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_32
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 774
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd75f7d6ab0d42b70800000000000000
+      internalID: 8873446664946276317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_33
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 781
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b280a34c942bf0980800000000000000
+      internalID: -8570435535968270293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_34
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 777
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ed15080852f3b00800000000000000
+      internalID: 810407691788869166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_35
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 511
+        width: 201
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c7bc7a282b9e9b0800000000000000
+      internalID: -5050309232888677263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_36
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 741
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5810b676cd04ef870800000000000000
+      internalID: 8718477244007907717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_37
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 453
+        width: 255
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fa3f5281390da50800000000000000
+      internalID: 6543891990494555922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_38
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 741
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4f86de3250ffca0800000000000000
+      internalID: -5981056128259656499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_39
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 671
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203373f9e3324eb70800000000000000
+      internalID: 8927299113221305090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_40
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 499
+        width: 295
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3906703fba48e0a0800000000000000
+      internalID: -6852144648031958722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_41
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 742
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5bf6a4e87557e40800000000000000
+      internalID: 5653521175879333294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_42
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 495
+        width: 235
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda945ec1f2947880800000000000000
+      internalID: -8614098620006491429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_43
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 735
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98210b4ec2f769110800000000000000
+      internalID: 1267340175943406217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_44
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 743
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe0b3837b22f28e0800000000000000
+      internalID: -1716114762687115524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_45
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 743
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a31701e125c53ca0800000000000000
+      internalID: -6037702976120351835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_46
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 715
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9182f67559d0830800000000000000
+      internalID: 4039048643580795390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_47
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 708
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98527370bc97f7570800000000000000
+      internalID: 8466619737386198409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_48
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 728
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c343b4cc916cad30800000000000000
+      internalID: 4444034258250712007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_49
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 697
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a0e8b2660fbcb80800000000000000
+      internalID: -8373334760557245929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_50
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 695
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b380fce7475de9bf0800000000000000
+      internalID: -315580227548936133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_51
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 687
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de00be1ea1ee3abc0800000000000000
+      internalID: -3772910263579508499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_52
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 703
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f152a952d5e7449c0800000000000000
+      internalID: -3943888435141794529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_53
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 703
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5953756599f8eb380800000000000000
+      internalID: -8953561120424643179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_54
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 613
+        width: 25
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef68aa4a1ebc2910800000000000000
+      internalID: 1814033770054447077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_55
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 697
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6bb342db25e5bf0800000000000000
+      internalID: -333738350068648238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_56
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 703
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29655711c48e84110800000000000000
+      internalID: 1245500710376003218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_57
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 605
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b94e23ddaeb7dc0800000000000000
+      internalID: -3640057638036399245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_58
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 679
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b57608a67a8df730800000000000000
+      internalID: 4034533083423602105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_59
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 655
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f24ee36b85129e70800000000000000
+      internalID: 9120375883799872240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_60
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 683
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b211d7a893035d10800000000000000
+      internalID: 2113036604352303800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_61
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 683
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e544dc04c5f3d5300800000000000000
+      internalID: 242419620404610142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_62
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 638
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aab473ac2555c1c0800000000000000
+      internalID: -4484084203768202590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_63
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 611
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866045034c4520a10800000000000000
+      internalID: 1874153596540683880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_64
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 645
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b090c951b6caeea30800000000000000
+      internalID: 4246521074580982027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_65
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 649
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec6f8f5b10f8d880800000000000000
+      internalID: -8585848689223832337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_66
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 631
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5224bf84ea2eb9a0800000000000000
+      internalID: -6215483274572848546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_67
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 641
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd8e8977a38b2c60800000000000000
+      internalID: 7794468335416937943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_68
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 635
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565b2a6aecb7fb7f0800000000000000
+      internalID: -594620498300455579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_69
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 645
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3554963c85a1c9400800000000000000
+      internalID: 332169441056474451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_70
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 639
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294910c5918ddf8b0800000000000000
+      internalID: -5116695998193625966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_71
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 603
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1258256452cf62fc0800000000000000
+      internalID: -3519848821719661279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_72
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 601
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2dbad43030be760800000000000000
+      internalID: 7488082118156473033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_73
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 599
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb56768d865c1dd0800000000000000
+      internalID: -2514039326133298250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_74
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 585
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50802e371e453eb0800000000000000
+      internalID: -4740797171004047268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_75
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 573
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f46c78ea1cbc4730800000000000000
+      internalID: 3984766594071684341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_76
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 604
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8c43660b6992fe0800000000000000
+      internalID: -1213272940226492177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_77
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 591
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2b2bbb27fdbf5b0800000000000000
+      internalID: -5333423649821904170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_78
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 579
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0061f51f390fea0800000000000000
+      internalID: -5841006051807854413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_79
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 389
+        width: 246
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4350b855c9e7990800000000000000
+      internalID: -7386294447622507274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_80
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 585
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6eacf62d979d320800000000000000
+      internalID: 2583229805999351514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_81
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 575
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9daf6de1bf28681f0800000000000000
+      internalID: -1043002248623883559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_82
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 585
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136bae884e7edd180800000000000000
+      internalID: -9088853504228149711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_83
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 575
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9206be238c44695a0800000000000000
+      internalID: -6514944184306409431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_84
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 549
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aef69a66d9f91d00800000000000000
+      internalID: 944060296217427620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_85
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 519
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4588c32eed31fc00800000000000000
+      internalID: 932594690854257994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_86
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 231
+        width: 341
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4e512db7109eb30800000000000000
+      internalID: 4316983349128586415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_87
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 503
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cca54f665fa99100800000000000000
+      internalID: 115316051243543748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_88
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 517
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e62eb827228ff20800000000000000
+      internalID: 3456550589375344256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_89
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 401
+        width: 50
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee2919e2084d9a00800000000000000
+      internalID: 764846689060728554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_90
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 495
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4acf477115b1000800000000000000
+      internalID: 7688985559999692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_91
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 243
+        width: 219
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c36878cdb7e0c80800000000000000
+      internalID: -8354604071628948343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_92
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 486
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fede4a747a4124470800000000000000
+      internalID: 8377280965556628975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_93
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 486
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005ffc15d6c1e1d60800000000000000
+      internalID: 7862753255285060864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_94
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 503
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6a3bc5535c79840800000000000000
+      internalID: 5230866325193336504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_95
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 495
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cf842e0dd6485b0800000000000000
+      internalID: -5367044112001729425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 227
+        width: 209
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388d716af12dc1a90800000000000000
+      internalID: -7341762259148351357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_97
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 153
+        width: 273
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a1dc952dd750ea0800000000000000
+      internalID: -5907176993823319536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_98
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 257
+        width: 207
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42703b6de7584690800000000000000
+      internalID: -7617742092479991219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_99
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 481
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0f49136d19af8a0800000000000000
+      internalID: -6270539182019120956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_100
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 433
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26be9e5e965a52ed0800000000000000
+      internalID: -2439361748903793822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_101
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 439
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fadc4e36f4990a40800000000000000
+      internalID: 5334959018925153011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_102
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 429
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e2630d2ed845b10800000000000000
+      internalID: 1969354942363086480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_103
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 427
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d34f4098ba5e200800000000000000
+      internalID: 208761562724580621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_104
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 435
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf7bf97886413100800000000000000
+      internalID: 85927419872772042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_105
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 449
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1ffa736ead66230800000000000000
+      internalID: 3631830831832494571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_106
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 399
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021c7c0f817a1fed0800000000000000
+      internalID: -2381939002341605088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_107
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 379
+        width: 53
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ec1acb2c9580400800000000000000
+      internalID: 290580868888645137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_108
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 373
+        width: 23
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26641585176e60d80800000000000000
+      internalID: -8284681090014034334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_109
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 423
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda2a10fae8f72680800000000000000
+      internalID: -8779775260601210145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_110
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 387
+        width: 19
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d098bc682028330800000000000000
+      internalID: 3711531820870339914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_111
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 387
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8347e68e6ab800650800000000000000
+      internalID: 6197106636242187320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_112
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 421
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddcc0fa2975dc930800000000000000
+      internalID: 4165081517901270484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_113
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 415
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff50c18feea45ff0800000000000000
+      internalID: -48221352296947714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_114
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 397
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a65da0e55050960800000000000000
+      internalID: 7567460650332809803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_115
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 309
+        width: 57
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd38d6f356d2d0e0800000000000000
+      internalID: -2246497607992459788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_116
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 399
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438fcfafa307d1380800000000000000
+      internalID: -8998913081795086284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_117
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 403
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8363e0a56d65620800000000000000
+      internalID: 2762631103712213173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_118
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 399
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c520d680014ffe1a0800000000000000
+      internalID: -6777930564471291300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_119
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 367
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbff86a0b19034a0800000000000000
+      internalID: -6615627664712533050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_120
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 123
+        width: 272
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803d4dd12a0157c70800000000000000
+      internalID: 8968092521449444104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_121
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993a0c8283dc9f180800000000000000
+      internalID: -9081001532530318439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_122
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 385
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2abc256454d0910800000000000000
+      internalID: 1805175193984541409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_123
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 383
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e7c0d69e23c5e80800000000000000
+      internalID: -8188614044328100327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_124
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 380
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47454462f1a5b8a50800000000000000
+      internalID: 6524407575008793716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_125
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 350
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad3697cc5f7d2870800000000000000
+      internalID: 8659717694965562792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_126
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 357
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e5fb24bf02e9e90800000000000000
+      internalID: -7017134905867936255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_127
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 338
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c9eada5f6551c00800000000000000
+      internalID: 870697716146936900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_128
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 305
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aa3b9fd36e23f00800000000000000
+      internalID: 1095190813261146625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_129
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 269
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12702ba47e3489150800000000000000
+      internalID: 5879523974201870113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_130
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 275
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dca2e3e754b9ccd0800000000000000
+      internalID: -2537298625468125995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_131
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 259
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ece99a8fb0451090800000000000000
+      internalID: -8064468366328730398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 211
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d87409113ef3ebe0800000000000000
+      internalID: -1449035168256591655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_133
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 221
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eda149199bf9ded0800000000000000
+      internalID: -2388601492371034647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_134
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 249
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f766e958957335fa0800000000000000
+      internalID: -5813241836371810689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_135
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8936dc0f67d1fc1a0800000000000000
+      internalID: -6787173716740709480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_136
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 237
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec565d45479a98c0800000000000000
+      internalID: -3991711795804480279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_137
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 183
+        width: 41
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39b293e2a9220c60800000000000000
+      internalID: 7782828885629122876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_138
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 239
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fe484be7749c2b0800000000000000
+      internalID: -5563837255119474844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_139
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 197
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fdc36be59b3f490800000000000000
+      internalID: -7713617920320020692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_140
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 241
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d13a226c560e2c80800000000000000
+      internalID: -8345726065617260073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_141
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 321
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35308fb51aa04c050800000000000000
+      internalID: 5819788306618516307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_142
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 239
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c64bb44c86b5fbb0800000000000000
+      internalID: -4902811905758116154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_143
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 236
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1fcfcd8f053f000800000000000000
+      internalID: 68487449130365437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_144
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 229
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69db1447b7394fea0800000000000000
+      internalID: -5839880658351964778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_145
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 0
+        width: 219
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84842945bf436d5f0800000000000000
+      internalID: -732339635340818360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_146
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 238
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25d59324781d6240800000000000000
+      internalID: 4786508866057000237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_147
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 214
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1760ec85e77446230800000000000000
+      internalID: 3631105807548810865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_148
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 219
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4306eb54be3ca20800000000000000
+      internalID: 3081565254830798059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_149
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 165
+        width: 21
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f2694a27e71fe70800000000000000
+      internalID: 9147231349018865451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_150
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e220f56921f4e0ed0800000000000000
+      internalID: -2445930606364786130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_151
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 221
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38f81b34c099fac0800000000000000
+      internalID: -3820863636367673286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_152
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 219
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4c3980536832500800000000000000
+      internalID: 370287156709803170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_153
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 211
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc81f23fc0ebf260800000000000000
+      internalID: 7132541615388855511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_154
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 215
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2161f0e1aacbc6360800000000000000
+      internalID: 7164308546074383890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_155
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 181
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53dd1fa7664ca6d0800000000000000
+      internalID: -2977927842465197219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_156
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 187
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e09713ed41f026d0800000000000000
+      internalID: -3017146433513484061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_157
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 211
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71fe873e3d278260800000000000000
+      internalID: 7099693082816213370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_158
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 213
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf0990df2512e320800000000000000
+      internalID: 2585652431171424188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_159
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 210
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa0f690d90d38a70800000000000000
+      internalID: 8828129067463019254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_160
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 201
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ed22d04a5bac480800000000000000
+      internalID: -8878083999207858670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_161
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ede072aa82e5a830800000000000000
+      internalID: 4081917722339896806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_162
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 210
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef49e1d69b62bb0800000000000000
+      internalID: -4961074061186367877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_163
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 169
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a2a6a437ee25220800000000000000
+      internalID: 2473301324316944905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_164
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 185
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8f7baedc689ee70800000000000000
+      internalID: 9144988737316845757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_165
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 198
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bdec49e967f0cc0800000000000000
+      internalID: -3742642341848097964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_166
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 176
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5910b58728d220270800000000000000
+      internalID: 8215178708665434517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_167
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 191
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571125fc3b8163ec0800000000000000
+      internalID: -3587652892597546635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_168
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 191
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee3605d5da970280800000000000000
+      internalID: -9077116280749277464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_169
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7629d8f28435fee50800000000000000
+      internalID: 6840777928499630695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_170
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 167
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83e24643d7a511b0800000000000000
+      internalID: -5686454428626656374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_171
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 151
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8999a7daf88dcb0800000000000000
+      internalID: -4838959824360597262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_172
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 175
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fb7e14a5729cec0800000000000000
+      internalID: -3546259962971308242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_173
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 161
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fea4b221d49a9a50800000000000000
+      internalID: 6528694235778297584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_174
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 123
+        width: 23
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5952d946824345420800000000000000
+      internalID: 2617774631500457365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_175
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 125
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f889219bd305bf0800000000000000
+      internalID: -337702106962555045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_176
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 147
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbd2dbc35a842ca0800000000000000
+      internalID: -6042552707517850626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_177
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 149
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87f7fecdfd849510800000000000000
+      internalID: 1555023892588263307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_178
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 88
+        width: 97
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d782771ff729efd0800000000000000
+      internalID: -2312272957114513449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_179
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 107
+        width: 87
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509db3b62515d42b0800000000000000
+      internalID: -5598729347323406075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_180
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 153
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a574d84d01666cb0800000000000000
+      internalID: -4871099237270260320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_181
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 155
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5994136863c96a20800000000000000
+      internalID: 3056188675253901660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_182
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 143
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5917eae7d405a240800000000000000
+      internalID: 4802249903065995611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_183
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 121
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb42f9a396ac3c860800000000000000
+      internalID: 7549099953706968255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_184
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 127
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108b820e4ccdbe670800000000000000
+      internalID: 8569185454134966273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_185
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 117
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b112825cb850220800000000000000
+      internalID: 2451519251071179588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_186
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 87
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad5964dc415943b0800000000000000
+      internalID: -5527797677197533781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_187
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 111
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd358e88bf476cdb0800000000000000
+      internalID: -4771998131469921317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_188
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 126
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c3e246c5677cff0800000000000000
+      internalID: -15913934482686882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_189
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 13
+        width: 267
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc9d96e9cc2fc110800000000000000
+      internalID: 1283293664493018329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_190
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 111
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35421ffeeaa56010800000000000000
+      internalID: 1181538420712949053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_191
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 79
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9d0eadc0b57d020800000000000000
+      internalID: 2366460239976389113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_192
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 95
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a0ba9902702a1b0800000000000000
+      internalID: -5646943146170709373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_193
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 81
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e57f7cdb5b0f7a0800000000000000
+      internalID: -6345372048256704925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_194
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 95
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e0646ec6f6457b0800000000000000
+      internalID: -5236437953214542330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_195
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 95
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb33c13dce2ea3860800000000000000
+      internalID: 7510564835375723452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_196
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 51
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fae6cb94213db60800000000000000
+      internalID: 7769573890047520642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_197
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 47
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870713a0681f673e0800000000000000
+      internalID: -2056190621849128840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_198
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 75
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63023d289fde73210800000000000000
+      internalID: 1312779472299302966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_199
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 69
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29915f9c62ec3d40800000000000000
+      internalID: 5565572195680360749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_200
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 51
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b7b08ec2a98990800000000000000
+      internalID: -7383191106290730883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Husks_201
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 33
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a4e63b07e2c3eb0800000000000000
+      internalID: -4738861646319039841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Husks_0: 3967029254132088647
+      Husks_1: 2191179101588689318
+      Husks_10: -8597429517819398755
+      Husks_100: -2439361748903793822
+      Husks_101: 5334959018925153011
+      Husks_102: 1969354942363086480
+      Husks_103: 208761562724580621
+      Husks_104: 85927419872772042
+      Husks_105: 3631830831832494571
+      Husks_106: -2381939002341605088
+      Husks_107: 290580868888645137
+      Husks_108: -8284681090014034334
+      Husks_109: -8779775260601210145
+      Husks_11: -5998088082205166955
+      Husks_110: 3711531820870339914
+      Husks_111: 6197106636242187320
+      Husks_112: 4165081517901270484
+      Husks_113: -48221352296947714
+      Husks_114: 7567460650332809803
+      Husks_115: -2246497607992459788
+      Husks_116: -8998913081795086284
+      Husks_117: 2762631103712213173
+      Husks_118: -6777930564471291300
+      Husks_119: -6615627664712533050
+      Husks_12: 195964163931721859
+      Husks_120: 8968092521449444104
+      Husks_121: -9081001532530318439
+      Husks_122: 1805175193984541409
+      Husks_123: -8188614044328100327
+      Husks_124: 6524407575008793716
+      Husks_125: 8659717694965562792
+      Husks_126: -7017134905867936255
+      Husks_127: 870697716146936900
+      Husks_128: 1095190813261146625
+      Husks_129: 5879523974201870113
+      Husks_13: 3288626251157919495
+      Husks_130: -2537298625468125995
+      Husks_131: -8064468366328730398
+      Husks_132: -1449035168256591655
+      Husks_133: -2388601492371034647
+      Husks_134: -5813241836371810689
+      Husks_135: -6787173716740709480
+      Husks_136: -3991711795804480279
+      Husks_137: 7782828885629122876
+      Husks_138: -5563837255119474844
+      Husks_139: -7713617920320020692
+      Husks_14: -8400432556227327186
+      Husks_140: -8345726065617260073
+      Husks_141: 5819788306618516307
+      Husks_142: -4902811905758116154
+      Husks_143: 68487449130365437
+      Husks_144: -5839880658351964778
+      Husks_145: -732339635340818360
+      Husks_146: 4786508866057000237
+      Husks_147: 3631105807548810865
+      Husks_148: 3081565254830798059
+      Husks_149: 9147231349018865451
+      Husks_15: -2528746592234234852
+      Husks_150: -2445930606364786130
+      Husks_151: -3820863636367673286
+      Husks_152: 370287156709803170
+      Husks_153: 7132541615388855511
+      Husks_154: 7164308546074383890
+      Husks_155: -2977927842465197219
+      Husks_156: -3017146433513484061
+      Husks_157: 7099693082816213370
+      Husks_158: 2585652431171424188
+      Husks_159: 8828129067463019254
+      Husks_16: 5293481929988387070
+      Husks_160: -8878083999207858670
+      Husks_161: 4081917722339896806
+      Husks_162: -4961074061186367877
+      Husks_163: 2473301324316944905
+      Husks_164: 9144988737316845757
+      Husks_165: -3742642341848097964
+      Husks_166: 8215178708665434517
+      Husks_167: -3587652892597546635
+      Husks_168: -9077116280749277464
+      Husks_169: 6840777928499630695
+      Husks_17: 5163217770311914984
+      Husks_170: -5686454428626656374
+      Husks_171: -4838959824360597262
+      Husks_172: -3546259962971308242
+      Husks_173: 6528694235778297584
+      Husks_174: 2617774631500457365
+      Husks_175: -337702106962555045
+      Husks_176: -6042552707517850626
+      Husks_177: 1555023892588263307
+      Husks_178: -2312272957114513449
+      Husks_179: -5598729347323406075
+      Husks_18: 6560619270510535327
+      Husks_180: -4871099237270260320
+      Husks_181: 3056188675253901660
+      Husks_182: 4802249903065995611
+      Husks_183: 7549099953706968255
+      Husks_184: 8569185454134966273
+      Husks_185: 2451519251071179588
+      Husks_186: -5527797677197533781
+      Husks_187: -4771998131469921317
+      Husks_188: -15913934482686882
+      Husks_189: 1283293664493018329
+      Husks_19: -5065611108194464380
+      Husks_190: 1181538420712949053
+      Husks_191: 2366460239976389113
+      Husks_192: -5646943146170709373
+      Husks_193: -6345372048256704925
+      Husks_194: -5236437953214542330
+      Husks_195: 7510564835375723452
+      Husks_196: 7769573890047520642
+      Husks_197: -2056190621849128840
+      Husks_198: 1312779472299302966
+      Husks_199: 5565572195680360749
+      Husks_2: -9150614547347525981
+      Husks_20: 7737709132491996595
+      Husks_200: -7383191106290730883
+      Husks_201: -4738861646319039841
+      Husks_21: -8172822560333927138
+      Husks_22: 8894418120944886592
+      Husks_23: -7840141887131341995
+      Husks_24: 3583154891341471207
+      Husks_25: -3042682843089588784
+      Husks_26: 8268277944204192978
+      Husks_27: -8893243036626454534
+      Husks_28: -421311152621489454
+      Husks_29: 2062792414479958712
+      Husks_3: -6825635566501236201
+      Husks_30: -3650701243163068597
+      Husks_31: -7829658130099643618
+      Husks_32: 8873446664946276317
+      Husks_33: -8570435535968270293
+      Husks_34: 810407691788869166
+      Husks_35: -5050309232888677263
+      Husks_36: 8718477244007907717
+      Husks_37: 6543891990494555922
+      Husks_38: -5981056128259656499
+      Husks_39: 8927299113221305090
+      Husks_4: -4469300482495974772
+      Husks_40: -6852144648031958722
+      Husks_41: 5653521175879333294
+      Husks_42: -8614098620006491429
+      Husks_43: 1267340175943406217
+      Husks_44: -1716114762687115524
+      Husks_45: -6037702976120351835
+      Husks_46: 4039048643580795390
+      Husks_47: 8466619737386198409
+      Husks_48: 4444034258250712007
+      Husks_49: -8373334760557245929
+      Husks_5: -8929799286071740986
+      Husks_50: -315580227548936133
+      Husks_51: -3772910263579508499
+      Husks_52: -3943888435141794529
+      Husks_53: -8953561120424643179
+      Husks_54: 1814033770054447077
+      Husks_55: -333738350068648238
+      Husks_56: 1245500710376003218
+      Husks_57: -3640057638036399245
+      Husks_58: 4034533083423602105
+      Husks_59: 9120375883799872240
+      Husks_6: 8724597652272739337
+      Husks_60: 2113036604352303800
+      Husks_61: 242419620404610142
+      Husks_62: -4484084203768202590
+      Husks_63: 1874153596540683880
+      Husks_64: 4246521074580982027
+      Husks_65: -8585848689223832337
+      Husks_66: -6215483274572848546
+      Husks_67: 7794468335416937943
+      Husks_68: -594620498300455579
+      Husks_69: 332169441056474451
+      Husks_7: 8434070821927658744
+      Husks_70: -5116695998193625966
+      Husks_71: -3519848821719661279
+      Husks_72: 7488082118156473033
+      Husks_73: -2514039326133298250
+      Husks_74: -4740797171004047268
+      Husks_75: 3984766594071684341
+      Husks_76: -1213272940226492177
+      Husks_77: -5333423649821904170
+      Husks_78: -5841006051807854413
+      Husks_79: -7386294447622507274
+      Husks_8: -8332269404324571012
+      Husks_80: 2583229805999351514
+      Husks_81: -1043002248623883559
+      Husks_82: -9088853504228149711
+      Husks_83: -6514944184306409431
+      Husks_84: 944060296217427620
+      Husks_85: 932594690854257994
+      Husks_86: 4316983349128586415
+      Husks_87: 115316051243543748
+      Husks_88: 3456550589375344256
+      Husks_89: 764846689060728554
+      Husks_9: -1663568982912017330
+      Husks_90: 7688985559999692
+      Husks_91: -8354604071628948343
+      Husks_92: 8377280965556628975
+      Husks_93: 7862753255285060864
+      Husks_94: 5230866325193336504
+      Husks_95: -5367044112001729425
+      Husks_96: -7341762259148351357
+      Husks_97: -5907176993823319536
+      Husks_98: -7617742092479991219
+      Husks_99: -6270539182019120956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

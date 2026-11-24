@@ -1,0 +1,3 @@
+System.InvalidOperationException: Old graphic still reachable; installation rolled back: Assets/_Project/Animations/LuminousVeyra/AN_BellKeeper_Idle.anim
+  at EchoBoundV5Rebuild+Installer.AuditDependencies () [0x000ee] in D:\UnityProjects\EchoBound_CT501H\Assets\EchoBoundV5Rebuild.cs:1133 
+  at EchoBoundV5Rebuild+Installer.Install () [0x001f4] in D:\UnityProjects\EchoBound_CT501H\Assets\EchoBoundV5Rebuild.cs:426 

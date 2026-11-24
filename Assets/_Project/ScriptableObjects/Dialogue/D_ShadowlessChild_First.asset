@@ -15,28 +15,28 @@ MonoBehaviour:
   lines:
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.first.01
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.shadowless_child.first.02
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.first.03
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.shadowless_child.first.04
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.first.05
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.shadowless_child.first.06
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.first.07
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.shadowless_child.first.08
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.first.09
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}

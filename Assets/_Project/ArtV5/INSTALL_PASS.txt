@@ -1,0 +1,76 @@
+﻿Retired prior visual driver: EchoBoundMotionAnimator on BellKeeperBoss
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskCrawler 1
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskCrawler
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskFlyer
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskHunter 1
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskHunter
+Retired prior visual driver: EchoBoundMotionAnimator on SilentHuskSpitter
+Retired prior visual driver: EchoBoundMotionAnimator on Player
+Retired prior visual driver: EchoBoundMotionAnimator on --- GAMEPLAY ---/Player
+Retired prior visual driver: EchoBoundMotionAnimator on --- GAMEPLAY ---/BellKeeperBoss_R11
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Hunter_R04_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_MaraFather_R02
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R04_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R06_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R09_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Hunter_R09_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Flyer_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Flyer_R07_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Spitter_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Spitter_R09_A
+Retired prior visual driver: VeyraWorldArt on --- ENVIRONMENT ---/WorldLayout/V5_VeyraRootLattice
+Replaced tiles without changing occupied cells: GroundTilemap = 691
+Replaced tiles without changing occupied cells: TILE_V5RingingStone = 691
+Retired prior visual driver: EchoBoundMotionAnimator on --- GAMEPLAY ---/Player
+Retired prior visual driver: EchoBoundMotionAnimator on --- GAMEPLAY ---/BellKeeperBoss_R11
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Hunter_R04_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_MaraFather_R02
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R04_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R06_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Crawler_R09_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Hunter_R09_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Flyer_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Flyer_R07_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Spitter_R05_A
+Retired prior visual driver: EchoBoundMotionAnimator on --- ENVIRONMENT ---/WorldLayout/Enemies/SilentHusk_Spitter_R09_A
+V5 landmarks: root-held arch; family table/toy; groundwater cistern; physical ledgers; shadowless Mara; guarded bell door; source/anchor/two-preview sites.
+PASS: actor roots, VIS_* descendants and frame arrays survived save/reopen with V5 sprite references.
+PASS: complete scene/prefab dependency graph contains no old graphic assets.
+Archived old artwork outside Assets: Assets/_Project/Art\Adapted
+Archived old artwork outside Assets: Assets/_Project/Art\Characters
+Archived old artwork outside Assets: Assets/_Project/Art\Environment
+Archived old artwork outside Assets: Assets/_Project/Art\External
+Archived old artwork outside Assets: Assets/_Project/Art\Generated
+Archived old artwork outside Assets: Assets/_Project/Art\Sources
+Archived old artwork outside Assets: Assets/_Project/Art\Tiles
+Archived old artwork outside Assets: Assets/_Project/Art\V5_SourceRebuild
+Archived old artwork outside Assets: Assets/_Project/Art\VFX
+Archived old artwork outside Assets: Assets/_Project/Animations
+Archived old artwork outside Assets: Assets/_Project/Materials/M_EchoDashTrail.mat
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_top_left.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_top.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_block.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/LuminousVeyra/TIL_LuminousRootBody.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_bottom.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Veyra/TIL_VeyraStoneBody.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Greybox/SPR_GreyboxSquare.png
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_bottom_left.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_top_right.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Greybox/SPR_GreyboxSquare.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/LuminousVeyra/TIL_LuminousRootTop.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_center.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_left.asset
+Archived old artwork outside Assets: Assets/_Project/Materials/MAT_EchoBoundBackground_Unlit.mat
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Veyra/TIL_VeyraStoneTop.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Greybox/T_SolidGround.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/Veyra/TIL_VeyraStoneTopAlt.asset
+Archived old artwork outside Assets: Assets/_Project/Materials/MAT_VeyraBackdropUnlit.mat
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_right.asset
+Archived old artwork outside Assets: Assets/_Project/Tilemaps/CohesiveV4/TIL_EchoStone_bottom_right.asset
+Archived old artwork outside Assets: Assets\_Project\Editor\EchoBoundV5NewArtPipeline.cs
+Installed V5-20261124-995ed08-R3
+64 fresh actor frames; new terrain, props, backgrounds, UI and effects.
+Original collision geometry, room graph and story progression retained.
+Static asset/scene validation passed. Build command performs Unity compilation and build validation.

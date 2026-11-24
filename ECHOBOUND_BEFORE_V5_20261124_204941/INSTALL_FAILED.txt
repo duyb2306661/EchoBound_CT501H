@@ -1,0 +1,6 @@
+System.InvalidOperationException: Old sprite reference: Player
+Old sprite reference: BellKeeperBoss_R11
+Old sprite reference: VIS_CandleKeeper
+Old sprite reference: VIS_NameScribe
+Old sprite reference: VIS_MaraEcho
+  at EchoBoundV5Rebuild+Installer.Install () [0x001d9] in D:\UnityProjects\EchoBound_CT501H\Assets\EchoBoundV5Rebuild.cs:422 

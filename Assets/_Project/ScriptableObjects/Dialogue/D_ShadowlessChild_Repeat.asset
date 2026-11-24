@@ -15,4 +15,4 @@ MonoBehaviour:
   lines:
   - speakerKey: speaker.shadowless_child
     textKey: dialogue.shadowless_child.repeat.01
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 57233b26ed88c53438bd36174eea7d10, type: 3}

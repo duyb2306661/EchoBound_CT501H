@@ -15,31 +15,31 @@ MonoBehaviour:
   lines:
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.01
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.02
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.bell_keeper.intro.03
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.04
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.bell_keeper.intro.05
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.06
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.bell_keeper.intro.07
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.08
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}
   - speakerKey: speaker.protagonist
     textKey: dialogue.bell_keeper.intro.09
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 7b8d6756cd48b894990f44c39914d2ca, type: 3}
   - speakerKey: speaker.bell_keeper
     textKey: dialogue.bell_keeper.intro.10
-    portrait: {fileID: 0}
+    portrait: {fileID: 21300000, guid: 06dfc2039b59dc642ae6cfa428ea0647, type: 3}

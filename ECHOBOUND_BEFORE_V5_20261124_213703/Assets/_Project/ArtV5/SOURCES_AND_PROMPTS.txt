@@ -1,0 +1,98 @@
+﻿ECHOBOUND V5 ART REBUILD
+Date: 2026-11-24
+Repo inspected read-only: https://github.com/duyb2306661/EchoBound_CT501H
+Baseline: 995ed082a66236e65036eb57bc4e0aef5fc003d8
+Unity project version: 6000.3.25f1
+Canonical documents: both attached LOCKED V5 DOCX dated 20261124-124130, read in full as extracted paragraphs/tables.
+
+NEW INTERNET REFERENCES (downloaded and inspected; no old project sprites reused):
+Buch, Dungeon tileset (CC0), https://opengameart.org/content/dungeon-tileset
+https://opengameart.org/sites/default/files/dungeon_tiles_2.png
+Waterfall and wooden door credited by the source to surt.
+Kenney, Pixel Platformer 1.2 (CC0), https://kenney.nl/assets/pixel-platformer
+https://opengameart.org/sites/default/files/kenney_pixel-platformer.zip
+The downloaded ZIP was fully extracted (258 entries) and its License.txt inspected.
+
+NEW ART: Generated anew using built-in image generation with those references for modularity/material cues. Aren/Husks/Cast/Props use actual alpha. Background and Story are opaque narrative art. The six original generated sheets are embedded, not fetched during install. Conventional sprite slicing, opaque tile extraction and utility gradients are performed locally by this C# installer.
+
+IMPLEMENTATION: Player/enemy/Boss animation driven from the existing controller states, motion and health. Physics colliders stay on original owners; visual children counter inherited scale. Existing incapacitation keeps an alive fallen pose with subtle breathing. Mara alone has no contact shadow. Checkpoints/shrine/fragment sizes apply to renderers without resizing trigger geometry. New slate/bronze UI, source/anchor/preview props, three memory and two ending illustrations. Existing V5 progression gates and localized dialogue keys remain authoritative.
+
+INSTALL: place file at Assets/EchoBoundV5Rebuild.cs, outside Editor. Tools/EchoBound V5/1 Install new art. Then Tools/EchoBound V5/2 Validate and build Windows. Old graphic sources are archived outside Assets after a dependency audit. Fonts and physics materials are retained because they are text/physics infrastructure.
+
+VERIFICATION SCOPE: C# compiled with genuine Unity 2021 editor/engine reference assemblies and project API shells, exercising the compatibility code path. Unity 6 API branch uses APIs already present in inspected repo. This workstation does not contain an installed Unity Editor or project Library cache, so neither the actual Unity 6000.3.25f1 compilation, installation, Play-mode physics nor a Windows player has been executed here. The included Install/Validate/Build commands perform those asset and build checks locally and only report PASS after their respective checks succeed. No playtest results are claimed.
+
+EXACT GENERATION PROMPTS:
+
+[aren]
+Use case: stylized-concept. Deliver an actual production 2D SIDE-VIEW pixel-art sprite atlas for ECHOBOUND: Dư âm dưới rễ, a ruined underground city built into old living roots. All pixels crisp, readable real human silhouettes, dark ink outlines, subtle 3-tone clusters, desaturated slate/teal stone, parchment cream, aged bronze, restrained cyan for resonance and amber candlelight. Style is refined indie pixel art with human proportions around 6 heads tall, not chibi, not tiny blocks, not vector. This is new artwork: reference images show ONLY material vocabulary of Buch's CC0 dungeon tiles and modularity of Kenney's CC0 tiles. Redesign every silhouette and surface; don't copy the cartoon astronaut, don't use their art directly. All figures are oriented FACING RIGHT in profile / slight 3-quarter side view. Actual transparent background. No text, labels, dividers, grid lines, contact sheet shadows, ground planes, perspective floor, watermark or UI. Each cell strictly separate with generous empty padding. NOTHING crosses cell borders. Every pose occupies the same visual scale. Orthographic side camera.
+Create ONE 4-column by 4-row square atlas, exactly 16 equal-sized cells read left to right, top to bottom. Each cell is 25% image width and height. Image 2048x2048 if possible. Character ONLY AREN, same adult identity in all 16 cells: travel-worn dark teal short coat, charcoal trousers and boots, pale linen inner shirt, short dark unkempt hair, unarmored researcher/traveler rather than knight. Exposed small aged bronze mechanical brace clasped to sternum with a luminous cyan core in its center, visible ON THE CHEST in every standing pose; never a staff or crown, no name text. Ordinary compact straight sidearm for melee. Cream bandage on one hand. Human face barely readable at game scale, quiet worn expression. No oversized cloak concealing the core. Full body never clipped. Opaque standing feet baseline 90% down each cell and head near 12%. Constant body height for standing poses, generous extra horizontal padding for sword. Exactly these 16 individual frames in this exact order:
+row1: [neutral idle], [subtle second breathing idle], [run right, right boot leading contact], [run right, weight drops over right boot]
+row2: [run right, left leg passes], [run right, left boot leading contact], [run right, weight drops over left boot], [run right, right leg passes]
+row3: [rising jump knees tucked], [falling with legs reaching], [horizontal echo dash torso leaning forward, boots still physical, small cyan streak behind but contained], [melee wind-up sword drawn back]
+row4: [melee forward slash with clear arm and weapon extension contained within cell], [melee recovery], [flinch injured but alive], [lying unconscious on side, knees slightly bent, face and one hand visible, no blood, no death particles]. Do not produce any missing frames or duplicate rows. Feet/shoes always form a clear contact edge; no cast shadows.
+
+[husks]
+Use case: stylized-concept. Deliver an actual production 2D SIDE-VIEW pixel-art sprite atlas for ECHOBOUND: Dư âm dưới rễ, a ruined underground city built into old living roots. All pixels crisp, readable real human silhouettes, dark ink outlines, subtle 3-tone clusters, desaturated slate/teal stone, parchment cream, aged bronze, restrained cyan for resonance and amber candlelight. Style is refined indie pixel art with human proportions around 6 heads tall, not chibi, not tiny blocks, not vector. This is new artwork: reference images show ONLY material vocabulary of Buch's CC0 dungeon tiles and modularity of Kenney's CC0 tiles. Redesign every silhouette and surface; don't copy the cartoon astronaut, don't use their art directly. All figures are oriented FACING RIGHT in profile / slight 3-quarter side view. Actual transparent background. No text, labels, dividers, grid lines, contact sheet shadows, ground planes, perspective floor, watermark or UI. Each cell strictly separate with generous empty padding. NOTHING crosses cell borders. Every pose occupies the same visual scale. Orthographic side camera.
+Create ONE atlas with exactly SIX columns and FOUR rows, all 24 cells equal size, 3072x2048 if possible. Each ROW is a distinct HUMAN citizen affected by uncontrolled memory extraction, NEVER skeletons/zombies/ghost monsters and never knights wearing identical armor. They are alive, tattered clothing and fragmented movement communicate their condition. No glowing evil red eyes, no blood, no gore. Every row depicts SAME character consistently across its six cells. Figures in walking row ground baseline 90% cell height. Cell order in EACH row: [idle], [walking contact right], [walking passing left], [attack], [hurt reaction], [unconscious lying on side, breathing implied, alive]. Exact cast:
+ROW 1: Mara's father / common wandering Silent Husk. Hunched middle-aged man in ripped ash-beige work shirt, brown vest, dark worn trousers, bare human hands; ordinary civilian, empty gaze, no weapon, not crawling animal.
+ROW 2: hunter Silent Husk, once a gate worker. Lean adult in weathered ochre split work coat, gray short pants, boots, bandaged human hands, forward rushing stance. Small worn utility blade. Civilian recognizable, no plated armor.
+ROW 3: spitter Silent Husk, formerly a root maintenance worker. Stocky adult in faded moss-gray apron, scarf, worn clothes; rooted mineral fragments around sleeve and shoulder. Attack frame throws/exhales small root splinters using arm gesture; fully human face, not a monster mouth.
+ROW 4: flyer Silent Husk, STILL a human resident. Pale draped adult in ragged slate-gray long tunic, trailing root-like resonance ribbons very close to limbs. Floating is a diegetic feature of THIS ENEMY ONLY, never angel wings, bird, skull, bat or a Mara-style ghost. Frame2/3 are distinct hover limb poses, frame4 diving attack, frame6 incapacitated body lying physical on side. No ground shadow anywhere in atlas; runtime handles shadows. Give each individual distinct clothes, face/hair, body proportions.
+
+[cast]
+Use case: stylized-concept. Deliver an actual production 2D SIDE-VIEW pixel-art sprite atlas for ECHOBOUND: Dư âm dưới rễ, a ruined underground city built into old living roots. All pixels crisp, readable real human silhouettes, dark ink outlines, subtle 3-tone clusters, desaturated slate/teal stone, parchment cream, aged bronze, restrained cyan for resonance and amber candlelight. Style is refined indie pixel art with human proportions around 6 heads tall, not chibi, not tiny blocks, not vector. This is new artwork: reference images show ONLY material vocabulary of Buch's CC0 dungeon tiles and modularity of Kenney's CC0 tiles. Redesign every silhouette and surface; don't copy the cartoon astronaut, don't use their art directly. All figures are oriented FACING RIGHT in profile / slight 3-quarter side view. Actual transparent background. No text, labels, dividers, grid lines, contact sheet shadows, ground planes, perspective floor, watermark or UI. Each cell strictly separate with generous empty padding. NOTHING crosses cell borders. Every pose occupies the same visual scale. Orthographic side camera.
+Create ONE atlas with exactly SIX columns and FOUR rows, all 24 cells equal size, 3072x2048 if possible. Each ROW is a separate character, all full body with baseline 90% down each cell and equal body scale per row. Exact row/column mapping:
+ROW 1 CANDLE KEEPER: OLD MAN, hunched, worn warm-gray layered robe, thinning silver hair and short beard, holds a small low candle, amber light on fingers. C1 seated idle on small plain low stool, C2 seated breath variant, C3 carefully adjusting candle wick while seated, C4 standing holding candle, C5 standing reaching with cup of water, C6 seated resting. No crown or knight armor.
+ROW 2 NAME SCRIBE: old meticulous archivist, thin, gray-brown waistcoat, pale rolled linen sleeves, spectacles, simple pen and open parchment ledger. C1 seated writing at compact wooden desk, C2 second writing pose, C3 turns ledger page, C4 seated looking up, C5 extends hand with small memory fragment, C6 seated resting. Desk/stool included as part of character, no background, all feet of furniture at baseline.
+ROW 3 MARA / SHADOWLESS CHILD: small deceased girl's memory echo, visually a child, simple faded cream dress with blue-gray shawl, dark bob hair, gently translucent cyan edges, modest everyday clothes, no weapon. C1 seated curled knees, C2 seated looking upward, C3 turns head toward voice, C4 standing quiet, C5 standing with hand near chest, C6 fading outline while seated. NO SHADOW under ANY cell, no halo, wings, ghost tail or floating child; the child sits physically at ground level.
+ROW 4 BELL KEEPER: older male researcher/caretaker, Aren's former colleague, strong tired posture, gray hair and short beard, aged bronze shoulder guard over heavy long charcoal work coat, NOT a king or demon. Practical long bronze bell-tuning blade held low. C1 idle standing guard, C2 walk right contact, C3 walk right passing, C4 defensive melee strike, C5 hurt/stagger hand to head, C6 down on one knee exhausted alive, leaning on weapon. No death particles, no skeleton, no generic giant paladin. All six poses maintain clear recognizable same identity.
+
+[props]
+Use case: stylized-concept. Deliver an actual production 2D SIDE-VIEW pixel-art sprite atlas for ECHOBOUND: Dư âm dưới rễ, a ruined underground city built into old living roots. All pixels crisp, readable real human silhouettes, dark ink outlines, subtle 3-tone clusters, desaturated slate/teal stone, parchment cream, aged bronze, restrained cyan for resonance and amber candlelight. Style is refined indie pixel art with human proportions around 6 heads tall, not chibi, not tiny blocks, not vector. This is new artwork: reference images show ONLY material vocabulary of Buch's CC0 dungeon tiles and modularity of Kenney's CC0 tiles. Redesign every silhouette and surface; don't copy the cartoon astronaut, don't use their art directly. All figures are oriented FACING RIGHT in profile / slight 3-quarter side view. Actual transparent background. No text, labels, dividers, grid lines, contact sheet shadows, ground planes, perspective floor, watermark or UI. Each cell strictly separate with generous empty padding. NOTHING crosses cell borders. Every pose occupies the same visual scale. Orthographic side camera.
+Create ONE square atlas exactly FOUR columns by FOUR rows, 16 equal square cells, 2048x2048. NO CHARACTERS. All objects orthographic front/side elevation for a side-scrolling platformer. Individual objects center in own cell with clear margins and transparent empty surroundings; each has a clear flat base except roots/vfx. Material style consistent across all objects. Exact order:
+row1 [A broad modular blue-gray weathered masonry ground block with perfectly STRAIGHT HORIZONTAL top surface and perfectly straight left/right join boundaries, square opaque core, top lip thin cream highlight; fills 86% cell, no grass] [second VARIANT of SAME tile, same boundaries and elevation] [square dark masonry interior block, no floor top, opaque seam-compatible edges] [tall rectangular masonry wall panel, flat vertical climbable left/right faces, opaque core]
+row2 [ancient resonance shrine: rough monolith bowl, old living roots clasp a cyan crystalline resonator, older than city, base flat] [small checkpoint marker: stone plinth with lit votive candle and faint amber resonance ring] [massive aged bronze bell, domed top, flared skirt, visible clapper, deep ornate but practical surface, short top suspension bracket, front view] [root-bound arched double door of stone and aged wood, no stairs]
+row3 [tall library shelf filled with faded parchment ledgers, front view] [broken domestic table with open letter, cup, child's wooden toy, front view] [groundwater stone cistern with shallow restrained blue water and a living root leading water into it] [old cracked stone arch held together by thick living root across the crack; no freestanding midair stone fragments]
+row4 [brown DRY branching root cluster spreading horizontally, no leaves] [LIVING branching root cluster with tiny cyan resonance veins, same scale and branching style as previous but more vigorous] [three small translucent old-glass memory fragments grouped tightly, barely warm white inner glow, no letters] [clean crescent slash/resonance effect with cream edge fading into cyan, empty background]. Avoid large empty frames, avoid perspective dioramas, no crops outside cell. These are real cutout game assets, not a promotional illustration.
+
+[backgrounds]
+Use case: stylized-concept. Production background atlas for a 2D SIDE-SCROLLING pixel-art underground Metroidvania ECHOBOUND. Exactly TWO columns and THREE rows, SIX equally sized WIDE panels. Canvas 3072x3072, each panel 1536x1024. Each panel fully opaque rectangular artwork touching all cell edges, no margin/gutters/borders or text. NO PEOPLE, no playable platforms, no stairs toward camera, no perspective ground plane. Orthographic SIDE ELEVATION architectural backdrop, distant recessed walls and soft silhouettes. These images go BEHIND actual collision terrain: avoid bright sharp horizontal ledges that appear walkable, lower 20% fades to dark blue-gray rock. All six backgrounds must share same pixel scale, hand-clustered crisp pixel art, restrained desaturated blue/slate/bronze, cream highlights, subtle cyan root light, readable foreground separation. Detailed but quiet distant structure, no blurry painterly textures. Reference images are Buch CC0 stone modular material references only; redraw everything into a distinctive ROOT-WOVEN UNDERGROUND CITY, not their top-down dungeon.
+Exact panel mapping read left to right top to bottom:
+(0) ROOT SHRINE: buried old stone temple elevation, high worn carved stone recesses, sparse thin dry roots, little amber votive lights near base; no big bell.
+(1) ROOT CORRIDOR / GREAT GAP: deep underground city cavern with distant narrow masonry columns, recesses vanish into dark chasm, dry roots suspended overhead, vertical depth, dark quiet center that never looks like a crossing bridge.
+(2) ASH CHAPEL: broken vaulted stone chapel walls, niches and charcoal names represented as tiny indistinct non-readable marks, root-held cracked arch on left, collapsed unused arch on right, subtle dust, no gore.
+(3) ANCIENT ECHO SHRINE: rough ancient carved stone, broad concentric ceremonial relief etched INTO back wall, living cyan roots start emerging, masonry of later city wraps around older structure, no floating runes.
+(4) ARCHIVE: recessed tall dark shelving packed with ledgers, worn paper and empty domestic niches, a few warm lamps, tangible archive with records, subdued contrast.
+(5) BELL DEPTHS / CHAMBER: deep monumental chamber stone wall, thick living roots threaded through foundations and around massive central bell mounting silhouette, branching separated thin cyan source pathways, NO actual bell (separate prop), no giant glowing eye or demon, closed memorial city machinery. 
+No skylines, grass, outside sky, mountains, graveyard headstones, copyrighted game likeness, logos or text. Nothing from an old asset collection is to be preserved.
+
+[Story]
+Six panels: catastrophe with crossed paths and hidden Aren face; self-warning mirror with face fully obscured and core visible; historical promise showing one removed core only and correct Bell Keeper colleague; separate source paths in R12; A city evacuation and roots dulling with Mara fading; B intact city, maintenance ledger and gate, traveler without core performing Echo Dash, seated shadowless echo Mara. Corrected the mirror face, removed duplicate chest core from historical promise, and matched Bell Keeper to his bottom-row character sheet.
+
+EMBEDDED ATLAS HASHES:
+{
+  "aren": {
+    "bytes": 1058034,
+    "sha256": "3e1d7ec917a05dc64013e0a699040e67407fc9d8f5f737e8f15893389e7dd856"
+  },
+  "husks": {
+    "bytes": 2174946,
+    "sha256": "7a420b8e32b5b23f5848f621cd8fef5f9893946a8778f11cc194efd1a7c9cb6c"
+  },
+  "cast": {
+    "bytes": 2273818,
+    "sha256": "9d0f458933469acfe4fa14efc74b0582ec61be17a33e8d8bcc352a27725bb785"
+  },
+  "props": {
+    "bytes": 1681047,
+    "sha256": "213fec5da9869665258b4b81107ca28c0f708d40833a1d66b2a6006b54940a7b"
+  },
+  "backgrounds": {
+    "bytes": 2170993,
+    "sha256": "4b121bc7f638af64a469c8994e5c287278253a0e1d47216a7d425373ac9ca79c"
+  },
+  "story": {
+    "bytes": 3192022,
+    "sha256": "e0cc741474fca4fbfe49b82d5cb67149ef45f00c6ab5fdbb775e43de2c33f136"
+  }
+}
