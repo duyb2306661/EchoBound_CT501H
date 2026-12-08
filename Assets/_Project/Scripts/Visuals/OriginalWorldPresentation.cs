@@ -305,17 +305,32 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
         {
             if (t == null || t.gameObject.scene != gameObject.scene) continue;
 
-            string n = t.name ?? string.Empty;
-            string v = t.text ?? string.Empty;
-
-            if (v.StartsWith("XEM TRUOC", StringComparison.OrdinalIgnoreCase) ||
-                v.StartsWith("XEM TRƯỚC", StringComparison.OrdinalIgnoreCase) ||
-                v.StartsWith("PREVIEW", StringComparison.OrdinalIgnoreCase) ||
-                n.IndexOf("BellChamberHeader", StringComparison.OrdinalIgnoreCase) >= 0)
+            string value = t.text ?? string.Empty;
+            if (value.StartsWith("XEM TRƯỚC", StringComparison.OrdinalIgnoreCase) ||
+                value.StartsWith("XEM TRUOC", StringComparison.OrdinalIgnoreCase) ||
+                value.StartsWith("PREVIEW", StringComparison.OrdinalIgnoreCase))
             {
-                t.gameObject.SetActive(false);
+                string cleaned = value;
+
+                cleaned = System.Text.RegularExpressions.Regex.Replace(
+                    cleaned,
+                    @"^\s*(XEM TRƯỚC|XEM TRUOC|PREVIEW)\s*[-—:]\s*",
+                    "",
+                    System.Text.RegularExpressions.RegexOptions.IgnoreCase
+                );
+
+                cleaned = System.Text.RegularExpressions.Regex.Replace(
+                    cleaned,
+                    @"^\s*(XEM TRƯỚC|XEM TRUOC|PREVIEW)\s+",
+                    "",
+                    System.Text.RegularExpressions.RegexOptions.IgnoreCase
+                );
+
+                t.text = cleaned.Trim();
                 bellPreviewHidden = true;
             }
+        }
+    }
         }
     }
 
@@ -323,12 +338,12 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
     {
         if (maraFragmentScaled) return;
 
-        foreach (SpriteRenderer sr in FindObjectsByType<SpriteRenderer>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        foreach (Transform tr in FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
-            if (sr == null || sr.gameObject.scene != gameObject.scene) continue;
+            if (tr == null || tr.gameObject.scene != gameObject.scene) continue;
 
-            string n = sr.name ?? string.Empty;
-            string p = sr.transform.parent != null ? (sr.transform.parent.name ?? string.Empty) : string.Empty;
+            string n = tr.name ?? string.Empty;
+            string p = tr.parent != null ? (tr.parent.name ?? string.Empty) : string.Empty;
 
             bool candidate =
                 n.IndexOf("Mara", StringComparison.OrdinalIgnoreCase) >= 0 ||
@@ -340,16 +355,34 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
 
             if (!candidate) continue;
 
-            float currentHeight = sr.bounds.size.y;
-            const float targetHeight = 0.78f;
+            SpriteRenderer[] renderers = tr.GetComponentsInChildren<SpriteRenderer>(true);
+            if (renderers == null || renderers.Length == 0) continue;
 
-            if (currentHeight > targetHeight * 1.2f)
+            Bounds b = renderers[0].bounds;
+            for ( = 1;  -lt .Length; ++) { }
+
+            for (int i = 1; i < renderers.Length; i++)
+                b.Encapsulate(renderers[i].bounds);
+
+            float maxSize = Mathf.Max(b.size.x, b.size.y);
+            const float targetMaxSize = 0.42f;
+
+            if (maxSize > targetMaxSize * 1.02f)
             {
-                float k = targetHeight / currentHeight;
-                Transform tr = sr.transform;
-                tr.localScale = new Vector3(tr.localScale.x * k, tr.localScale.y * k, tr.localScale.z);
+                float k = targetMaxSize / Mathf.Max(0.001f, maxSize);
+                k = Mathf.Clamp(k, 0.18f, 0.75f);
+
+                tr.localScale = new Vector3(
+                    tr.localScale.x * k,
+                    tr.localScale.y * k,
+                    tr.localScale.z
+                );
+
                 maraFragmentScaled = true;
+                break;
             }
+        }
+    }
         }
     }
     private void OnDestroy()
@@ -357,4 +390,5 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
         if (health != null) health.HealthChanged -= RefreshHealth;
     }
 }
+
 
