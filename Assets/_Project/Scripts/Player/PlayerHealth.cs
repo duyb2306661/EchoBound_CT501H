@@ -1,5 +1,8 @@
 using System.Collections;
 using UnityEngine;
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+using UnityEngine.InputSystem;
+#endif
 
 [RequireComponent(typeof(Health))]
 [RequireComponent(typeof(Rigidbody2D))]
@@ -47,6 +50,23 @@ public class PlayerHealth : MonoBehaviour
 
     public bool IsInvulnerable =>
         isInvulnerable;
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // Temporary F8 toggle; instance-only, not serialized or saved.
+    public bool DebugGodMode { get; private set; }
+
+    private void Update()
+    {
+        Keyboard keyboard = Keyboard.current;
+        if (keyboard == null || !keyboard.f8Key.wasPressedThisFrame || health == null || health.IsDead)
+            return;
+
+        DebugGodMode = !DebugGodMode;
+        if (DebugGodMode) health.HealFull();
+        Debug.Log(DebugGodMode ? "[TEST] God mode ON (F8 to disable)" :
+            "[TEST] God mode OFF", this);
+    }
+#endif
 
     private void Awake()
     {

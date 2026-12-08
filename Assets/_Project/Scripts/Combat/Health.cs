@@ -34,6 +34,11 @@ public class Health : MonoBehaviour
 
     public bool TakeDamage(int amount)
     {
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        // Temporary player-only testing aid. Never compiled into release builds.
+        if (TryGetComponent<PlayerHealth>(out var playerHealth) && playerHealth.DebugGodMode)
+            return false;
+#endif
         if (isDead)
         {
             return false;
