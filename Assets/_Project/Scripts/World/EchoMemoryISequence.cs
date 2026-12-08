@@ -94,24 +94,24 @@ public sealed class EchoMemoryISequence : MonoBehaviour
         presentation.ClearCaption();
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.Warning);
         yield return Fade(0f, 1f);
-        yield return new WaitForSecondsRealtime(warningSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(warningSeconds);
 
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.CrossingPaths);
-        yield return new WaitForSecondsRealtime(crossingSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(crossingSeconds);
 
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.CoreRemoval);
-        yield return new WaitForSecondsRealtime(coreSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(coreSeconds);
 
         presentation.ShowCaption("echo.memory.i.voice.01");
-        yield return new WaitForSecondsRealtime(voiceSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(voiceSeconds);
         presentation.ShowCaption("echo.memory.i.voice.02");
-        yield return new WaitForSecondsRealtime(voiceSeconds + 0.20f);
+        yield return EchoMemoryPresentation.WaitForBeat(voiceSeconds + 0.20f);
         presentation.ShowCaption("echo.memory.i.voice.03");
-        yield return new WaitForSecondsRealtime(voiceSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(voiceSeconds);
 
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.Silence);
         presentation.ClearCaption();
-        yield return new WaitForSecondsRealtime(silenceSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(silenceSeconds);
         yield return Fade(1f, 0f);
         RestoreActor();
         completed = true;

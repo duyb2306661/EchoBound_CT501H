@@ -92,7 +92,7 @@ public sealed class BellKeeperEchoMemoryIII : MonoBehaviour
     private IEnumerator PlayMemory()
     {
         playing = true;
-        yield return new WaitForSecondsRealtime(leadInSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(leadInSeconds);
         while (dialogueManager != null && dialogueManager.IsDialogueOpen)
             yield return null;
         if (presentation == null || player == null || arena == null)
@@ -110,17 +110,17 @@ public sealed class BellKeeperEchoMemoryIII : MonoBehaviour
         foreach (string key in PromiseKeys)
         {
             presentation.ShowCaption(key);
-            yield return new WaitForSecondsRealtime(lineSeconds);
+            yield return EchoMemoryPresentation.WaitForBeat(lineSeconds);
         }
 
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.CoreRemoval);
         presentation.ShowCaption("echo.memory.iii.07");
-        yield return new WaitForSecondsRealtime(revealSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(revealSeconds);
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.Warning);
         foreach (string key in AfterKeys)
         {
             presentation.ShowCaption(key);
-            yield return new WaitForSecondsRealtime(lineSeconds);
+            yield return EchoMemoryPresentation.WaitForBeat(lineSeconds);
         }
         presentation.ShowVisualPhase(EchoMemoryVisualPhase.Silence);
         presentation.ClearCaption();

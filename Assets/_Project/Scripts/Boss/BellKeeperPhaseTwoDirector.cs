@@ -111,7 +111,7 @@ public sealed class BellKeeperPhaseTwoDirector : MonoBehaviour
             musicSource.Play();
         }
 
-        yield return new WaitForSeconds(staggerSeconds);
+        yield return EchoMemoryPresentation.WaitForBeat(staggerSeconds);
         if (phaseDialogueTrigger == null || phaseConversation == null ||
             dialogueManager == null || !phaseConversation.HasContent())
         {

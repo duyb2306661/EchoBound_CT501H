@@ -23,6 +23,23 @@ public class Checkpoint : MonoBehaviour
     [SerializeField]
     private bool activated;
 
+    // R11 is a respawn-only checkpoint, including before the first
+    // attempt and after defeat. Preserve the original World scene geometry.
+    private bool CanHealOnActivate()
+    {
+        if (!healOnActivate || gameObject.name == "Checkpoint_BellKeeperGate")
+            return false;
+
+        // The arena locks before the introductory dialogue. Do not heal at
+        // any checkpoint while the encounter is locked, even during a phase change.
+        BossArenaTrigger arena = FindFirstObjectByType<BossArenaTrigger>();
+        if (arena != null && arena.ArenaLocked)
+            return false;
+
+        BossController boss = FindFirstObjectByType<BossController>();
+        return boss == null || !boss.EncounterActive;
+    }
+
     private void OnTriggerEnter2D(
         Collider2D other
     )
@@ -52,7 +69,7 @@ public class Checkpoint : MonoBehaviour
             >();
 
         if (
-            healOnActivate &&
+            CanHealOnActivate() &&
             playerHealth != null &&
             !playerHealth.IsDead
         )

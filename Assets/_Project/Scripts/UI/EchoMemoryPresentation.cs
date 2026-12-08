@@ -1,6 +1,8 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Localization;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 public enum EchoMemoryVisualPhase
@@ -21,6 +23,24 @@ public sealed class EchoMemoryPresentation : MonoBehaviour
     private LocalizedString currentCaption;
     private EchoMemoryVisualPhase phase;
     private float phaseTime;
+
+    /// <summary>
+    /// Preserve the original automatic timing, but allow a new Space press
+    /// to advance exactly one cinematic beat. The opening frame is excluded
+    /// so the press that ended the previous beat cannot skip this one too.
+    /// </summary>
+    public static IEnumerator WaitForBeat(float seconds)
+    {
+        float deadline = Time.unscaledTime + Mathf.Max(0f, seconds);
+        yield return null;
+        while (Time.unscaledTime < deadline)
+        {
+            Keyboard keyboard = Keyboard.current;
+            if (keyboard != null && keyboard.spaceKey.wasPressedThisFrame)
+                yield break;
+            yield return null;
+        }
+    }
 
     private void Awake()
     {
