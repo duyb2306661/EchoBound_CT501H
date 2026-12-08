@@ -105,6 +105,11 @@ public class PlayerRespawn : MonoBehaviour
         }
     }
 
+    public void RecoverOutOfBounds()
+    {
+        if (!isRespawning) HandleDeath();
+    }
+
     private void HandleDeath()
     {
         if (isRespawning)

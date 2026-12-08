@@ -33,16 +33,13 @@ public sealed class MainMenuController : MonoBehaviour
     private readonly LocalizedString continueText = new LocalizedString("UI", "ui.continue");
     private readonly LocalizedString quitText = new LocalizedString("UI", "ui.exit");
     private readonly LocalizedString languageText = new LocalizedString("UI", "ui.language");
-    private readonly LocalizedString subtitleText = new LocalizedString("UI", "ui.menu.tagline");
-    private readonly LocalizedString saveExistsText = new LocalizedString("UI", "ui.menu.save_exists");
-    private readonly LocalizedString noSaveText = new LocalizedString("UI", "ui.menu.no_save");
 
     private int currentLanguageIndex;
-    private string saveExistsLocalized = "";
-    private string noSaveLocalized = "";
 
     private void OnEnable()
     {
+        if (subtitleLabel != null) subtitleLabel.gameObject.SetActive(false);
+        if (saveStatusLabel != null) saveStatusLabel.gameObject.SetActive(false);
         if (newGameButton != null) newGameButton.onClick.AddListener(StartNewGame);
         if (continueButton != null) continueButton.onClick.AddListener(ContinueGame);
         if (quitButton != null) quitButton.onClick.AddListener(QuitGame);
@@ -53,9 +50,7 @@ public sealed class MainMenuController : MonoBehaviour
         continueText.StringChanged += SetContinueLabel;
         quitText.StringChanged += SetQuitLabel;
         languageText.StringChanged += SetLanguageLabel;
-        subtitleText.StringChanged += SetSubtitleLabel;
-        saveExistsText.StringChanged += SetSaveExistsText;
-        noSaveText.StringChanged += SetNoSaveText;
+
     }
 
     private IEnumerator Start()
@@ -80,28 +75,19 @@ public sealed class MainMenuController : MonoBehaviour
         continueText.StringChanged -= SetContinueLabel;
         quitText.StringChanged -= SetQuitLabel;
         languageText.StringChanged -= SetLanguageLabel;
-        subtitleText.StringChanged -= SetSubtitleLabel;
-        saveExistsText.StringChanged -= SetSaveExistsText;
-        noSaveText.StringChanged -= SetNoSaveText;
+
     }
 
     private void SetNewGameLabel(string value) { if (newGameLabel != null) newGameLabel.text = value; }
     private void SetContinueLabel(string value) { if (continueLabel != null) continueLabel.text = value; }
     private void SetQuitLabel(string value) { if (quitLabel != null) quitLabel.text = value; }
     private void SetLanguageLabel(string value) { if (languageLabel != null) languageLabel.text = value; }
-    private void SetSubtitleLabel(string value) { if (subtitleLabel != null) subtitleLabel.text = value; }
-    private void SetSaveExistsText(string value) { saveExistsLocalized = value; RefreshSaveStatus(); }
-    private void SetNoSaveText(string value) { noSaveLocalized = value; RefreshSaveStatus(); }
 
     private void RefreshSaveStatus()
     {
-        bool available = SaveManager.TryReadSave(out SaveData data);
+        bool available = SaveManager.HasValidSave();
         if (continueButton != null) continueButton.interactable = available;
-        if (saveStatusLabel == null) return;
-        saveStatusLabel.text = available
-            ? saveExistsLocalized + "  ·  " + data.currentRoomId + "  ·  HP " +
-              data.currentHealth + "/" + data.maxHealth
-            : noSaveLocalized;
+        if (saveStatusLabel != null) saveStatusLabel.gameObject.SetActive(false);
     }
 
     public void StartNewGame()

@@ -60,6 +60,7 @@ public sealed class BellChamberSequence : MonoBehaviour
     private Action onSlidesFinished;
     private float nextInputTime;
     private int selectedEnding; // 0 = Release; 1 = Seal
+    private int selectedEndAction; // 0 = title; 1 = restart
     private bool horizontalButtonHeld;
     private bool frozen;
     private bool controllerWasEnabled;
@@ -200,7 +201,27 @@ public sealed class BellChamberSequence : MonoBehaviour
             }
             return;
         }
-        if (mode == Mode.EndCard) return;
+        if (mode == Mode.EndCard)
+        {
+            float axis = controls.Gameplay.Move.ReadValue<Vector2>().x;
+            if (Mathf.Abs(axis) < 0.40f) horizontalButtonHeld = false;
+            else if (!horizontalButtonHeld)
+            {
+                horizontalButtonHeld = true;
+                selectedEndAction = axis > 0f ? 1 : 0;
+                UpdateEndSelection();
+            }
+            if ((interact || jump) && Time.unscaledTime >= nextInputTime)
+            {
+                if (selectedEndAction == 0 && returnToTitleButton != null &&
+                    returnToTitleButton.gameObject.activeInHierarchy && returnToTitleButton.interactable)
+                    ReturnToTitle();
+                else if (selectedEndAction == 1 && restartWorldButton != null &&
+                    restartWorldButton.gameObject.activeInHierarchy && restartWorldButton.interactable)
+                    RestartWorld();
+            }
+            return;
+        }
         if (!interact || nearbyObject == null || echoMemoryIII == null || !echoMemoryIII.Completed)
             return;
         if (dialogueManager != null && dialogueManager.IsDialogueOpen) return;
@@ -279,6 +300,10 @@ public sealed class BellChamberSequence : MonoBehaviour
             mode = Mode.EndCard;
             SetHint("ui.bell_chamber.end.navigation");
             SetEndButtons(true);
+            selectedEndAction = returnToTitleButton != null && returnToTitleButton.gameObject.activeInHierarchy ? 0 : 1;
+            horizontalButtonHeld = true;
+            nextInputTime = Time.unscaledTime + 0.25f;
+            UpdateEndSelection();
             return;
         }
         mode = Mode.Exploring;
@@ -420,6 +445,28 @@ public sealed class BellChamberSequence : MonoBehaviour
         if (returnToTitleButton != null)
             returnToTitleButton.gameObject.SetActive(enabled && Application.CanStreamedLevelBeLoaded("MainMenu"));
         if (restartWorldButton != null) restartWorldButton.gameObject.SetActive(enabled);
+    }
+
+    private void UpdateEndSelection()
+    {
+        bool titleAvailable = returnToTitleButton != null && returnToTitleButton.gameObject.activeInHierarchy;
+        bool restartAvailable = restartWorldButton != null && restartWorldButton.gameObject.activeInHierarchy;
+        if (!titleAvailable && restartAvailable) selectedEndAction = 1;
+        if (!restartAvailable && titleAvailable) selectedEndAction = 0;
+        ApplyEndButtonColor(returnToTitleButton, selectedEndAction == 0);
+        ApplyEndButtonColor(restartWorldButton, selectedEndAction == 1);
+        Button target = selectedEndAction == 0 ? returnToTitleButton : restartWorldButton;
+        if (EventSystem.current != null && target != null && target.gameObject.activeInHierarchy)
+            EventSystem.current.SetSelectedGameObject(target.gameObject);
+    }
+
+    private static void ApplyEndButtonColor(Button button, bool selected)
+    {
+        if (button == null) return;
+        // Identical focus treatment for both choices; it also remains visible
+        // when the EventSystem's color transition is not configured.
+        if (button.targetGraphic != null)
+            button.targetGraphic.color = selected ? new Color32(70, 123, 130, 255) : new Color32(16, 27, 40, 255);
     }
 
     private void FreezeActor()

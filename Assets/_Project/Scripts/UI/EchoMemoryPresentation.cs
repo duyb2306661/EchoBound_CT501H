@@ -47,14 +47,16 @@ public sealed class EchoMemoryPresentation : MonoBehaviour
     {
         phase = nextPhase;
         phaseTime = 0f;
-        bool visualsVisible = phase != EchoMemoryVisualPhase.Silence;
+        // The V5 illustrations already contain the narrative resonance paths.
+        // Disable the legacy prototype rectangles and fragment overlay.
+        bool visualsVisible = false;
         if (resonancePaths != null)
         {
             foreach (Image path in resonancePaths)
                 if (path != null) path.enabled = visualsVisible;
         }
         if (displacedFragment != null)
-            displacedFragment.enabled = phase == EchoMemoryVisualPhase.CrossingPaths;
+            displacedFragment.enabled = false;
     }
 
     public void ShowCaption(string textKey)

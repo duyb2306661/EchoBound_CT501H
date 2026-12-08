@@ -129,6 +129,8 @@ public sealed class BossController : MonoBehaviour
     private Quaternion startRotation;
     private Color normalColor;
     private float stateSeconds;
+    private float nextInterruptAt;
+    private const float MinimumInterruptInterval = 1.2f;
     private int previousHealth;
     private int attackSequence;
     private int facing = 1;
@@ -243,6 +245,11 @@ public sealed class BossController : MonoBehaviour
                      transform.position.x < Mathf.Min(guardGoalX, rightBoundaryX))
                 horizontal = walkSpeed * phaseTwoSpeedMultiplier;
         }
+        else if (encounterActive && player != null && currentState == BossState.Hurt)
+        {
+            float dx = transform.position.x - player.transform.position.x;
+            horizontal = (Mathf.Abs(dx) > 0.01f ? Mathf.Sign(dx) : -facing) * walkSpeed * 1.45f;
+        }
         else if (encounterActive && currentState == BossState.GuardReturn)
         {
             float remaining = guardGoalX - transform.position.x;
@@ -273,6 +280,7 @@ public sealed class BossController : MonoBehaviour
     public void ResetEncounter()
     {
         encounterActive = false;
+        nextInterruptAt = 0f;
         phase = 1;
         attackSequence = 0;
         actionApplied = false;
@@ -309,7 +317,7 @@ public sealed class BossController : MonoBehaviour
         SetIgnorePlayerCollision(false);
         if (physicalCollider != null) physicalCollider.isTrigger = true;
         phaseTwoTransitionComplete = false;
-        transform.rotation = startRotation * Quaternion.Euler(0f, 0f, -72f);
+        transform.rotation = startRotation; // Kneeling artwork already encodes the incapacitated pose.
         RemoveActiveWaves();
         ChangeState(BossState.Incapacitated);
     }
@@ -624,10 +632,13 @@ public sealed class BossController : MonoBehaviour
             PhaseChanged?.Invoke(2);
             return;
         }
+        // Damage is always applied. Only interrupt a neutral decision state,
+        // never restart Hurt or cancel a committed attack on every hit.
         if (current < previousHealth && current > 0 && encounterActive &&
-            currentState != BossState.PhaseTransition &&
-            currentState != BossState.GuardReturn)
+            Time.time >= nextInterruptAt &&
+            (currentState == BossState.Idle || currentState == BossState.ComboPause))
         {
+            nextInterruptAt = Time.time + MinimumInterruptInterval;
             if (phase == 2) phaseTwoComboStep = 0;
             ChangeState(BossState.Hurt);
         }
@@ -642,7 +653,7 @@ public sealed class BossController : MonoBehaviour
         SetIgnorePlayerCollision(false);
         if (physicalCollider != null) physicalCollider.isTrigger = true;
         phaseTwoTransitionComplete = false;
-        transform.rotation = startRotation * Quaternion.Euler(0f, 0f, -72f);
+        transform.rotation = startRotation; // Kneeling artwork already encodes the incapacitated pose.
         RemoveActiveWaves();
         ChangeState(BossState.Incapacitated);
         Defeated?.Invoke();

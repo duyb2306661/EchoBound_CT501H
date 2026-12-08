@@ -53,6 +53,8 @@ public sealed class SilentHuskCrawlerPatrol : MonoBehaviour
 
     private void Awake()
     {
+        // All active ArtV5 enemy source frames face right when unflipped.
+        sourceFacesRight = true;
         body = GetComponent<Rigidbody2D>();
         bodyCollider = GetComponent<Collider2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();

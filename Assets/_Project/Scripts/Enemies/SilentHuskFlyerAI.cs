@@ -60,6 +60,8 @@ public sealed class SilentHuskFlyerAI : MonoBehaviour
 
     private void Awake()
     {
+        // All active ArtV5 enemy source frames face right when unflipped.
+        sourceFacesRight = true;
         body = GetComponent<Rigidbody2D>();
         visual = GetComponent<SpriteRenderer>();
         health = GetComponent<Health>();

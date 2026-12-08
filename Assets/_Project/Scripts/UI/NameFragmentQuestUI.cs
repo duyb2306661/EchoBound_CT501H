@@ -55,11 +55,10 @@ public sealed class NameFragmentQuestUI : MonoBehaviour
     private void Refresh()
     {
         if (questProgressText == null || quest == null) return;
-        questProgressText.gameObject.SetActive(quest.QuestStarted);
-        if (!quest.QuestStarted) return;
-        questProgressText.text = quest.RewardClaimed
-            ? localizedComplete
-            : $"{localizedTitle} — {quest.DeliveredCount}/{quest.TotalFragments}";
+        bool active = quest.QuestStarted && !quest.RewardClaimed && quest.DeliveredCount < quest.TotalFragments;
+        questProgressText.gameObject.SetActive(active);
+        if (!active) { questProgressText.text = string.Empty; return; }
+        questProgressText.text = $"{localizedTitle} — {quest.DeliveredCount}/{quest.TotalFragments}";
     }
 
     private void ShowDiscovery(NameFragmentId id)

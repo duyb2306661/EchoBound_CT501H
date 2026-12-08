@@ -16,6 +16,15 @@ public sealed class RouteObjectivePresenter : MonoBehaviour
     [SerializeField] private LocalizedString[] objectives = new LocalizedString[6];
 
     private LocalizedString currentObjective;
+    [SerializeField, Min(1f)] private float displaySeconds = 3.5f;
+    private float visibleUntil;
+    private int displayedIndex = -1;
+    private DialogueManager dialogue;
+    private EchoMemoryISequence memoryI;
+    private BellKeeperEchoMemoryIII memoryIII;
+    private BellChamberSequence chamber;
+    private PauseMenuController pause;
+    private bool pendingPresentation;
 
     private void Awake()
     {
@@ -23,6 +32,12 @@ public sealed class RouteObjectivePresenter : MonoBehaviour
             worldProgression = FindFirstObjectByType<WorldProgression>();
         if (objectiveText == null)
             objectiveText = GetComponent<TMP_Text>();
+        dialogue = FindFirstObjectByType<DialogueManager>();
+        memoryI = FindFirstObjectByType<EchoMemoryISequence>();
+        memoryIII = FindFirstObjectByType<BellKeeperEchoMemoryIII>();
+        chamber = FindFirstObjectByType<BellChamberSequence>();
+        pause = FindFirstObjectByType<PauseMenuController>();
+        if (objectiveText != null) objectiveText.enabled = false;
     }
 
     private void OnEnable()
@@ -39,6 +54,9 @@ public sealed class RouteObjectivePresenter : MonoBehaviour
         if (currentObjective != null)
             currentObjective.StringChanged -= ApplyObjectiveText;
         currentObjective = null;
+        displayedIndex = -1;
+        pendingPresentation = false;
+        if (objectiveText != null) objectiveText.enabled = false;
     }
 
     private void RefreshObjective()
@@ -69,12 +87,27 @@ public sealed class RouteObjectivePresenter : MonoBehaviour
             currentObjective.StringChanged -= ApplyObjectiveText;
 
         currentObjective = nextObjective;
+        displayedIndex = index;
+        pendingPresentation = true;
         currentObjective.StringChanged += ApplyObjectiveText;
     }
 
     private void ApplyObjectiveText(string translatedText)
     {
-        if (objectiveText != null)
-            objectiveText.text = translatedText;
+        if (objectiveText != null) objectiveText.text = translatedText;
+    }
+
+    private void Update()
+    {
+        if (objectiveText == null) return;
+        bool modal = (dialogue != null && dialogue.IsDialogueOpen) ||
+            (memoryI != null && memoryI.Playing) || (memoryIII != null && memoryIII.Playing) ||
+            (chamber != null && !chamber.CanDisplayMap) || (pause != null && pause.IsPaused) || Time.timeScale == 0f;
+        if (!modal && pendingPresentation && displayedIndex >= 0)
+        {
+            pendingPresentation = false;
+            visibleUntil = Time.unscaledTime + displaySeconds;
+        }
+        objectiveText.enabled = !modal && Time.unscaledTime < visibleUntil && !string.IsNullOrEmpty(objectiveText.text);
     }
 }
