@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -32,6 +32,8 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
     private Sprite[] fly, dive, down, wind, recover;
     private float flyerScale;
     private bool npcCalibrated;
+    private bool bellPreviewHidden;
+    private bool maraFragmentScaled;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void Register()
@@ -256,6 +258,8 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
     {
         if (director == null) return;
         if (!npcCalibrated) CalibrateActors();
+        HideBellPreviewTitle();
+        ShrinkOversizedMaraFragment();
         bool modal = (dialogue != null && dialogue.IsDialogueOpen) ||
             (memoryI != null && memoryI.Playing) || (memoryIII != null && memoryIII.Playing) ||
             (chamber != null && !chamber.CanDisplayMap) || (pause != null && pause.IsPaused) || Time.timeScale == 0f;
@@ -292,8 +296,65 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
         }
     }
 
+
+    private void HideBellPreviewTitle()
+    {
+        if (bellPreviewHidden) return;
+
+        foreach (TMP_Text t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (t == null || t.gameObject.scene != gameObject.scene) continue;
+
+            string n = t.name ?? string.Empty;
+            string v = t.text ?? string.Empty;
+
+            if (v.StartsWith("XEM TRUOC", StringComparison.OrdinalIgnoreCase) ||
+                v.StartsWith("XEM TRƯỚC", StringComparison.OrdinalIgnoreCase) ||
+                v.StartsWith("PREVIEW", StringComparison.OrdinalIgnoreCase) ||
+                n.IndexOf("BellChamberHeader", StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                t.gameObject.SetActive(false);
+                bellPreviewHidden = true;
+            }
+        }
+    }
+
+    private void ShrinkOversizedMaraFragment()
+    {
+        if (maraFragmentScaled) return;
+
+        foreach (SpriteRenderer sr in FindObjectsByType<SpriteRenderer>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (sr == null || sr.gameObject.scene != gameObject.scene) continue;
+
+            string n = sr.name ?? string.Empty;
+            string p = sr.transform.parent != null ? (sr.transform.parent.name ?? string.Empty) : string.Empty;
+
+            bool candidate =
+                n.IndexOf("Mara", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                n.IndexOf("NameFragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                n.IndexOf("Fragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                p.IndexOf("Mara", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                p.IndexOf("NameFragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                p.IndexOf("Fragment", StringComparison.OrdinalIgnoreCase) >= 0;
+
+            if (!candidate) continue;
+
+            float currentHeight = sr.bounds.size.y;
+            const float targetHeight = 0.78f;
+
+            if (currentHeight > targetHeight * 1.2f)
+            {
+                float k = targetHeight / currentHeight;
+                Transform tr = sr.transform;
+                tr.localScale = new Vector3(tr.localScale.x * k, tr.localScale.y * k, tr.localScale.z);
+                maraFragmentScaled = true;
+            }
+        }
+    }
     private void OnDestroy()
     {
         if (health != null) health.HealthChanged -= RefreshHealth;
     }
 }
+
