@@ -14,6 +14,26 @@ public sealed class NameFragmentPickup : MonoBehaviour
         if (quest == null) quest = FindFirstObjectByType<NameFragmentQuest>();
         Collider2D area = GetComponent<Collider2D>();
         area.isTrigger = true;
+        if (fragment == NameFragmentId.Mara)
+            ResizeMaraArtwork();
+    }
+
+    // Only resize the pickup renderer, not the transform or trigger collider.
+    // Awake runs for both the original drop and a restored save's spawned drop.
+    private void ResizeMaraArtwork()
+    {
+        SpriteRenderer artwork = GetComponent<SpriteRenderer>();
+        if (artwork == null || artwork.sprite == null) return;
+        Vector2 spriteSize = artwork.sprite.bounds.size;
+        Vector3 scale = artwork.transform.lossyScale;
+        float sx = Mathf.Abs(scale.x);
+        float sy = Mathf.Abs(scale.y);
+        if (sx < 0.0001f || sy < 0.0001f) return;
+        float extent = Mathf.Max(spriteSize.x * sx, spriteSize.y * sy);
+        if (extent < 0.0001f) return;
+        const float targetWorldSize = 0.30f;
+        artwork.drawMode = SpriteDrawMode.Sliced;
+        artwork.size = spriteSize * (targetWorldSize / extent);
     }
 
     private void OnEnable()

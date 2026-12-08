@@ -245,7 +245,7 @@ public sealed class BellChamberSequence : MonoBehaviour
                 break;
             case BellChamberSite.PreviewRelease:
                 if (!anchorPatternRead) break;
-                ShowSlides("ui.bell_chamber.header.preview_release", PreviewRelease, () =>
+                ShowSlides("ui.bell_chamber.header.ending_release", PreviewRelease, () =>
                 {
                     releasePreviewSeen = true;
                     RefreshPrompt();
@@ -253,7 +253,7 @@ public sealed class BellChamberSequence : MonoBehaviour
                 break;
             case BellChamberSite.PreviewSeal:
                 if (!anchorPatternRead) break;
-                ShowSlides("ui.bell_chamber.header.preview_seal", PreviewSeal, () =>
+                ShowSlides("ui.bell_chamber.header.ending_seal", PreviewSeal, () =>
                 {
                     sealPreviewSeen = true;
                     RefreshPrompt();

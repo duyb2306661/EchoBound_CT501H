@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -32,8 +32,6 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
     private Sprite[] fly, dive, down, wind, recover;
     private float flyerScale;
     private bool npcCalibrated;
-    private bool bellPreviewHidden;
-    private bool maraFragmentScaled;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void Register()
@@ -258,8 +256,6 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
     {
         if (director == null) return;
         if (!npcCalibrated) CalibrateActors();
-        HideBellPreviewTitle();
-        ShrinkOversizedMaraFragment();
         bool modal = (dialogue != null && dialogue.IsDialogueOpen) ||
             (memoryI != null && memoryI.Playing) || (memoryIII != null && memoryIII.Playing) ||
             (chamber != null && !chamber.CanDisplayMap) || (pause != null && pause.IsPaused) || Time.timeScale == 0f;
@@ -296,99 +292,8 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
         }
     }
 
-
-    private void HideBellPreviewTitle()
-    {
-        if (bellPreviewHidden) return;
-
-        foreach (TMP_Text t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-        {
-            if (t == null || t.gameObject.scene != gameObject.scene) continue;
-
-            string value = t.text ?? string.Empty;
-            if (value.StartsWith("XEM TRƯỚC", StringComparison.OrdinalIgnoreCase) ||
-                value.StartsWith("XEM TRUOC", StringComparison.OrdinalIgnoreCase) ||
-                value.StartsWith("PREVIEW", StringComparison.OrdinalIgnoreCase))
-            {
-                string cleaned = value;
-
-                cleaned = System.Text.RegularExpressions.Regex.Replace(
-                    cleaned,
-                    @"^\s*(XEM TRƯỚC|XEM TRUOC|PREVIEW)\s*[-—:]\s*",
-                    "",
-                    System.Text.RegularExpressions.RegexOptions.IgnoreCase
-                );
-
-                cleaned = System.Text.RegularExpressions.Regex.Replace(
-                    cleaned,
-                    @"^\s*(XEM TRƯỚC|XEM TRUOC|PREVIEW)\s+",
-                    "",
-                    System.Text.RegularExpressions.RegexOptions.IgnoreCase
-                );
-
-                t.text = cleaned.Trim();
-                bellPreviewHidden = true;
-            }
-        }
-    }
-        }
-    }
-
-    private void ShrinkOversizedMaraFragment()
-    {
-        if (maraFragmentScaled) return;
-
-        foreach (Transform tr in FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-        {
-            if (tr == null || tr.gameObject.scene != gameObject.scene) continue;
-
-            string n = tr.name ?? string.Empty;
-            string p = tr.parent != null ? (tr.parent.name ?? string.Empty) : string.Empty;
-
-            bool candidate =
-                n.IndexOf("Mara", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                n.IndexOf("NameFragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                n.IndexOf("Fragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                p.IndexOf("Mara", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                p.IndexOf("NameFragment", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                p.IndexOf("Fragment", StringComparison.OrdinalIgnoreCase) >= 0;
-
-            if (!candidate) continue;
-
-            SpriteRenderer[] renderers = tr.GetComponentsInChildren<SpriteRenderer>(true);
-            if (renderers == null || renderers.Length == 0) continue;
-
-            Bounds b = renderers[0].bounds;
-            for ( = 1;  -lt .Length; ++) { }
-
-            for (int i = 1; i < renderers.Length; i++)
-                b.Encapsulate(renderers[i].bounds);
-
-            float maxSize = Mathf.Max(b.size.x, b.size.y);
-            const float targetMaxSize = 0.42f;
-
-            if (maxSize > targetMaxSize * 1.02f)
-            {
-                float k = targetMaxSize / Mathf.Max(0.001f, maxSize);
-                k = Mathf.Clamp(k, 0.18f, 0.75f);
-
-                tr.localScale = new Vector3(
-                    tr.localScale.x * k,
-                    tr.localScale.y * k,
-                    tr.localScale.z
-                );
-
-                maraFragmentScaled = true;
-                break;
-            }
-        }
-    }
-        }
-    }
     private void OnDestroy()
     {
         if (health != null) health.HealthChanged -= RefreshHealth;
     }
 }
-
-
