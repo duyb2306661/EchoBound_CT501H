@@ -157,6 +157,8 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
 
     private void AddWall(string wallName, float x, float low, float high, Sprite stone)
     {
+        // A baked scene already contains these walls; still calculate limits at runtime.
+        if (transform.Find(wallName) != null) return;
         GameObject wall = new GameObject(wallName);
         wall.transform.SetParent(transform, false);
         wall.transform.position = new Vector3(x, (low + high) * 0.5f, 0f);
@@ -291,6 +293,98 @@ public sealed class OriginalWorldPresentation : MonoBehaviour
                 flyerScale / Mathf.Max(.001f, Mathf.Abs(parentScale.y)), 1);
         }
     }
+
+#if UNITY_EDITOR
+    [UnityEditor.MenuItem("Tools/EchoBound/Save Current World Presentation")]
+    public static void BakeWorldPresentation()
+    {
+        if (Application.isPlaying)
+            throw new InvalidOperationException("Stop Play Mode before saving World presentation.");
+
+        const string worldPath = "Assets/_Project/Scenes/World.unity";
+        Scene scene = SceneManager.GetActiveScene();
+        if (scene.path != worldPath)
+        {
+            if (scene.isDirty)
+                throw new InvalidOperationException("Save the open scene before opening World.");
+            scene = UnityEditor.SceneManagement.EditorSceneManager.OpenScene(worldPath);
+        }
+
+        EchoBoundV5Rebuild d = FindFirstObjectByType<EchoBoundV5Rebuild>();
+        if (d == null || d.gameObject.scene != scene || d.actors == null)
+            throw new InvalidOperationException("Original World art director is missing.");
+
+        int roomCount = 0;
+        foreach (RoomVolume room in FindObjectsByType<RoomVolume>(FindObjectsSortMode.None))
+            if (room.gameObject.scene == scene) roomCount++;
+        if (roomCount != 12)
+            throw new InvalidOperationException("Expected 12 original room volumes, found " + roomCount);
+
+        Sprite[] frames = LoadFrames("flyer_fly");
+        if (frames.Length == 0)
+            throw new InvalidOperationException("The existing flying creature sprites are missing.");
+        int flyers = 0, npcs = 0;
+        foreach (var a in d.actors)
+        {
+            if (a.kind < 4 || a.kind > 7) continue;
+            if (a.owner == null || a.visual == null || a.owner.gameObject.scene != scene ||
+                a.frames == null || a.frames.Length == 0 || a.frames[0] == null)
+                throw new InvalidOperationException("Missing actor binding in original World.");
+            if (a.kind == 4) flyers++; else npcs++;
+        }
+        if (flyers != 2 || npcs != 3)
+            throw new InvalidOperationException("Unexpected actor count: flyers " + flyers + ", NPCs " + npcs);
+
+        // Persist only the already-established runtime appearance. No actor root,
+        // trigger, room volume, tilemap, route, AI or gameplay state is moved.
+        var presentation = d.GetComponent<OriginalWorldPresentation>();
+        if (presentation == null)
+            presentation = UnityEditor.Undo.AddComponent<OriginalWorldPresentation>(d.gameObject);
+        presentation.director = d;
+        presentation.fly = frames;
+        UnityEditor.Undo.RecordObject(d, "Save original NPC scale");
+        presentation.CalibrateActors();
+        foreach (var a in d.actors)
+        {
+            if (a.kind < 4 || a.kind > 7) continue;
+            UnityEditor.Undo.RecordObject(a.visual, "Save original actor sprite");
+            UnityEditor.Undo.RecordObject(a.visual.transform, "Save original actor visual scale");
+            a.visual.sprite = a.kind == 4 ? frames[0] : a.frames[0];
+            a.visual.transform.position = a.owner.TransformPoint(a.footLocal);
+            float worldScale = a.kind == 4 ? presentation.flyerScale : a.worldScale;
+            Vector3 parentScale = a.visual.transform.parent != null
+                ? a.visual.transform.parent.lossyScale : Vector3.one;
+            a.visual.transform.localScale = new Vector3(
+                worldScale / Mathf.Max(.001f, Mathf.Abs(parentScale.x)),
+                worldScale / Mathf.Max(.001f, Mathf.Abs(parentScale.y)), 1f);
+            a.visual.enabled = true;
+            a.visual.forceRenderingOff = false;
+            a.visual.color = a.kind == 7 ? new Color(.86f, .98f, 1f, .86f) : Color.white;
+            UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(a.visual);
+            UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(a.visual.transform);
+            UnityEditor.EditorUtility.SetDirty(a.visual);
+            UnityEditor.EditorUtility.SetDirty(a.visual.transform);
+        }
+        UnityEditor.PrefabUtility.RecordPrefabInstancePropertyModifications(d);
+        UnityEditor.EditorUtility.SetDirty(d);
+
+        // The runtime still computes fall-recovery bounds but won't duplicate
+        // these serialized walls. Dynamic HUD and cinematic state remain runtime-only.
+        Physics2D.SyncTransforms();
+        presentation.hasLimits = false;
+        presentation.BuildBoundary();
+        if (!presentation.hasLimits ||
+            d.transform.Find("OriginalWorldWestBoundary") == null ||
+            d.transform.Find("OriginalWorldEastBoundary") == null)
+            throw new InvalidOperationException("Could not create both exterior boundaries.");
+
+        UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+        if (!UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene))
+            throw new InvalidOperationException("Could not save World.unity.");
+        Debug.Log("ECHOBOUND_WORLD_BAKE_OK: 12 rooms, " + flyers + " flyers, " +
+            npcs + " NPCs, 2 boundaries.");
+    }
+#endif
 
     private void OnDestroy()
     {
