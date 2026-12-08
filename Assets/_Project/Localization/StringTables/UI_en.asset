@@ -211,15 +211,15 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053312
-    m_Localized: How long have I stood here?
+    m_Localized: "How many years have I stood guard at this door?"
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053313
-    m_Localized: I made a promise.
+    m_Localized: "I remember promising never to let the Core Fragment return."
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053314
-    m_Localized: To whom?
+    m_Localized: "But to whom did I make that promise?"
     m_Metadata:
       m_Items: []
   - m_Id: 3302036578029568
@@ -259,8 +259,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3302036582223875
-    m_Localized: One path preserves identity and truth; the other preserves Veyra
-      and its future.
+    m_Localized: "One choice preserves your identity and the truth; the other preserves Veyra and its future."
     m_Metadata:
       m_Items: []
   - m_Id: 3302036582223876

@@ -212,15 +212,15 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053312
-    m_Localized: "Ta \u0111\xE3 \u0111\u1EE9ng \u0111\xE2y bao l\xE2u r\u1ED3i?"
+    m_Localized: "Ta \u0111\u00E3 \u0111\u1EE9ng canh tr\u01B0\u1EDBc c\u00E1nh c\u1EEDa n\u00E0y bao nhi\u00EAu n\u0103m r\u1ED3i nh\u1EC9?"
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053313
-    m_Localized: "Ta \u0111\xE3 h\u1EE9a."
+    m_Localized: "Ta nh\u1EDB m\u00ECnh \u0111\u00E3 t\u1EEBng h\u1EE9a s\u1EBD kh\u00F4ng \u0111\u1EC3 M\u1EA3nh L\u00F5i quay l\u1EA1i."
     m_Metadata:
       m_Items: []
   - m_Id: 3250138823053314
-    m_Localized: "V\u1EDBi ai?"
+    m_Localized: "Nh\u01B0ng r\u1ED1t cu\u1ED9c l\u00E0 ta \u0111\u00E3 h\u1EE9a \u0111i\u1EC1u \u0111\u00F3 v\u1EDBi ai?"
     m_Metadata:
       m_Items: []
   - m_Id: 3302036578029568
@@ -260,9 +260,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3302036582223875
-    m_Localized: "M\u1ED9t con \u0111\u01B0\u1EDDng gi\u1EEF b\u1EA3n th\xE2n v\xE0
-      s\u1EF1 th\u1EADt; con \u0111\u01B0\u1EDDng kia gi\u1EEF Veyra c\xF9ng t\u01B0\u01A1ng
-      lai."
+    m_Localized: "M\u1ED9t l\u1EF1a ch\u1ECDn gi\u1EEF l\u1EA1i b\u1EA3n th\u00E2n v\u00E0 s\u1EF1 th\u1EADt; l\u1EF1a ch\u1ECDn kia gi\u1EEF l\u1EA1i Veyra v\u00E0 t\u01B0\u01A1ng lai c\u1EE7a th\u00E0nh ph\u1ED1."
     m_Metadata:
       m_Items: []
   - m_Id: 3302036582223876

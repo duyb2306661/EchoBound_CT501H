@@ -35,180 +35,179 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2280120438784
-    m_Localized: What was that?
+    m_Localized: "What was that sound echoing from beneath the ground?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827392
-    m_Localized: The bell.
+    m_Localized: "That was the sound of the Bell, echoing up from the depths."
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827393
-    m_Localized: What did this thing do to me?
+    m_Localized: "The object on my chest just lit up with that vibration. What is it?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827394
-    m_Localized: I do not know.
+    m_Localized: "I do not know what that thing on your chest is."
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827395
-    m_Localized: Each time the bell tolls, someone forgets.
+    m_Localized: "All I know is that whenever the Bell tolls, someone in this city loses their memories."
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827396
-    m_Localized: Do you know where it is?
+    m_Localized: "Do you know where that Bell is?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827397
-    m_Localized: Follow the sound.
+    m_Localized: "Keep going down. Follow the direction that sound came from."
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827398
-    m_Localized: You are not going to stop me?
+    m_Localized: "If it is that dangerous, aren't you going to stop me?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827399
-    m_Localized: I do not even know who you are.
+    m_Localized: "I do not even know who you are. What reason would I have to stop you?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827400
-    m_Localized: If you want to know what it is, go down there.
+    m_Localized: "If you want to know what is on your chest, go down there and find the answer yourself."
     m_Metadata:
       m_Items: []
   - m_Id: 2280128827401
-    m_Localized: Follow the sound.
+    m_Localized: "Keep descending, following the direction the Bell's sound came from."
     m_Metadata:
       m_Items: []
   - m_Id: 2280149798912
-    m_Localized: What are you writing?
+    m_Localized: "What are you writing in all those ledgers?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280149798913
-    m_Localized: Names.
+    m_Localized: "I am recording the names of those who once lived in this city."
     m_Metadata:
       m_Items: []
   - m_Id: 2280149798914
-    m_Localized: Do you remember all of them?
+    m_Localized: "There are so many of them. Can you still remember them all?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280153993216
-    m_Localized: I write down whatever can still be read.
+    m_Localized: "No. I merely try to record the names that can still be read in these crumbling records."
     m_Metadata:
       m_Items: []
   - m_Id: 2280153993217
-    m_Localized: Some pages have only one line left.
+    m_Localized: "Some pages have been almost entirely blurred by damp. Now only a single line of names can be read."
     m_Metadata:
       m_Items: []
   - m_Id: 2280153993218
-    m_Localized: That thing is shaking again.
+    m_Localized: "That thing on your chest is shaking again, look!"
     m_Metadata:
       m_Items: []
   - m_Id: 2280153993219
-    m_Localized: The bell?
+    m_Localized: "Do you mean the sound of the Bell down there?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280153993220
-    m_Localized: No. The thing on your chest.
+    m_Localized: "Not the Bell. I mean the thing glowing on your chest."
     m_Metadata:
       m_Items: []
   - m_Id: 2280158187520
-    m_Localized: Do you know what it is?
+    m_Localized: "Do you know what this is?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280158187521
-    m_Localized: No.
+    m_Localized: "I don't know what it is at all."
     m_Metadata:
       m_Items: []
   - m_Id: 2280158187522
-    m_Localized: Then how did you recognize it?
+    m_Localized: "Then how did you recognize it?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280158187523
-    m_Localized: I have seen it glow before.
+    m_Localized: "Because I've seen it light up before."
     m_Metadata:
       m_Items: []
   - m_Id: 2280158187524
-    m_Localized: When?
+    m_Localized: "When did you see it glow?"
     m_Metadata:
       m_Items: []
   - m_Id: 2280162381824
-    m_Localized: The night everyone forgot their names.
+    m_Localized: "On the night everyone forgot their own names."
     m_Metadata:
       m_Items: []
   - m_Id: 2280162381825
-    m_Localized: I have seen it glow before.
+    m_Localized: "I still remember. The light on your chest is just like the light that night, when everyone forgot their names."
     m_Metadata:
       m_Items: []
   - m_Id: 304346407686144
-    m_Localized: Mara.
+    m_Localized: "Only one name remains in the clouded fragment of memory: Mara."
     m_Metadata:
       m_Items: []
   - m_Id: 304346629984256
-    m_Localized: I still guard the gate. I have forgotten whom I promised.
+    m_Localized: "I no longer remember my unit's name or why the gate must remain shut. Yet every morning I come here to stand guard. Tell me... is the war over?"
     m_Metadata:
       m_Items: []
   - m_Id: 304346634178560
-    m_Localized: "Every morning, I read my family\u2019s names on the wall."
+    m_Localized: "Every morning when I wake, I read the names written in charcoal on the wall. I no longer remember who they are, but I keep tracing every letter for fear that if I stop, they will vanish forever."
     m_Metadata:
       m_Items: []
   - m_Id: 304346634178561
-    m_Localized: Mara.
+    m_Localized: "This fragment of memory holds just one name: Mara."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372864
-    m_Localized: His name?
+    m_Localized: "Was that the name of the man who dropped this fragment?"
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372865
-    m_Localized: I cannot be certain.
+    m_Localized: "I cannot be certain."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372866
-    m_Localized: "It could not hold the bearer\u2019s name. Only this one remained."
+    m_Localized: "It no longer holds the name of its bearer. Only the name Mara remains."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372867
-    m_Localized: Then who is Mara?
+    m_Localized: "Then do you know who Mara is?"
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372868
-    m_Localized: If he remembered that much, she must have been someone he wanted
-      to hold on to.
+    m_Localized: "When a man forgets everything yet holds on to this name, Mara must have been the most important person to him."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372869
-    m_Localized: "Mara \u2014 evacuation record: did not survive that night."
+    m_Localized: "The evacuation records from the night of the disaster bear a note beside Mara's name: Did not survive."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372870
-    m_Localized: If you find more fragments like this, bring them here.
+    m_Localized: "If you come across more fragments of memory like this on your journey, bring them back to me."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372871
-    m_Localized: I will record the names you have brought back.
+    m_Localized: "Give me the memory fragment. I will stabilize it and record the name within in my ledger."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372872
-    m_Localized: At least they have a place in the ledger now.
+    m_Localized: "At least from now on, this name will remain preserved on the page."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372873
-    m_Localized: Three names. All three are recorded now.
+    m_Localized: "All three names have now been recorded in the archive ledger."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372874
-    m_Localized: Take this. It will help you on the road ahead.
+    m_Localized: "Take this. It will help you endure the road ahead."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372875
-    m_Localized: 'Fragment bearer: unknown.'
+    m_Localized: "Owner of the memory fragment: Unidentified."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372876
-    m_Localized: 'Returned by: the one with a luminous object fastened to the chest.'
+    m_Localized: "Bearer who delivered the memory fragment: A person with a glowing object fastened to their chest."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372877
-    m_Localized: "Mara \u2014 evacuation record: did not survive that night."
+    m_Localized: "Evacuation list, night of the disaster \u2014 Mara: Did not survive."
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372878
@@ -216,15 +215,15 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 304346638372879
-    m_Localized: Remove the Core.
+    m_Localized: "Pull the Core Fragment out of the Bell, now!"
     m_Metadata:
       m_Items: []
   - m_Id: 304346642567168
-    m_Localized: You cannot. The system will collapse.
+    m_Localized: "You can't! If you pull it out now, the entire system will collapse!"
     m_Metadata:
       m_Items: []
   - m_Id: 304346642567169
-    m_Localized: Remove it. Right now.
+    m_Localized: "Just pull it out! Now! We're out of time!"
     m_Metadata:
       m_Items: []
   - m_Id: 1055127725461504
@@ -232,339 +231,323 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896960
-    m_Localized: The Core.
+    m_Localized: "That thing on your chest... it is the Core Fragment."
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896961
-    m_Localized: No.
+    m_Localized: "It must never be allowed to appear here."
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896962
-    m_Localized: You know what this is?
+    m_Localized: "You know what is attached to my chest?"
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896963
-    m_Localized: Take it away.
+    m_Localized: "Take that thing and leave this place at once!"
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896964
-    m_Localized: I need to go inside.
+    m_Localized: "I need to pass through this door to examine the Bell."
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896965
-    m_Localized: No.
+    m_Localized: "I will not allow you to pass."
     m_Metadata:
       m_Items: []
   - m_Id: 1055127993896966
-    m_Localized: I do not intend to put it into the Bell.
+    m_Localized: "I have no intention of bringing the Core Fragment anywhere near the Bell."
     m_Metadata:
       m_Items: []
   - m_Id: 1055128002285568
-    m_Localized: I do not know you.
+    m_Localized: "I do not know who you are."
     m_Metadata:
       m_Items: []
   - m_Id: 1055128002285569
-    m_Localized: But you know the Core.
+    m_Localized: "But you clearly know a great deal about this Core Fragment."
     m_Metadata:
       m_Items: []
   - m_Id: 1055128002285570
-    m_Localized: That is enough.
+    m_Localized: "Seeing what you carry on your chest is reason enough to stop you."
     m_Metadata:
       m_Items: []
   - m_Id: 1170777823301632
-    m_Localized: No.
+    m_Localized: "I cannot let that happen!"
     m_Metadata:
       m_Items: []
   - m_Id: 1170778033016832
-    m_Localized: "If it reaches the Bell\u2014"
+    m_Localized: "If the Core Fragment touches the Bell, everything will spiral out of control again!"
     m_Metadata:
       m_Items: []
   - m_Id: 1170778033016833
-    m_Localized: It will start again.
+    m_Localized: "The Bell behind me has begun to resonate again."
     m_Metadata:
       m_Items: []
   - m_Id: 1170778033016834
-    m_Localized: "I told you. I won\u2019t take it in there."
+    m_Localized: "I already told you! I am not going to put this thing inside the Bell!"
     m_Metadata:
       m_Items: []
   - m_Id: 1170778033016835
-    m_Localized: "I don\u2019t remember you."
+    m_Localized: "I no longer remember who you are."
     m_Metadata:
       m_Items: []
   - m_Id: 1170778033016836
-    m_Localized: I cannot trust you.
+    m_Localized: "I cannot trust the words of someone who brings the Core Fragment to this door."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507226853376
-    m_Localized: If you take the Core away, what am I to do with the Bell?
+    m_Localized: "If you take the Core Fragment out of the city, what am I supposed to do with the Bell?"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507256213504
-    m_Localized: Keep it asleep.
+    m_Localized: "Stay here and keep the Bell asleep."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507256213505
-    m_Localized: And the Core?
+    m_Localized: "And what about the Core Fragment?"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407808
-    m_Localized: Do not let it return here.
+    m_Localized: "I'll take it away. Whatever happens, don't let it come back here."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407809
-    m_Localized: For how long?
+    m_Localized: "How long am I supposed to keep watch like this?"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407810
-    m_Localized: I understand.
+    m_Localized: "All right. I understand."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407811
-    m_Localized: The figure holding the Core turns. It is you.
+    m_Localized: "The figure holding the Core Fragment in the memory slowly turns to face you. That person is you."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407812
-    m_Localized: You.
+    m_Localized: "It really is you."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407813
-    m_Localized: Do you remember me?
+    m_Localized: "You remember me now?"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407814
-    m_Localized: Not all of it.
+    m_Localized: "I still haven't remembered everything."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407815
-    m_Localized: That day, you told me to keep it from returning.
+    m_Localized: "But I remember you telling me that day never to let the Core Fragment return here."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407816
-    m_Localized: You kept your promise.
+    m_Localized: "You've kept that promise all these years."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407817
-    m_Localized: Did I?
+    m_Localized: "So that's how it was."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407818
-    m_Localized: Good.
+    m_Localized: "Then that's good."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407819
-    m_Localized: His eyes close. He is still breathing.
+    m_Localized: "He slowly closes his eyes to rest. His breathing remains steady."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407820
-    m_Localized: A research chamber. The Core schematics.
+    m_Localized: "Memories of the old research room flood back, along with the designs for the Core Fragment."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407821
-    m_Localized: Families once came to the Bell to hear loved ones again.
+    m_Localized: "You remember the families who once came to the Bell to hear the voices of loved ones who had passed away."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407822
-    m_Localized: A hand tears the Core free from its mount.
+    m_Localized: "You see your own bloodied hand again, wrenching the Core Fragment from its mounting mechanism."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407823
-    m_Localized: "Their young colleague stops their hand at the control lever. “Aren, keep your hand there.”"
+    m_Localized: "Your younger colleague grips your hand by the control console. \u201CAren, keep your hand right there.\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407824
-    m_Localized: ECHO DASH was a learned reflex, awakened again by the Roots.
+    m_Localized: "Even the motor-resonance experiments that taught your body the ECHO DASH reflex return in vivid detail."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407825
-    m_Localized: Aren remembers designing the Core, leaving Veyra, and choosing to
-      sever those memories.
+    m_Localized: "Aren remembers everything: designing the Core Fragment, taking it away from Veyra, and deliberately separating the past from consciousness."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507260407826
-    m_Localized: The once-crossed memory paths now run separately.
+    m_Localized: "The glowing memory paths that crossed chaotically on the night of the disaster have now separated into distinct routes."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602112
-    m_Localized: Years of the Bell sleeping let the source traces settle.
+    m_Localized: "Throughout the years of the Bell's slumber, the source resonance traces have had enough time to settle."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602113
-    m_Localized: The Bell Keeper created that quiet, without realizing it.
+    m_Localized: "It was the Bell Keeper himself who silently created that precious interval of stillness, without even knowing it."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602114
-    m_Localized: "The Core on Aren\u2019s chest pulses in time with their body."
+    m_Localized: "The Core Fragment fastened to Aren's chest pulses in time with his body's biological rhythms."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602115
-    m_Localized: "Years of close contact tuned the regulator to Aren\u2019s resonance."
+    m_Localized: "After years against Aren's chest, the Core's regulator has become fully synchronized with Aren's resonance signature."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602116
-    m_Localized: "That pattern of selfhood could help the Roots distinguish one person\u2019s
-      memories from another\u2019s."
+    m_Localized: "This template of identity boundaries can serve as an anchor, allowing the Roots to distinguish the memories of each living person."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602117
-    m_Localized: 'Preview: the Core and Bell break; the pull ceases.'
+    m_Localized: "Preview: The Core Fragment and the Bell shatter together, ending the pull on memories entirely."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602118
-    m_Localized: Memories follow their source traces back to the living.
+    m_Localized: "Fragments of memory follow their source resonance traces back to those who are still alive."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602119
-    m_Localized: The Roots lose their stabilizer and begin to die; Veyra must evacuate.
+    m_Localized: "Without its stabilizing point, the root network gradually dies, forcing Veyra's inhabitants to evacuate."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602120
-    m_Localized: Aren keeps their identity and the truth; the city loses the place
-      that sustained it.
+    m_Localized: "Aren keeps the memories and truth of who he is, but Veyra loses the foundation that has sustained the city for generations."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602121
-    m_Localized: 'Preview: the Core fixes a pattern of selfhood as an anchor.'
+    m_Localized: "Preview: The Core Fragment connects to the Bell, fixing Aren's identity template as an anchor."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602122
-    m_Localized: Memories return; the Roots live; Veyra has a future.
+    m_Localized: "Memories return to the people, the root network lives on, and Veyra retains its future."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602123
-    m_Localized: "The path for calling the dead\u2019s memories closes."
+    m_Localized: "In return, the doorway that allowed the Bell to call forth memories of the deceased will close forever."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602124
-    m_Localized: The old Aren ends; others lose their link to Aren. A new person
-      can still learn and remember.
+    m_Localized: "Aren's former identity will come to an end, and everyone will forget his existence. Yet a new person can still learn and form new memories."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602125
-    m_Localized: Aren removes the Core and places it at the central junction.
+    m_Localized: "Aren removes the Core Fragment from its chest mount and places it at the Bell's central connection point."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602126
-    m_Localized: The Bell and Core shatter. One last chime passes through the Roots.
+    m_Localized: "Both the Bell and the Core Fragment crack and shatter, sending one final toll through the root network."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602127
-    m_Localized: Memories that still have a path home rush back to their owners.
+    m_Localized: "The central pull breaks, sending the fragments of memory that still retain their source traces surging back to their owners."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602128
-    m_Localized: The Silent Husks stop. Some remember names and loved ones.
+    m_Localized: "Across the city, Silent Husks halt mid-stride as many begin to remember their own names and those of their loved ones."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602129
-    m_Localized: "The father in the tunnel opens his eyes. \u201CMara.\u201D"
+    m_Localized: "The man who fell in the first tunnel opens his eyes and softly calls a name: \u201CMara.\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602130
-    m_Localized: "Mara\u2019s Echo fades beside the glowing Roots, then disappears."
+    m_Localized: "In the Bell Depths, Mara's Residual Echo by the glowing root grows faint and finally vanishes."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602131
-    m_Localized: "The Bell Keeper opens his eyes and sees his old friend. \u201CAren.\u201D"
+    m_Localized: "Outside the Bell Chamber, the Bell Keeper opens his eyes, looks directly at his old friend, and calls: \u201CAren.\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602132
-    m_Localized: "\u201CYou remember?\u201D \u2014 \u201CYes.\u201D"
+    m_Localized: "Aren stops. \u201CYou remember me now?\u201D \u2014 The man nods gently. \u201CYes. I remember.\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602133
-    m_Localized: He leaves his post and walks upward beside Aren.
+    m_Localized: "He leaves the post he has guarded for so many years, walking beside Aren toward the route up to the city."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602134
-    m_Localized: The Roots die in sections; water shifts course and old structures
-      weaken.
+    m_Localized: "The root network dies section by section, diverting underground waterways and weakening many of the ancient structures."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602135
-    m_Localized: Veyra has time to evacuate. People call one another by name as they
-      pack.
+    m_Localized: "Fortunately, Veyra still has time to evacuate. For the first time, its people call one another by the right names as they pack their belongings."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602136
-    m_Localized: Aren leaves the city, carrying memory and responsibility.
+    m_Localized: "Aren leaves Veyra carrying all his memories, and the full responsibility for what he has caused."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602137
-    m_Localized: They remembered who they were, just in time to say farewell to a
-      fading city.
+    m_Localized: "He has found the memories of who he is again, just in time to bid farewell to a city slowly fading away."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602138
-    m_Localized: Aren returns the Core to the central mechanism, fixing a pattern
-      of selfhood as an anchor.
+    m_Localized: "Aren fits the Core Fragment back into the central mechanism, allowing the system to fix his identity-boundary template as an anchor."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507264602139
-    m_Localized: The Bell rings. Memories return to Veyra, and the Roots steady.
+    m_Localized: "The Bell tolls in a deep, warm note, returning memories to Veyra's people and gradually stabilizing the root network."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796416
-    m_Localized: "The paths for calling the dead\u2019s echoes close."
+    m_Localized: "At the same time, every resonance pathway used to call forth the traces of the deceased closes."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796417
-    m_Localized: "Aren\u2019s life memories fall away: childhood, friends, their
-      own name."
+    m_Localized: "Layer by layer, Aren's personal memories fade: the room of his childhood, his friends' voices, and finally his own name."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796418
-    m_Localized: The anchor keeps only a boundary pattern. The old Aren ends.
+    m_Localized: "The system retains only the boundary template as a reference. The person once known as Aren has truly come to an end."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796419
-    m_Localized: A stranger steps out. The Bell Keeper looks at them, then turns
-      away.
+    m_Localized: "A stranger steps out of the Bell Chamber. The Bell Keeper glances at him but no longer recognizes his old friend."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796420
-    m_Localized: "Mara\u2019s father follows a remembered name and finds the Shadowless
-      Child."
+    m_Localized: "In the upper levels, Mara's father follows the name he has just remembered and finds the Shadowless Child beside a glowing root."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796421
-    m_Localized: "\u201CMara?\u201D \u2014 \u201CMara.\u201D Her Echo remains by
-      the glowing Roots."
+    m_Localized: "He softly calls, \u201CMara?\u201D The child looks up and answers, \u201CMara.\u201D Her Residual Echo remains beside the glowing root."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796422
-    m_Localized: The Name Scribe still has the page describing the one with a glowing
-      object on their chest.
+    m_Localized: "In the Archive, the Name Scribe still keeps the ledger page describing the person who carried a glowing object on their chest."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796423
-    m_Localized: The words remain, but the scribe cannot connect them to the passing
-      stranger.
+    m_Localized: "The words remain unchanged on the paper, but he cannot connect them to the traveler with an empty chest who has just passed by."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796424
-    m_Localized: At the Great Gap, the body recalls ECHO DASH and crosses.
+    m_Localized: "At the edge of the Great Gap, the stranger's legs instinctively trigger the ECHO DASH reflex and carry him across the abyss."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796425
-    m_Localized: The chest is empty. The learned movement remains.
+    m_Localized: "Though the Core Fragment is no longer on his chest, the motor skill he relearned remains intact within his body."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796426
-    m_Localized: "The stranger wakes at the Root Shrine: \u201CWho are you?\u201D"
+    m_Localized: "The stranger awakens in the Root Shrine and asks the old man sitting by the candle, \u201CWho are you?\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796427
-    m_Localized: "The Candle Keeper answers: \u201CI am the Candle Keeper.\u201D"
+    m_Localized: "The old man sets a cup of water beside him and calmly replies, \u201CI am the Candle Keeper.\u201D"
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796428
-    m_Localized: "He returns. The stranger says, \u201CCandle Keeper.\u201D A new
-      memory has stayed."
+    m_Localized: "A little later, when the old man returns, the stranger looks up and correctly calls him \u201CCandle Keeper.\u201D A new memory has just been formed."
     m_Metadata:
       m_Items: []
   - m_Id: 1236507268796429
-    m_Localized: "The city remembers everyone\u2019s name, except the one who saved
-      it."
+    m_Localized: "The city of Veyra has remembered everyone's name, except the one who gave up himself to save it."
     m_Metadata:
       m_Items: []
   references:
